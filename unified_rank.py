@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import gzip
 import html
 import json
 from pathlib import Path
@@ -15,8 +16,18 @@ WEIGHTS = {"base": .75, "domestic": .10, "international": .05, "us": .10}
 
 def load(path, default):
     try:
+        if str(path).endswith(".gz"):
+            with gzip.open(path, "rt", encoding="utf-8") as f:
+                return json.load(f)
         return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        # Migration fallback: read the old uncompressed cache if present.
+        if str(path).endswith(".gz"):
+            plain = path.with_suffix("")
+            try:
+                return json.loads(plain.read_text(encoding="utf-8"))
+            except (FileNotFoundError, json.JSONDecodeError, OSError):
+                return default
         return default
 
 
@@ -131,7 +142,7 @@ def run(docs, now=None):
     data = {"rules_version": VERSION, "weights": WEIGHTS, "market_date": source.get("market_date"),
             "as_of": now.isoformat(), "complete": complete, "problems": problems, "ranking": ranking}
     snapshots = load(docs / "unified_signals.json", [])
-    history = load(docs / "market_history.json", [])
+    history = load(docs / "market_history.json.gz", [])
     track(snapshots, history)
     market_date = source.get("market_date")
     if complete and market_date == now.date().isoformat() and not any(s["market_date"] == market_date for s in snapshots):
