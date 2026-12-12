@@ -3408,13 +3408,28 @@
         "name": "AMAX-KY",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 396.0,
+            "exit_price": 362.0,
+            "net_return_pct": -9.132996632996633
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 396.0,
+            "exit_price": 360.0,
+            "net_return_pct": -9.635040885040885
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 396.0,
+            "exit_price": 335.0,
+            "net_return_pct": -15.920113836780503
           }
         }
       },
@@ -3423,13 +3438,28 @@
         "name": "矽力*-KY",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 462.5,
+            "exit_price": 502.0,
+            "net_return_pct": 7.917033312382149
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 462.5,
+            "exit_price": 501.0,
+            "net_return_pct": 7.7028284098051545
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 462.5,
+            "exit_price": 472.5,
+            "net_return_pct": 1.56681332495286
           }
         }
       },
@@ -3438,13 +3468,28 @@
         "name": "今國光",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 112.0,
+            "exit_price": 87.0,
+            "net_return_pct": -22.807439474106143
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 112.0,
+            "exit_price": 85.2,
+            "net_return_pct": -24.407567740901076
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 112.0,
+            "exit_price": 76.7,
+            "net_return_pct": -31.96278258778259
           }
         }
       },
@@ -3453,13 +3498,28 @@
         "name": "裕慶-KY",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 465.0,
+            "exit_price": 438.5,
+            "net_return_pct": -6.2596723947341975
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 465.0,
+            "exit_price": 444.5,
+            "net_return_pct": -4.974374434730178
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 465.0,
+            "exit_price": 447.0,
+            "net_return_pct": -4.4387498743844835
           }
         }
       },
@@ -3468,13 +3528,28 @@
         "name": "藥華藥",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 1155.0,
+            "exit_price": 1190.0,
+            "net_return_pct": 2.431289640591966
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 1155.0,
+            "exit_price": 1190.0,
+            "net_return_pct": 2.431289640591966
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 1155.0,
+            "exit_price": 1225.0,
+            "net_return_pct": 5.4485049833887045
           }
         }
       }
@@ -3485,13 +3560,28 @@
         "name": "中華電",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 154.5,
+            "exit_price": 160.0,
+            "net_return_pct": 2.95971224463214
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 154.5,
+            "exit_price": 159.5,
+            "net_return_pct": 2.6370895828949874
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 154.5,
+            "exit_price": 159.0,
+            "net_return_pct": 2.3154688548899376
           }
         }
       },
@@ -3500,13 +3590,28 @@
         "name": "大成鋼",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 49.95,
+            "exit_price": 50.2,
+            "net_return_pct": -0.08637952609938603
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 49.95,
+            "exit_price": 50.3,
+            "net_return_pct": 0.11281917234893139
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 49.95,
+            "exit_price": 48.95,
+            "net_return_pct": -2.577865509331242
           }
         }
       },
@@ -3515,13 +3620,28 @@
         "name": "統一超",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 227.0,
+            "exit_price": 225.5,
+            "net_return_pct": -1.2428125595817487
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 227.0,
+            "exit_price": 225.5,
+            "net_return_pct": -1.2428125595817487
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 227.0,
+            "exit_price": 222.5,
+            "net_return_pct": -2.5583775701684845
           }
         }
       },
@@ -3530,13 +3650,28 @@
         "name": "瑞鼎",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 250.5,
+            "exit_price": 249.0,
+            "net_return_pct": -1.1805534659324566
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 250.5,
+            "exit_price": 246.0,
+            "net_return_pct": -2.3741461800018056
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 250.5,
+            "exit_price": 237.5,
+            "net_return_pct": -5.7523144665442985
           }
         }
       },
@@ -3545,13 +3680,28 @@
         "name": "聯詠",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-10-30",
+            "entry_price": 568.0,
+            "exit_price": 575.0,
+            "net_return_pct": 0.641851106639839
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-02",
+            "entry_price": 568.0,
+            "exit_price": 571.0,
+            "net_return_pct": -0.059356136820925554
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-10-20",
+            "exit_date": "2026-11-03",
+            "entry_price": 568.0,
+            "exit_price": 555.0,
+            "net_return_pct": -2.86317907444668
           }
         }
       }
