@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import gzip
 import html
 import json
 import math
@@ -85,11 +86,16 @@ def fetch_market_day(day: dt.date):
 
 def trading_history(days=32, retention=800, backfill_per_run=10):
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
-    cache_path = DOCS / "market_history.json"
+    cache_path = DOCS / "market_history.json.gz"
+    legacy_path = DOCS / "market_history.json"
     try:
-        cached = json.loads(cache_path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        cached = []
+        with gzip.open(cache_path, "rt", encoding="utf-8") as f:
+            cached = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        try:
+            cached = json.loads(legacy_path.read_text(encoding="utf-8"))
+        except (FileNotFoundError, json.JSONDecodeError, OSError):
+            cached = []
     by_date = {daily[0]["date"]: daily for daily in cached if daily}
     found = []
     cursor = today
@@ -122,7 +128,9 @@ def trading_history(days=32, retention=800, backfill_per_run=10):
             attempts += 1
     result = [by_date[key] for key in sorted(by_date)][-retention:]
     DOCS.mkdir(exist_ok=True)
-    cache_path.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    with gzip.open(cache_path, "wt", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, separators=(",", ":"))
+    legacy_path.unlink(missing_ok=True)
     return result
 
 
