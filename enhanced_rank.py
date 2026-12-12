@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import gzip
 import html
 import json
 import statistics
@@ -20,8 +21,18 @@ WEIGHTS = {"technical": .25, "institutional": .20, "fundamental": .20, "risk": .
 
 def load(path, default):
     try:
+        if str(path).endswith(".gz"):
+            with gzip.open(path, "rt", encoding="utf-8") as f:
+                return json.load(f)
         return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        # Migration fallback: read the old uncompressed cache if present.
+        if str(path).endswith(".gz"):
+            plain = path.with_suffix("")
+            try:
+                return json.loads(plain.read_text(encoding="utf-8"))
+            except (FileNotFoundError, json.JSONDecodeError, OSError):
+                return default
         return default
 
 
@@ -234,7 +245,7 @@ def render(data, snapshots):
 
 def run(docs, now=None):
     now = now or dt.datetime.now(TZ)
-    source = load(docs / "results.json", {}); history = load(docs / "market_history.json", [])
+    source = load(docs / "results.json", {}); history = load(docs / "market_history.json.gz", [])
     news = load(docs / "news_results.json", {}); international = load(docs / "international_rank.json", {}); us = load(docs / "us_market.json", {})
     dates = [d[0]["date"] for d in history if d]
     institutional, inst_errors, inst_ok = collect_institutional(dates)
