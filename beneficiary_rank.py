@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import gzip
 import html
 import json
 from pathlib import Path
@@ -32,8 +33,18 @@ UNIVERSE = {
 
 def load(path, default):
     try:
+        if str(path).endswith(".gz"):
+            with gzip.open(path, "rt", encoding="utf-8") as f:
+                return json.load(f)
         return json.loads(path.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError, OSError):
+        # Migration fallback: read the old uncompressed cache if present.
+        if str(path).endswith(".gz"):
+            plain = path.with_suffix("")
+            try:
+                return json.loads(plain.read_text(encoding="utf-8"))
+            except (FileNotFoundError, json.JSONDecodeError, OSError):
+                return default
         return default
 
 
@@ -118,7 +129,7 @@ def render(data, snapshots):
 def run(docs, now=None):
     now = now or dt.datetime.now(TZ)
     results = load(docs / "results.json", {})
-    history = load(docs / "market_history.json", [])
+    history = load(docs / "market_history.json.gz", [])
     ranking = build(results, history)
     market_date = results.get("market_date")
     snapshots = load(docs / "beneficiary_signals.json", [])
