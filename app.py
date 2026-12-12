@@ -373,9 +373,20 @@ def position_score(dist_ma20, dist_ma60, momentum5, volume_ratio, daily_change):
     return max(0.0, min(100.0, score)), label
 
 
+INDUSTRY_NAMES = {"01": "水泥", "02": "食品", "03": "塑膠", "04": "紡織纖維", "05": "電機機械",
+                  "06": "電器電纜", "08": "玻璃陶瓷", "09": "造紙", "10": "鋼鐵", "11": "橡膠",
+                  "12": "汽車", "14": "建材營造", "15": "航運", "16": "觀光餐旅", "17": "金融保險",
+                  "18": "貿易百貨", "20": "其他", "21": "化學", "22": "生技醫療", "23": "油電燃氣",
+                  "24": "半導體", "25": "電腦及週邊設備", "26": "光電", "27": "通信網路",
+                  "28": "電子零組件", "29": "電子通路", "30": "資訊服務", "31": "其他電子",
+                  "32": "文化創意", "33": "農業科技", "34": "電子商務", "35": "綠能環保",
+                  "36": "數位雲端", "37": "運動休閒", "38": "居家生活"}
+
+
 def fetch_industries():
     try:
-        return {str(r.get("公司代號", "")).strip(): str(r.get("產業別", "")).strip()
+        return {str(r.get("公司代號", "")).strip():
+                INDUSTRY_NAMES.get(str(r.get("產業別", "")).strip(), str(r.get("產業別", "")).strip())
                 for r in get_json(f"{OPEN}/opendata/t187ap03_L")}
     except Exception:
         DATA_WARNINGS.append("產業別資料取得失敗；族群分數以中性 50 分計算。")
