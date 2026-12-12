@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -46,8 +48,14 @@ jobs:
         run: python kline_forecast.py
       - name: 儲存更新結果
         run: |
+          set -x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
-          git diff --cached --quiet || git commit -m "自動更新選股結果"
-          git push
+          if git diff --cached --quiet; then
+            echo "沒有變化，不需要 commit"
+            exit 0
+          fi
+          git commit -m "自動更新選股結果"
+          git pull --rebase origin main
+          git push || { echo "PUSH 失敗：請檢查 Actions 權限是否為 Read and write，以及 main 分支保護是否擋住了 github-actions[bot]"; exit 1; }
