@@ -66,3 +66,12 @@ class EvolutionPackageOneTests(unittest.TestCase):
         adjusted, split = app.adjust_splits(rows)
         self.assertTrue(split)
         self.assertEqual(adjusted[0]["close"], 25)
+
+
+class EvolutionPackageTwoThreeTests(unittest.TestCase):
+    def test_position_score_penalizes_chasing_and_falling(self):
+        self.assertEqual(app.position_score(3, 5, 5, 1, 1)[1], "位置適中")
+        self.assertLess(app.position_score(18, 20, 22, 4, 5)[0], 25)
+        score, label = app.position_score(1.7, -10.2, -5, 1, -8.9)
+        self.assertEqual(label, "待止穩")
+        self.assertLessEqual(score, 45)
