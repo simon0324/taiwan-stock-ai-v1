@@ -167,6 +167,83 @@ def fetch_revenue():
         return previous
 
 
+def fetch_revenue_detail():
+    """回傳 {code: {yoy, month_revenue, period}}；失敗時退回 fetch_revenue 的備援值。"""
+    url = f"{OPEN}/opendata/t187ap05_L"
+    try:
+        data = get_json(url)
+        if not isinstance(data, list) or not data:
+            raise RuntimeError("營收資料不是有效的非空清單")
+        result = {}
+        for r in data:
+            code = str(r.get("公司代號", "")).strip()
+            if not re.fullmatch(r"\d{4}", code):
+                continue
+            result[code] = {
+                "yoy": number(r.get("營業收入-去年同月增減(%)")),
+                "month_revenue": number(r.get("營業收入-當月營收")),
+                "period": str(r.get("資料年月", "")).strip(),
+            }
+        if not result:
+            raise RuntimeError("營收資料沒有有效股票代碼")
+        return result
+    except Exception:
+        return {code: {"yoy": value, "month_revenue": 0.0, "period": ""}
+                for code, value in fetch_revenue().items()}
+
+
+def update_revenue_history(detail):
+    """保存近 13 個月營收，計算連續正成長月數與是否創近 10 個月新高。"""
+    path = DOCS / "revenue_history.json.gz"
+    try:
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            history = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        history = {}
+    for code, item in detail.items():
+        period = item.get("period") or ""
+        if not period:
+            continue
+        months = history.setdefault(code, {})
+        months[period] = {"yoy": item["yoy"], "month_revenue": item["month_revenue"]}
+        for old in sorted(months)[:-13]:
+            del months[old]
+    DOCS.mkdir(exist_ok=True)
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, separators=(",", ":"))
+    stats = {}
+    for code, months in history.items():
+        periods = sorted(months)
+        streak = 0
+        for period in reversed(periods):
+            if months[period]["yoy"] > 0:
+                streak += 1
+            else:
+                break
+        recent = [months[p]["month_revenue"] for p in periods[-10:] if months[p]["month_revenue"] > 0]
+        stats[code] = {
+            "revenue_streak": streak,
+            "revenue_10m_high": bool(recent and recent[-1] >= max(recent) and len(recent) >= 6),
+            "revenue_months": len(periods),
+        }
+    return stats
+
+
+def clip_revenue(yoy):
+    return max(-50.0, min(100.0, yoy))
+
+
+def revenue_score(yoy, percentile_value, stats):
+    score = percentile_value
+    if stats.get("revenue_streak", 0) >= 3:
+        score += 5
+    if stats.get("revenue_10m_high"):
+        score += 5
+    if yoy > 100 and stats.get("revenue_streak", 0) < 2:
+        score -= 10
+    return max(0.0, min(100.0, score))
+
+
 def fetch_eps():
     result = {}
     for suffix in ("ci", "basi", "fh", "ins", "bd", "mim"):
@@ -182,24 +259,67 @@ def fetch_eps():
     return result
 
 
-def fetch_foreign(day: dt.date):
-    params = urllib.parse.urlencode({"date": day.strftime("%Y%m%d"), "response": "json"})
-    try:
-        payload = get_json(f"{TWSE}/fund/TWT38U?{params}")
-    except Exception:
-        return {}
-    table = next((t for t in payload.get("tables", []) if "證券代號" in t.get("fields", [])), None)
-    if not table:
-        return {}
-    fields = table["fields"]
-    result = {}
-    for values in table.get("data", []):
-        row = dict(zip(fields, values))
-        code = str(row.get("證券代號", "")).strip()
-        candidates = [v for k, v in row.items() if "買賣超股數" in k]
-        if re.fullmatch(r"\d{4}", code) and candidates:
-            result[code] = number(candidates[-1])
-    return result
+def fetch_institutional(days):
+    """三大法人買賣超（T86）：回傳每檔 1 日／5 日合計與投信連買天數。"""
+    totals = {}
+    errors = []
+    for day in days[-5:]:
+        params = urllib.parse.urlencode({"date": day.strftime("%Y%m%d"), "response": "json", "selectType": "ALLBUT0999"})
+        try:
+            payload = get_json(f"{TWSE}/fund/T86?{params}")
+            if payload.get("stat") != "OK":
+                raise RuntimeError(str(payload.get("stat")))
+            if "證券代號" in payload.get("fields", []):
+                fields, data_rows = payload["fields"], payload.get("data", [])
+            else:
+                table = next((t for t in payload.get("tables", []) if "證券代號" in t.get("fields", [])), None)
+                if not table:
+                    raise RuntimeError("T86 無個股資料表")
+                fields, data_rows = table["fields"], table.get("data", [])
+            for values in data_rows:
+                row = dict(zip(fields, values))
+                code = str(row.get("證券代號", "")).strip()
+                if not re.fullmatch(r"\d{4}", code):
+                    continue
+                item = totals.setdefault(code, {"foreign_1d": 0.0, "trust_1d": 0.0, "dealer_1d": 0.0,
+                                                "foreign_5d": 0.0, "trust_5d": 0.0, "dealer_5d": 0.0,
+                                                "trust_daily": []})
+                foreign = number(row.get("外陸資買賣超股數(不含外資自營商)"))
+                trust = number(row.get("投信買賣超股數"))
+                dealer = number(row.get("自營商買賣超股數"))
+                item["foreign_5d"] += foreign
+                item["trust_5d"] += trust
+                item["dealer_5d"] += dealer
+                item["foreign_1d"], item["trust_1d"], item["dealer_1d"] = foreign, trust, dealer
+                item["trust_daily"].append(trust)
+        except Exception as error:
+            errors.append(f"{day.isoformat()}: {type(error).__name__}")
+    if errors:
+        DATA_WARNINGS.append(f"三大法人資料取得不完整（{'; '.join(errors)}）；籌碼分數僅供參考。")
+    for item in totals.values():
+        streak = 0
+        for trust in reversed(item.pop("trust_daily")):
+            if trust > 0:
+                streak += 1
+            else:
+                break
+        item["trust_streak"] = streak
+    return totals
+
+
+def adjust_splits(rows):
+    """台股漲跌幅限制 10%，單日價格跳變超過 35% 視為分割／還原事件，調整先前價格。"""
+    adjusted = [dict(r) for r in rows]
+    split = False
+    for i in range(1, len(adjusted)):
+        prev, cur = adjusted[i - 1]["close"], adjusted[i]["close"]
+        if prev > 0 and cur > 0 and not (0.65 <= cur / prev <= 1.55):
+            factor = cur / prev
+            for j in range(i):
+                for key in ("open", "close", "high", "low"):
+                    adjusted[j][key] = adjusted[j].get(key, adjusted[j]["close"]) * factor
+            split = True
+    return adjusted, split
 
 
 def fetch_exclusions():
@@ -241,15 +361,19 @@ def build_scores(history):
             series[row["code"]].append(row)
             names[row["code"]] = row["name"]
     latest_day = dt.date.fromisoformat(history[-1][0]["date"])
-    revenue = fetch_revenue()
+    revenue_detail = fetch_revenue_detail()
+    revenue = {code: item["yoy"] for code, item in revenue_detail.items()}
+    revenue_stats = update_revenue_history(revenue_detail)
     eps = fetch_eps()
-    foreign = fetch_foreign(latest_day)
+    trading_days = sorted({row["date"] for daily in history for row in daily})
+    institutional = fetch_institutional([dt.date.fromisoformat(d) for d in trading_days[-5:]])
     exclusions = fetch_exclusions()
     news = fetch_news()
     raw = []
     for code, rows in series.items():
-        if len(rows) < 20 or code in exclusions:
+        if len(rows) < 20 or code in exclusions or code.startswith("00"):
             continue
+        rows, split_adjusted = adjust_splits(rows)
         recent = rows[-20:]
         avg_value = statistics.mean(r["value"] for r in recent)
         if avg_value < 50_000_000:
@@ -268,17 +392,37 @@ def build_scores(history):
         atr = statistics.mean(true_ranges) if true_ranges else closes[-1] * .025
         atr_pct = atr / closes[-1] * 100 if closes[-1] else 0
         raw.append({"code": code, "name": names[code], "price": closes[-1], "avg_value": avg_value,
-                    "revenue": revenue.get(code, 0), "eps": eps.get(code, 0), "foreign": foreign.get(code, 0),
+                    "revenue": revenue.get(code, 0), "eps": eps.get(code, 0),
+                    "foreign": institutional.get(code, {}).get("foreign_1d", 0),
+                    "trust": institutional.get(code, {}).get("trust_1d", 0),
+                    "foreign_5d": institutional.get(code, {}).get("foreign_5d", 0),
+                    "trust_5d": institutional.get(code, {}).get("trust_5d", 0),
+                    "dealer_5d": institutional.get(code, {}).get("dealer_5d", 0),
+                    "trust_streak": institutional.get(code, {}).get("trust_streak", 0),
+                    "revenue_streak": revenue_stats.get(code, {}).get("revenue_streak", 0),
+                    "revenue_10m_high": revenue_stats.get(code, {}).get("revenue_10m_high", False),
+                    "split_adjusted": split_adjusted,
                     "momentum": momentum5, "volume_ratio": volume_ratio, "trend": trend, "atr": atr,
                     "atr_pct": atr_pct, "news": news.get(code, 0)})
-    keys = ("revenue", "eps", "foreign", "momentum", "volume_ratio")
+    for row in raw:
+        avg_volume = statistics.mean(r.get("volume", 0) for r in series[row["code"]][-20:]) or 0
+        row["institutional_intensity"] = ((row["foreign_5d"] + 1.5 * row["trust_5d"] + 0.5 * row["dealer_5d"])
+                                          / (avg_volume * 5)) if avg_volume else 0.0
+        row["trust_volume_ratio"] = (row["trust_5d"] / (avg_volume * 5)) if avg_volume else 0.0
+        row["revenue_clipped"] = clip_revenue(row["revenue"])
+    keys = ("revenue_clipped", "eps", "institutional_intensity", "momentum", "volume_ratio")
     distributions = {k: [r[k] for r in raw] for k in keys}
     for row in raw:
         p = {k: percentile(distributions[k], row[k]) for k in keys}
         news_score = min(row["news"] * 20, 100)
-        row["stable"] = .25*p["revenue"] + .25*p["eps"] + .15*p["foreign"] + .20*row["trend"] + .10*p["volume_ratio"] + .05*news_score
-        row["growth"] = .30*p["revenue"] + .25*p["eps"] + .15*p["foreign"] + .15*row["trend"] + .10*p["momentum"] + .05*news_score
-        row["strong"] = .15*p["revenue"] + .10*p["eps"] + .20*p["foreign"] + .20*p["volume_ratio"] + .20*p["momentum"] + .10*row["trend"] + .05*news_score
+        rev = revenue_score(row["revenue"], p["revenue_clipped"],
+                            {"revenue_streak": row["revenue_streak"], "revenue_10m_high": row["revenue_10m_high"]})
+        inst = p["institutional_intensity"]
+        row["revenue_score"] = rev
+        row["institutional_score"] = inst
+        row["stable"] = .25*rev + .25*p["eps"] + .15*inst + .20*row["trend"] + .10*p["volume_ratio"] + .05*news_score
+        row["growth"] = .30*rev + .25*p["eps"] + .15*inst + .15*row["trend"] + .10*p["momentum"] + .05*news_score
+        row["strong"] = .15*rev + .10*p["eps"] + .20*inst + .20*p["volume_ratio"] + .20*p["momentum"] + .10*row["trend"] + .05*news_score
         row["overall"] = (row["stable"] + row["growth"] + row["strong"]) / 3
         price = row["price"]
         row["entry_low"] = price * .995
@@ -295,14 +439,18 @@ def build_scores(history):
             flags.append("短線漲幅偏大")
         if row["volume_ratio"] >= 3:
             flags.append("爆量")
-        if row["foreign"] < 0:
-            flags.append("外資賣超")
+        if row["foreign"] < 0 and row["trust"] < 0:
+            flags.append("法人賣超")
+        if row["revenue"] > 100:
+            flags.append("營收基期異常留意")
         row["risk_flags"] = flags or ["一般"]
     return raw, latest_day
 
 
 def card(row, index, score_key):
-    reasons = [f"營收年增 {row['revenue']:.1f}%", f"EPS {row['eps']:.2f}", f"5日動能 {row['momentum']:.1f}%", f"量能 {row['volume_ratio']:.2f}倍"]
+    reasons = [f"營收年增 {row['revenue']:.1f}%", f"EPS {row['eps']:.2f}", f"5日動能 {row['momentum']:.1f}%",
+               f"量能 {row['volume_ratio']:.2f}倍", f"投信連買 {row.get('trust_streak', 0)} 天",
+               f"法人籌碼 {row.get('institutional_score', 0):.0f} 分"]
     risks = "、".join(row["risk_flags"])
     return f'''<article class="stock"><div class="rank">{index}</div><div class="stock-main"><h3>{html.escape(row['name'])} <small>{row['code']}</small></h3><p>{' · '.join(reasons)}</p><div class="levels"><span>參考區間 <b>{row['entry_low']:.2f}～{row['entry_high']:.2f}</b></span><span>固定停損 <b class="down">{row['fixed_stop']:.2f}</b></span><span>固定目標 <b class="up">{row['fixed_target']:.2f}</b></span><span>波動停損 <b class="down">{row['dynamic_stop']:.2f}</b></span><span>波動目標 <b class="up">{row['dynamic_target']:.2f}</b></span></div><p class="risk">風險：{risks}</p></div><div class="score">{row[score_key]:.1f}<small>分</small></div></article>'''
 
