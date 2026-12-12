@@ -4,7 +4,7 @@
     {
       "code": "6446",
       "name": "藥華藥",
-      "industry": "22",
+      "industry": "生技醫療",
       "overall": 80.78481012658227,
       "experimental_score": 81.86708860759494,
       "position_score": 90.0,
@@ -20,7 +20,7 @@
     {
       "code": "2395",
       "name": "研華",
-      "industry": "25",
+      "industry": "電腦及週邊設備",
       "overall": 78.72573839662446,
       "experimental_score": 77.21479430379746,
       "position_score": 90.0,
@@ -35,7 +35,7 @@
     {
       "code": "6782",
       "name": "視陽",
-      "industry": "22",
+      "industry": "生技醫療",
       "overall": 78.08016877637131,
       "experimental_score": 76.56814345991562,
       "position_score": 60.0,
@@ -50,7 +50,7 @@
     {
       "code": "2006",
       "name": "東和鋼鐵",
-      "industry": "10",
+      "industry": "鋼鐵",
       "overall": 75.05907172995781,
       "experimental_score": 76.05021097046414,
       "position_score": 90.0,
@@ -65,7 +65,7 @@
     {
       "code": "3023",
       "name": "信邦",
-      "industry": "28",
+      "industry": "電子零組件",
       "overall": 78.0548523206751,
       "experimental_score": 75.50933998981522,
       "position_score": 90.0,
@@ -80,7 +80,7 @@
     {
       "code": "7750",
       "name": "新代",
-      "industry": "05",
+      "industry": "電機機械",
       "overall": 81.49789029535866,
       "experimental_score": 74.52320675105486,
       "position_score": 45.0,
@@ -97,7 +97,7 @@
     {
       "code": "2542",
       "name": "興富發",
-      "industry": "14",
+      "industry": "建材營造",
       "overall": 72.40928270042194,
       "experimental_score": 74.3157474382158,
       "position_score": 90.0,
@@ -112,7 +112,7 @@
     {
       "code": "9939",
       "name": "宏全",
-      "industry": "20",
+      "industry": "其他",
       "overall": 73.9873417721519,
       "experimental_score": 73.83368495077356,
       "position_score": 90.0,
@@ -127,7 +127,7 @@
     {
       "code": "2207",
       "name": "和泰車",
-      "industry": "12",
+      "industry": "汽車",
       "overall": 72.22362869198314,
       "experimental_score": 73.73383438818567,
       "position_score": 90.0,
@@ -142,7 +142,7 @@
     {
       "code": "1476",
       "name": "儒鴻",
-      "industry": "04",
+      "industry": "紡織纖維",
       "overall": 70.81434599156118,
       "experimental_score": 73.00469409282701,
       "position_score": 90.0,
@@ -157,7 +157,7 @@
     {
       "code": "6670",
       "name": "復盛應用",
-      "industry": "37",
+      "industry": "運動休閒",
       "overall": 70.15189873417722,
       "experimental_score": 72.14786392405064,
       "position_score": 90.0,
@@ -172,7 +172,7 @@
     {
       "code": "8422",
       "name": "可寧衛*",
-      "industry": "35",
+      "industry": "綠能環保",
       "overall": 72.52320675105484,
       "experimental_score": 72.08222573839662,
       "position_score": 90.0,
@@ -187,7 +187,7 @@
     {
       "code": "6957",
       "name": "裕慶-KY",
-      "industry": "20",
+      "industry": "其他",
       "overall": 79.12658227848101,
       "experimental_score": 71.7020393811533,
       "position_score": 25.0,
@@ -203,7 +203,7 @@
     {
       "code": "2345",
       "name": "智邦",
-      "industry": "27",
+      "industry": "通信網路",
       "overall": 76.14767932489451,
       "experimental_score": 71.485944092827,
       "position_score": 45.0,
@@ -220,7 +220,7 @@
     {
       "code": "6472",
       "name": "保瑞",
-      "industry": "22",
+      "industry": "生技醫療",
       "overall": 73.86497890295358,
       "experimental_score": 71.48523206751055,
       "position_score": 45.0,
@@ -236,7 +236,7 @@
     {
       "code": "8926",
       "name": "台汽電",
-      "industry": "23",
+      "industry": "油電燃氣",
       "overall": 75.23206751054853,
       "experimental_score": 71.22850738396625,
       "position_score": 45.0,
@@ -252,7 +252,7 @@
     {
       "code": "3022",
       "name": "威強電",
-      "industry": "25",
+      "industry": "電腦及週邊設備",
       "overall": 74.43881856540084,
       "experimental_score": 70.57091244725738,
       "position_score": 60.0,
@@ -267,7 +267,7 @@
     {
       "code": "4961",
       "name": "天鈺",
-      "industry": "24",
+      "industry": "半導體",
       "overall": 71.53586497890295,
       "experimental_score": 70.02631856540083,
       "position_score": 90.0,
@@ -282,7 +282,7 @@
     {
       "code": "3702",
       "name": "大聯大",
-      "industry": "29",
+      "industry": "電子通路",
       "overall": 74.79324894514768,
       "experimental_score": 69.38676160337553,
       "position_score": 45.0,
@@ -297,7 +297,7 @@
     {
       "code": "2597",
       "name": "潤弘",
-      "industry": "14",
+      "industry": "建材營造",
       "overall": 66.28270042194093,
       "experimental_score": 69.10815250150694,
       "position_score": 90.0,
@@ -312,7 +312,7 @@
     {
       "code": "3653",
       "name": "健策",
-      "industry": "28",
+      "industry": "電子零組件",
       "overall": 75.70886075949367,
       "experimental_score": 69.01524716281101,
       "position_score": 45.0,
@@ -329,7 +329,7 @@
     {
       "code": "2316",
       "name": "楠梓電",
-      "industry": "28",
+      "industry": "電子零組件",
       "overall": 73.84810126582279,
       "experimental_score": 68.93360159319074,
       "position_score": 60.0,
@@ -344,7 +344,7 @@
     {
       "code": "6691",
       "name": "洋基工程",
-      "industry": "31",
+      "industry": "其他電子",
       "overall": 74.86497890295358,
       "experimental_score": 68.90398206751054,
       "position_score": 45.0,
@@ -361,7 +361,7 @@
     {
       "code": "1795",
       "name": "美時",
-      "industry": "22",
+      "industry": "生技醫療",
       "overall": 75.915611814346,
       "experimental_score": 68.7282700421941,
       "position_score": 0.0,
@@ -380,7 +380,7 @@
     {
       "code": "1477",
       "name": "聚陽",
-      "industry": "04",
+      "industry": "紡織纖維",
       "overall": 69.25316455696202,
       "experimental_score": 68.6776898734177,
       "position_score": 60.0,
@@ -395,7 +395,7 @@
     {
       "code": "1210",
       "name": "大成",
-      "industry": "02",
+      "industry": "食品",
       "overall": 63.9789029535865,
       "experimental_score": 68.28831751054852,
       "position_score": 90.0,
@@ -410,7 +410,7 @@
     {
       "code": "2637",
       "name": "慧洋-KY",
-      "industry": "15",
+      "industry": "航運",
       "overall": 65.15611814345992,
       "experimental_score": 66.78002185051237,
       "position_score": 90.0,
@@ -425,7 +425,7 @@
     {
       "code": "3036",
       "name": "文曄",
-      "industry": "29",
+      "industry": "電子通路",
       "overall": 71.63713080168776,
       "experimental_score": 66.7040611814346,
       "position_score": 45.0,
@@ -442,7 +442,7 @@
     {
       "code": "2359",
       "name": "所羅門",
-      "industry": "31",
+      "industry": "其他電子",
       "overall": 73.55696202531645,
       "experimental_score": 65.79216772151898,
       "position_score": 25.0,
@@ -459,7 +459,7 @@
     {
       "code": "3044",
       "name": "健鼎",
-      "industry": "28",
+      "industry": "電子零組件",
       "overall": 71.72995780590718,
       "experimental_score": 65.63317965226248,
       "position_score": 45.0,
@@ -476,7 +476,7 @@
     {
       "code": "6526",
       "name": "達發",
-      "industry": "24",
+      "industry": "半導體",
       "overall": 70.86919831223628,
       "experimental_score": 64.95965189873417,
       "position_score": 45.0,
@@ -492,7 +492,7 @@
     {
       "code": "6491",
       "name": "晶碩",
-      "industry": "22",
+      "industry": "生技醫療",
       "overall": 60.793248945147674,
       "experimental_score": 64.87426160337552,
       "position_score": 90.0,
@@ -507,7 +507,7 @@
     {
       "code": "3135",
       "name": "凌航",
-      "industry": "24",
+      "industry": "半導體",
       "overall": 70.30379746835443,
       "experimental_score": 64.47906118143459,
       "position_score": 45.0,
@@ -524,7 +524,7 @@
     {
       "code": "8464",
       "name": "億豐",
-      "industry": "38",
+      "industry": "居家生活",
       "overall": 61.87341772151899,
       "experimental_score": 64.12365506329114,
       "position_score": 90.0,
@@ -539,7 +539,7 @@
     {
       "code": "2382",
       "name": "廣達",
-      "industry": "25",
+      "industry": "電腦及週邊設備",
       "overall": 68.61181434599156,
       "experimental_score": 64.1179588607595,
       "position_score": 45.0,
@@ -554,7 +554,7 @@
     {
       "code": "3596",
       "name": "智易",
-      "industry": "27",
+      "industry": "通信網路",
       "overall": 62.042194092827,
       "experimental_score": 63.99628164556962,
       "position_score": 90.0,
@@ -569,7 +569,7 @@
     {
       "code": "4585",
       "name": "達明",
-      "industry": "31",
+      "industry": "其他電子",
       "overall": 69.06751054852322,
       "experimental_score": 63.97613396624473,
       "position_score": 45.0,
@@ -585,7 +585,7 @@
     {
       "code": "5388",
       "name": "中磊",
-      "industry": "27",
+      "industry": "通信網路",
       "overall": 62.0126582278481,
       "experimental_score": 63.97117616033755,
       "position_score": 90.0,
@@ -600,7 +600,7 @@
     {
       "code": "8112",
       "name": "至上",
-      "industry": "29",
+      "industry": "電子通路",
       "overall": 63.0,
       "experimental_score": 63.8625,
       "position_score": 90.0,
@@ -615,7 +615,7 @@
     {
       "code": "4770",
       "name": "上品",
-      "industry": "21",
+      "industry": "化學",
       "overall": 63.025316455696206,
       "experimental_score": 63.227768987341776,
       "position_score": 90.0,
@@ -631,7 +631,7 @@
     {
       "code": "3029",
       "name": "零壹",
-      "industry": "30",
+      "industry": "資訊服務",
       "overall": 66.54430379746837,
       "experimental_score": 63.12515822784812,
       "position_score": 60.0,
@@ -647,7 +647,7 @@
     {
       "code": "6669",
       "name": "緯穎",
-      "industry": "25",
+      "industry": "電腦及週邊設備",
       "overall": 68.35021097046413,
       "experimental_score": 62.89559599156118,
       "position_score": 35.0,
@@ -663,7 +663,7 @@
     {
       "code": "2634",
       "name": "漢翔",
-      "industry": "15",
+      "industry": "航運",
       "overall": 65.73417721518987,
       "experimental_score": 62.77137206148282,
       "position_score": 45.0,
@@ -678,7 +678,7 @@
     {
       "code": "2603",
       "name": "長榮",
-      "industry": "15",
+      "industry": "航運",
       "overall": 60.35443037974684,
       "experimental_score": 62.698587251356244,
       "position_score": 90.0,
@@ -693,7 +693,7 @@
     {
       "code": "3706",
       "name": "神達",
-      "industry": "25",
+      "industry": "電腦及週邊設備",
       "overall": 66.74261603375527,
       "experimental_score": 62.529140295358644,
       "position_score": 45.0,
@@ -710,7 +710,7 @@
     {
       "code": "3704",
       "name": "合勤控",
-      "industry": "27",
+      "industry": "通信網路",
       "overall": 63.620253164556964,
       "experimental_score": 62.337631856540085,
       "position_score": 60.0,
@@ -725,7 +725,7 @@
     {
       "code": "3045",
       "name": "台灣大",
-      "industry": "27",
+      "industry": "通信網路",
       "overall": 60.08438818565401,
       "experimental_score": 62.33214662447257,
       "position_score": 90.0,
@@ -740,7 +740,7 @@
     {
       "code": "5469",
       "name": "瀚宇博",
-      "industry": "28",
+      "industry": "電子零組件",
       "overall": 62.210970464135016,
       "experimental_score": 62.04204041175614,
       "position_score": 90.0,
@@ -755,7 +755,7 @@
     {
       "code": "2851",
       "name": "中再保",
-      "industry": "17",
+      "industry": "金融保險",
       "overall": 59.90717299578059,
       "experimental_score": 61.69555356815263,
       "position_score": 90.0,
@@ -770,7 +770,7 @@
     {
       "code": "3413",
       "name": "京鼎",
-      "industry": "24",
+      "industry": "半導體",
       "overall": 66.83966244725738,
       "experimental_score": 61.534546413502106,
       "position_score": 45.0,
@@ -786,31 +786,31 @@
   ],
   "sectors": [
     {
-      "industry": "02",
+      "industry": "食品",
       "members": 3,
       "score": 98.125,
       "avg_momentum5": 2.4358015123192134
     },
     {
-      "industry": "22",
+      "industry": "生技醫療",
       "members": 10,
       "score": 84.0,
       "avg_momentum5": 3.8792046347957476
     },
     {
-      "industry": "04",
+      "industry": "紡織纖維",
       "members": 4,
       "score": 76.25,
       "avg_momentum5": 1.1105832998668574
     },
     {
-      "industry": "14",
+      "industry": "建材營造",
       "members": 7,
       "score": 75.35714285714286,
       "avg_momentum5": -0.3055574382208873
     },
     {
-      "industry": "37",
+      "industry": "運動休閒",
       "members": 5,
       "score": 70.375,
       "avg_momentum5": 0.1105654752801577
