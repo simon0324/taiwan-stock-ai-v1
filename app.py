@@ -353,6 +353,35 @@ def percentile(values, value):
     return 100.0 * sum(v <= value for v in values) / len(values)
 
 
+def position_score(dist_ma20, dist_ma60, momentum5, volume_ratio, daily_change):
+    """進場位置分數（實驗）：貼近月線高分，追高低分，下跌中不給滿分。"""
+    if dist_ma20 < -5:
+        score, label = 35.0, "回檔觀察"
+    elif dist_ma20 <= 8:
+        score, label = 90.0, "位置適中"
+    elif dist_ma20 <= 15:
+        score, label = 60.0, "位置偏高"
+    else:
+        score, label = 25.0, "位置過高"
+    if momentum5 >= 15:
+        score -= 20
+    if volume_ratio >= 3 and daily_change > 3:
+        score -= 15
+    if daily_change <= -5 or dist_ma60 <= -8:
+        score = min(score, 45.0)
+        label = "待止穩"
+    return max(0.0, min(100.0, score)), label
+
+
+def fetch_industries():
+    try:
+        return {str(r.get("公司代號", "")).strip(): str(r.get("產業別", "")).strip()
+                for r in get_json(f"{OPEN}/opendata/t187ap03_L")}
+    except Exception:
+        DATA_WARNINGS.append("產業別資料取得失敗；族群分數以中性 50 分計算。")
+        return {}
+
+
 def build_scores(history):
     series = defaultdict(list)
     names = {}
@@ -369,6 +398,7 @@ def build_scores(history):
     institutional = fetch_institutional([dt.date.fromisoformat(d) for d in trading_days[-5:]])
     exclusions = fetch_exclusions()
     news = fetch_news()
+    industries = fetch_industries()
     raw = []
     for code, rows in series.items():
         if len(rows) < 20 or code in exclusions or code.startswith("00"):
@@ -383,6 +413,8 @@ def build_scores(history):
         ma5 = statistics.mean(closes[-5:])
         ma10 = statistics.mean(closes[-10:])
         ma20 = statistics.mean(closes[-20:])
+        ma60 = statistics.mean(closes[-60:]) if len(closes) >= 60 else ma20
+        daily_change = (closes[-1] / closes[-2] - 1) * 100 if len(closes) >= 2 else 0
         momentum5 = (closes[-1] / closes[-6] - 1) * 100 if len(closes) >= 6 else 0
         volume_ratio = values[-1] / statistics.mean(values[-20:]) if statistics.mean(values[-20:]) else 0
         trend = (int(closes[-1] > ma5) + int(ma5 > ma10) + int(ma10 > ma20)) / 3 * 100
@@ -403,6 +435,10 @@ def build_scores(history):
                     "revenue_10m_high": revenue_stats.get(code, {}).get("revenue_10m_high", False),
                     "split_adjusted": split_adjusted,
                     "momentum": momentum5, "volume_ratio": volume_ratio, "trend": trend, "atr": atr,
+                    "industry": industries.get(code, ""), "ma20": ma20, "ma60": ma60,
+                    "dist_ma20": (closes[-1] / ma20 - 1) * 100 if ma20 else 0,
+                    "dist_ma60": (closes[-1] / ma60 - 1) * 100 if ma60 else 0,
+                    "daily_change": daily_change,
                     "atr_pct": atr_pct, "news": news.get(code, 0)})
     for row in raw:
         avg_volume = statistics.mean(r.get("volume", 0) for r in series[row["code"]][-20:]) or 0
@@ -444,13 +480,38 @@ def build_scores(history):
         if row["revenue"] > 100:
             flags.append("營收基期異常留意")
         row["risk_flags"] = flags or ["一般"]
+    # 族群強弱（實驗）：族群 5 日平均動能與上漲家數比
+    sectors = defaultdict(list)
+    for row in raw:
+        if row["industry"]:
+            sectors[row["industry"]].append(row)
+    sector_stats = {}
+    for industry, members in sectors.items():
+        sector_stats[industry] = {
+            "industry": industry, "members": len(members),
+            "avg_momentum5": statistics.mean(m["momentum"] for m in members),
+            "up_ratio": sum(m["momentum"] > 0 for m in members) / len(members) * 100,
+        }
+    momentum_dist = [v["avg_momentum5"] for v in sector_stats.values()]
+    for stats in sector_stats.values():
+        stats["sector_score"] = .6 * percentile(momentum_dist, stats["avg_momentum5"]) + .4 * stats["up_ratio"]
+    for row in raw:
+        pos, label = position_score(row["dist_ma20"], row["dist_ma60"], row["momentum"],
+                                    row["volume_ratio"], row["daily_change"])
+        row["position_score"], row["position_label"] = pos, label
+        row["sector_score"] = sector_stats.get(row["industry"], {}).get("sector_score", 50.0)
+        row["experimental_score"] = .85 * row["overall"] + .10 * pos + .05 * row["sector_score"]
+        if label in ("位置過高", "待止穩") and label not in row["risk_flags"]:
+            row["risk_flags"] = [f for f in row["risk_flags"] if f != "一般"] + [label]
     return raw, latest_day
 
 
 def card(row, index, score_key):
     reasons = [f"營收年增 {row['revenue']:.1f}%", f"EPS {row['eps']:.2f}", f"5日動能 {row['momentum']:.1f}%",
                f"量能 {row['volume_ratio']:.2f}倍", f"投信連買 {row.get('trust_streak', 0)} 天",
-               f"法人籌碼 {row.get('institutional_score', 0):.0f} 分"]
+               f"法人籌碼 {row.get('institutional_score', 0):.0f} 分",
+               f"位置 {row.get('position_label', '')}（距月線 {row.get('dist_ma20', 0):+.1f}%）",
+               f"族群 {row.get('industry', '')} {row.get('sector_score', 0):.0f} 分"]
     risks = "、".join(row["risk_flags"])
     return f'''<article class="stock"><div class="rank">{index}</div><div class="stock-main"><h3>{html.escape(row['name'])} <small>{row['code']}</small></h3><p>{' · '.join(reasons)}</p><div class="levels"><span>參考區間 <b>{row['entry_low']:.2f}～{row['entry_high']:.2f}</b></span><span>固定停損 <b class="down">{row['fixed_stop']:.2f}</b></span><span>固定目標 <b class="up">{row['fixed_target']:.2f}</b></span><span>波動停損 <b class="down">{row['dynamic_stop']:.2f}</b></span><span>波動目標 <b class="up">{row['dynamic_target']:.2f}</b></span></div><p class="risk">風險：{risks}</p></div><div class="score">{row[score_key]:.1f}<small>分</small></div></article>'''
 
@@ -487,6 +548,44 @@ def update_tracking(rows, latest_day, limit):
     return f"已完成 {len(completed)} 筆追蹤，勝率 {wins / len(completed) * 100:.1f}%，平均報酬 {average:.2f}% 。"
 
 
+def update_factor_validation(rows, latest_day):
+    """實驗版 vs 正式版 Top 10 向前驗證（5 個交易日）。"""
+    path = DOCS / "factor_validation.json"
+    try:
+        records = json.loads(path.read_text(encoding="utf-8")).get("records", [])
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        records = []
+    prices = {r["code"]: r["price"] for r in rows}
+    for record in records:
+        if record.get("last_update") != latest_day.isoformat() and record.get("status") == "追蹤中":
+            record["age"] = record.get("age", 0) + 1
+        if record["code"] in prices:
+            record["latest_price"] = prices[record["code"]]
+            record["return_pct"] = (record["latest_price"] / record["entry_price"] - 1) * 100
+        if record.get("age", 0) >= 5:
+            record["status"] = "已完成"
+        record["last_update"] = latest_day.isoformat()
+    if not any(r.get("date") == latest_day.isoformat() for r in records):
+        for version, key in (("official", "overall"), ("experimental", "experimental_score")):
+            for row in sorted(rows, key=lambda r: r[key], reverse=True)[:10]:
+                records.append({"date": latest_day.isoformat(), "version": version, "code": row["code"],
+                                "name": row["name"], "entry_price": row["price"], "latest_price": row["price"],
+                                "return_pct": 0, "age": 0, "status": "追蹤中",
+                                "position_score": row.get("position_score"), "sector_score": row.get("sector_score"),
+                                "last_update": latest_day.isoformat()})
+    records = records[-1000:]
+    summary = {}
+    for version in ("official", "experimental"):
+        done = [r for r in records if r["version"] == version and r.get("status") == "已完成"]
+        summary[version] = {"completed": len(done),
+                            "win_rate": (sum(r["return_pct"] > 0 for r in done) / len(done) * 100) if done else None,
+                            "average_return": statistics.mean(r["return_pct"] for r in done) if done else None}
+    DOCS.mkdir(exist_ok=True)
+    path.write_text(json.dumps({"market_date": latest_day.isoformat(), "summary": summary, "records": records},
+                               ensure_ascii=False, indent=2), encoding="utf-8")
+    return summary
+
+
 def render(rows, latest_day, market_rows):
     labels = [("stable", "穩健 Top 5"), ("growth", "成長 Top 5"), ("strong", "強勢 Top 5"), ("overall", "綜合 Top 5")]
     breadth = sum(r["trend"] >= 66 for r in rows) / len(rows) * 100 if rows else 0
@@ -513,6 +612,33 @@ def render(rows, latest_day, market_rows):
         top = sorted(rows, key=lambda r: r[key], reverse=True)[:limit]
         shown_label = label.replace("Top 5", f"Top {limit}")
         sections.append(f'<section id="{key}"><h2>{shown_label}</h2>{"".join(card(r, i + 1, key) for i, r in enumerate(top))}</section>')
+    exp_top = sorted(rows, key=lambda r: r["experimental_score"], reverse=True)[:10]
+    sections.append(f'<section id="experimental"><h2>實驗版 Top 10（位置＋族群，未併入正式排名）</h2>{"".join(card(r, i + 1, "experimental_score") for i, r in enumerate(exp_top))}</section>')
+    sector_members = defaultdict(list)
+    for r in rows:
+        if r.get("industry"):
+            sector_members[r["industry"]].append(r)
+    sector_rows = sorted(
+        ({"industry": k, "members": len(v), "score": v[0]["sector_score"],
+          "avg_momentum5": statistics.mean(m["momentum"] for m in v),
+          "leader": max(v, key=lambda m: m["experimental_score"])} for k, v in sector_members.items()),
+        key=lambda x: x["score"], reverse=True)[:5]
+    sector_html = "".join(
+        f'<p>{html.escape(x["industry"])}：族群分 {x["score"]:.0f}，5日平均動能 {x["avg_momentum5"]:+.1f}%，'
+        f'代表股 {html.escape(x["leader"]["name"])} {x["leader"]["code"]}</p>' for x in sector_rows)
+    sections.append(f'<section id="sectors"><h2>族群熱度 Top 5（實驗）</h2>{sector_html}</section>')
+    factor_summary = update_factor_validation(rows, latest_day)
+    sections.append(f'<section><h2>因子向前驗證</h2><p>正式版完成 {factor_summary["official"]["completed"]} 筆，'
+                    f'實驗版完成 {factor_summary["experimental"]["completed"]} 筆；滿 5 個交易日後比較勝率與平均報酬，'
+                    f'累積 60 個交易日且實驗版勝出才考慮升正式版。</p></section>')
+    (DOCS / "experimental_rank.json").write_text(json.dumps(
+        {"market_date": latest_day.isoformat(),
+         "ranking": [{k: r.get(k) for k in ("code", "name", "industry", "overall", "experimental_score",
+                                            "position_score", "position_label", "dist_ma20", "dist_ma60",
+                                            "sector_score", "risk_flags")} for r in
+                     sorted(rows, key=lambda r: r["experimental_score"], reverse=True)[:50]],
+         "sectors": [{k: x[k] for k in ("industry", "members", "score", "avg_momentum5")} for x in sector_rows]},
+        ensure_ascii=False, indent=2), encoding="utf-8")
     stamp = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
     page = f'''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>台股 AI 選股 V2</title><style>
 :root{{--bg:#f4f6f9;--card:#fff;--ink:#172033;--muted:#667085;--brand:#1d4ed8;--up:#dc2626;--down:#15803d}}*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans TC",sans-serif}}main{{max-width:920px;margin:auto;padding:24px 16px 60px}}header{{background:linear-gradient(135deg,#172554,#2563eb);color:white;border-radius:22px;padding:28px;margin-bottom:18px}}h1{{margin:0 0 8px;font-size:clamp(26px,6vw,40px)}}header p{{margin:5px 0;opacity:.9}}.market{{background:#fff7ed;color:#9a3412;padding:13px 15px;border-radius:14px;margin:14px 0;font-weight:700}}.history{{background:#eef2ff;color:#3730a3;padding:13px 15px;border-radius:14px;margin:10px 0}}nav{{display:flex;gap:8px;overflow:auto;margin:16px 0}}nav a{{white-space:nowrap;background:white;color:var(--brand);padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700}}section{{margin-top:28px}}h2{{font-size:21px}}.stock{{display:grid;grid-template-columns:34px 1fr auto;align-items:start;gap:12px;background:var(--card);padding:16px;margin:10px 0;border-radius:16px;box-shadow:0 3px 16px #1720330d}}.rank{{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-weight:800}}h3{{margin:0 0 5px}}h3 small{{color:var(--muted);font-weight:500}}.stock p{{margin:0;color:var(--muted);font-size:13px;line-height:1.5}}.levels{{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}}.levels span{{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:6px 8px;font-size:12px}}.up{{color:var(--up)}}.down{{color:var(--down)}}.risk{{color:#9a3412!important}}.score{{font-size:24px;font-weight:800;color:var(--brand)}}.score small{{font-size:12px;margin-left:2px}}footer{{color:var(--muted);font-size:12px;margin-top:30px;line-height:1.6}}@media(max-width:600px){{.stock{{grid-template-columns:30px 1fr}}.score{{grid-column:2;font-size:18px}}}}
