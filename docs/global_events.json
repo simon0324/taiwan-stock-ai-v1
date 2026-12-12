@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-12T16:24:43.021504+08:00",
+  "as_of": "2026-12-12T20:40:07.578814+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,69 @@
     }
   ],
   "events": [
+    {
+      "id": "cec07dd4ceaf98700faeee49",
+      "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",
+      "url": "https://www.cna.com.tw/news/aopl/202612120147.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-12T18:14:16+08:00",
+      "first_seen_at": "2026-12-12T20:40:07.578814+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "7065709fee0f35ccd43f8f3b",
+      "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
+      "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-12T17:21:33+08:00",
+      "first_seen_at": "2026-12-12T20:40:07.578814+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "9042cafb2098a732722910d4",
+      "title": "美國擴大出口管制項目　納入量子運算相關科技",
+      "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-12T16:08:05+08:00",
+      "first_seen_at": "2026-12-12T20:40:07.578814+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "442e22dacf8cd2f4730bcf9f",
       "title": "美調查進口電池及儲能系統　不排除加徵關稅",

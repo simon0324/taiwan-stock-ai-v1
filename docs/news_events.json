@@ -143,6 +143,19 @@
     "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
   },
   {
+    "id": "235a6aaa27f7ccfc7b2de695",
+    "code": "2323",
+    "title": "公告本公司取得有價證券",
+    "published_at": "2026-12-11T17:07:21+08:00",
+    "first_seen_at": "2026-12-12T20:40:04.137152+08:00",
+    "source": "證交所・公司重大訊息",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+    "official": true,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
     "id": "5c5d63e5bc2526c59c55928c",
     "code": "2637",
     "title": "公告本公司取消前於2026年10月16日董事會核准處分\r\n散裝貨輪MV Daiwan Wisdom, MV Paiwan Wisdom案",
@@ -213,6 +226,19 @@
     "title": "公告本公司於新竹縣「國際AI智慧園區」產業專區二興建商辦大樓-簽訂工程承攬合約",
     "published_at": "2026-12-11T16:54:47+08:00",
     "first_seen_at": "2026-12-12T16:24:41.585934+08:00",
+    "source": "證交所・公司重大訊息",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+    "official": true,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "ed377f864e4e6653df4fd098",
+    "code": "3711",
+    "title": "代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元",
+    "published_at": "2026-12-11T16:32:45+08:00",
+    "first_seen_at": "2026-12-12T20:40:04.137152+08:00",
     "source": "證交所・公司重大訊息",
     "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
     "official": true,
@@ -492,6 +518,19 @@
     "category": "待查證",
     "direction": 0,
     "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "1054fb7a0912cc7ffefc24a1",
+    "code": "6770",
+    "title": "澄清媒體有關本公司之報導",
+    "published_at": "2026-12-11T13:20:02+08:00",
+    "first_seen_at": "2026-12-12T20:40:04.137152+08:00",
+    "source": "證交所・公司重大訊息",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+    "official": true,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "含推測、否認或澄清語句，僅列入觀察"
   },
   {
     "id": "ec1365081b2cf4959ce9633c",

@@ -1677,7 +1677,7 @@
     "name": "新代",
     "entry_price": 1245.0,
     "latest_price": 1245.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-11"
@@ -1688,7 +1688,7 @@
     "name": "美時",
     "entry_price": 129.5,
     "latest_price": 129.5,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-11"
@@ -1699,7 +1699,7 @@
     "name": "藥華藥",
     "entry_price": 1285.0,
     "latest_price": 1285.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-11"
