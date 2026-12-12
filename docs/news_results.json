@@ -1,7 +1,7 @@
 {
   "rules_version": "events-1",
   "market_date": "2026-12-11",
-  "as_of": "2026-12-12T20:40:04.137152+08:00",
+  "as_of": "2026-12-12T21:08:39.133237+08:00",
   "sources": [
     {
       "source": "證交所・公司重大訊息",
@@ -11329,6 +11329,12 @@
       "volume_ratio": 1.956872251258691,
       "trend": 66.66666666666666,
       "atr": 102.14285714285714,
+      "industry": "05",
+      "ma20": 1253.0,
+      "ma60": 1650.0,
+      "dist_ma20": -0.6384676775738174,
+      "dist_ma60": -24.545454545454547,
+      "daily_change": -4.230769230769226,
       "atr_pct": 8.204245553643144,
       "news": 0,
       "institutional_intensity": 0.1350011589947652,
@@ -11348,8 +11354,13 @@
       "dynamic_target": 1494.0,
       "risk_flags": [
         "波動偏高",
-        "營收基期異常留意"
-      ]
+        "營收基期異常留意",
+        "待止穩"
+      ],
+      "position_score": 45.0,
+      "position_label": "待止穩",
+      "sector_score": 15.0,
+      "experimental_score": 74.52320675105486
     },
     {
       "code": "6446",
@@ -11371,6 +11382,12 @@
       "volume_ratio": 0.9042794349800456,
       "trend": 66.66666666666666,
       "atr": 73.92857142857143,
+      "industry": "22",
+      "ma20": 1225.25,
+      "ma60": 1222.5,
+      "dist_ma20": 4.876555804937777,
+      "dist_ma60": 5.112474437627812,
+      "daily_change": -3.018867924528301,
       "atr_pct": 5.75319622012229,
       "news": 1,
       "institutional_intensity": 0.10299973645487813,
@@ -11391,7 +11408,11 @@
       "risk_flags": [
         "波動偏高",
         "營收基期異常留意"
-      ]
+      ],
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "sector_score": 84.0,
+      "experimental_score": 81.86708860759494
     },
     {
       "code": "6957",
@@ -11413,6 +11434,12 @@
       "volume_ratio": 1.6375697272497336,
       "trend": 100.0,
       "atr": 37.75,
+      "industry": "20",
+      "ma20": 430.075,
+      "ma60": 399.48333333333335,
+      "dist_ma20": 17.886415160146484,
+      "dist_ma60": 26.913930493554172,
+      "daily_change": -5.586592178770955,
       "atr_pct": 7.445759368836293,
       "news": 0,
       "institutional_intensity": 0.13354804700003364,
@@ -11431,8 +11458,13 @@
       "dynamic_stop": 456.3,
       "dynamic_target": 608.4,
       "risk_flags": [
-        "波動偏高"
-      ]
+        "波動偏高",
+        "待止穩"
+      ],
+      "position_score": 25.0,
+      "position_label": "待止穩",
+      "sector_score": 38.888888888888886,
+      "experimental_score": 71.7020393811533
     },
     {
       "code": "2395",
@@ -11454,6 +11486,12 @@
       "volume_ratio": 1.137497437881105,
       "trend": 66.66666666666666,
       "atr": 37.5,
+      "industry": "25",
+      "ma20": 601.65,
+      "ma60": 651.6,
+      "dist_ma20": 7.8700241003905935,
+      "dist_ma60": -0.399017802332724,
+      "daily_change": -3.70919881305638,
       "atr_pct": 5.778120184899846,
       "news": 0,
       "institutional_intensity": 0.058114938174862275,
@@ -11473,7 +11511,11 @@
       "dynamic_target": 761.5,
       "risk_flags": [
         "波動偏高"
-      ]
+      ],
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "sector_score": 25.958333333333336,
+      "experimental_score": 77.21479430379746
     },
     {
       "code": "6782",
@@ -11495,6 +11537,12 @@
       "volume_ratio": 0.7422715135959439,
       "trend": 100.0,
       "atr": 17.321428571428573,
+      "industry": "22",
+      "ma20": 305.6,
+      "ma60": 268.1166666666667,
+      "dist_ma20": 10.438481675392651,
+      "dist_ma60": 25.87803816746441,
+      "daily_change": -0.8810572687224627,
       "atr_pct": 5.132275132275133,
       "news": 0,
       "institutional_intensity": 0.07481767639004054,
@@ -11514,7 +11562,11 @@
       "dynamic_target": 389.4642857142858,
       "risk_flags": [
         "波動偏高"
-      ]
+      ],
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "sector_score": 84.0,
+      "experimental_score": 76.56814345991562
     }
   ]
 }
