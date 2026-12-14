@@ -9481,5 +9481,456 @@
         ]
       }
     ]
+  },
+  {
+    "market_date": "2026-12-14",
+    "observed_at": "2026-12-14T18:05:20.648247+08:00",
+    "rules_version": "events-1",
+    "sources": [
+      {
+        "source": "證交所・公司重大訊息",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・產經",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・科技",
+        "status": "ok",
+        "invalid_rows": 0
+      }
+    ],
+    "original": [
+      {
+        "code": "2345",
+        "name": "智邦",
+        "price": 1655.0,
+        "avg_value": 9993040932.7,
+        "revenue": 106.60687741081746,
+        "eps": 58.09,
+        "foreign": -1306957.0,
+        "trust": 579000.0,
+        "foreign_5d": -6950235.0,
+        "trust_5d": 5963548.0,
+        "dealer_5d": -149545.0,
+        "trust_streak": 1,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 13.745704467353947,
+        "volume_ratio": 1.1657241265649998,
+        "trend": 100.0,
+        "atr": 147.14285714285714,
+        "industry": "通信網路",
+        "ma20": 1523.25,
+        "ma60": 1703.9166666666667,
+        "dist_ma20": 8.649269653700964,
+        "dist_ma60": -2.8708367975742166,
+        "daily_change": 7.817589576547235,
+        "atr_pct": 8.890807078118256,
+        "news": 0,
+        "institutional_intensity": 0.0589692240276201,
+        "trust_volume_ratio": 0.18312927284122774,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 80.20565552699229,
+        "stable": 87.0629820051414,
+        "growth": 87.9254498714653,
+        "strong": 86.09640102827764,
+        "overall": 87.02827763496144,
+        "entry_low": 1646.725,
+        "entry_high": 1663.2749999999999,
+        "fixed_stop": 1572.25,
+        "fixed_target": 1787.4,
+        "dynamic_stop": 1489.5,
+        "dynamic_target": 1986.0,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 65.69444444444444,
+        "experimental_score": 83.25875821193945
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "price": 676.0,
+        "avg_value": 1757342278.5,
+        "revenue": 97.54167188203917,
+        "eps": 16.21,
+        "foreign": -1526306.0,
+        "trust": 1829000.0,
+        "foreign_5d": -3497516.0,
+        "trust_5d": 3515835.0,
+        "dealer_5d": 118872.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 11.735537190082646,
+        "volume_ratio": 2.421812295799722,
+        "trend": 100.0,
+        "atr": 38.07142857142857,
+        "industry": "電腦及週邊設備",
+        "ma20": 606.45,
+        "ma60": 651.9833333333333,
+        "dist_ma20": 11.468381564844577,
+        "dist_ma60": 3.68363199468289,
+        "daily_change": 4.160246533127898,
+        "atr_pct": 5.631868131868131,
+        "news": 0,
+        "institutional_intensity": 0.12918799305694745,
+        "trust_volume_ratio": 0.24743175461274972,
+        "revenue_clipped": 97.54167188203917,
+        "revenue_score": 86.37532133676092,
+        "institutional_score": 91.25964010282776,
+        "stable": 85.93830334190231,
+        "growth": 85.30848329048843,
+        "strong": 88.74035989717224,
+        "overall": 86.662382176521,
+        "entry_low": 672.62,
+        "entry_high": 679.3799999999999,
+        "fixed_stop": 642.1999999999999,
+        "fixed_target": 730.08,
+        "dynamic_stop": 618.8928571428571,
+        "dynamic_target": 790.2142857142858,
+        "risk_flags": [
+          "波動偏高"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 33.16666666666667,
+        "experimental_score": 81.32135818337619
+      },
+      {
+        "code": "7750",
+        "name": "新代",
+        "price": 1325.0,
+        "avg_value": 669398349.25,
+        "revenue": 146.2103693681878,
+        "eps": 66.59,
+        "foreign": -233913.0,
+        "trust": 287000.0,
+        "foreign_5d": 24125.0,
+        "trust_5d": 311000.0,
+        "dealer_5d": 19222.0,
+        "trust_streak": 2,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 11.344537815126055,
+        "volume_ratio": 2.019873549904784,
+        "trend": 66.66666666666666,
+        "atr": 103.57142857142857,
+        "industry": "電機機械",
+        "ma20": 1250.25,
+        "ma60": 1634.25,
+        "dist_ma20": 5.97880423915218,
+        "dist_ma60": -18.923053388404465,
+        "daily_change": 6.425702811244971,
+        "atr_pct": 7.816711590296496,
+        "news": 0,
+        "institutional_intensity": 0.18616767990246438,
+        "trust_volume_ratio": 0.11574166683258787,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 96.65809768637533,
+        "stable": 84.20094258783205,
+        "growth": 85.47043701799485,
+        "strong": 87.95586975149959,
+        "overall": 85.8757497857755,
+        "entry_low": 1318.375,
+        "entry_high": 1331.6249999999998,
+        "fixed_stop": 1258.75,
+        "fixed_target": 1431.0,
+        "dynamic_stop": 1192.5,
+        "dynamic_target": 1590.0,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意",
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 26.940789473684212,
+        "experimental_score": 78.84142679159338
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "price": 5025.0,
+        "avg_value": 7737936216.0,
+        "revenue": 103.92656325212158,
+        "eps": 45.03,
+        "foreign": -561455.0,
+        "trust": 257000.0,
+        "foreign_5d": -630833.0,
+        "trust_5d": 939205.0,
+        "dealer_5d": -47354.0,
+        "trust_streak": 3,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 9.477124183006547,
+        "volume_ratio": 1.4734924205531859,
+        "trend": 66.66666666666666,
+        "atr": 482.14285714285717,
+        "industry": "電子零組件",
+        "ma20": 4662.0,
+        "ma60": 5717.5,
+        "dist_ma20": 7.786357786357789,
+        "dist_ma60": -12.111937035417576,
+        "daily_change": 6.4618644067796716,
+        "atr_pct": 9.594882729211088,
+        "news": 0,
+        "institutional_intensity": 0.08916321967763009,
+        "trust_volume_ratio": 0.11102057442498295,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 86.37532133676092,
+        "stable": 81.61739502999143,
+        "growth": 83.09254498714654,
+        "strong": 84.69108826049701,
+        "overall": 83.13367609254499,
+        "entry_low": 4999.875,
+        "entry_high": 5050.124999999999,
+        "fixed_stop": 4773.75,
+        "fixed_target": 5427.0,
+        "dynamic_stop": 4522.5,
+        "dynamic_target": 6030.0,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意",
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 7.489035087719298,
+        "experimental_score": 75.5380764330492
+      },
+      {
+        "code": "6691",
+        "name": "洋基工程",
+        "price": 548.0,
+        "avg_value": 386465791.45,
+        "revenue": 151.01649800595663,
+        "eps": 30.62,
+        "foreign": -248548.0,
+        "trust": 323000.0,
+        "foreign_5d": -509603.0,
+        "trust_5d": 760000.0,
+        "dealer_5d": 2968.0,
+        "trust_streak": 1,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 2.4299065420560817,
+        "volume_ratio": 1.0544714616810362,
+        "trend": 66.66666666666666,
+        "atr": 34.0,
+        "industry": "其他電子",
+        "ma20": 531.45,
+        "ma60": 613.0,
+        "dist_ma20": 3.1141217424028422,
+        "dist_ma60": -10.603588907014682,
+        "daily_change": 3.201506591337089,
+        "atr_pct": 6.204379562043796,
+        "news": 0,
+        "institutional_intensity": 0.17305451429040142,
+        "trust_volume_ratio": 0.20814272127300087,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 95.37275064267352,
+        "stable": 81.23179091688088,
+        "growth": 82.42416452442158,
+        "strong": 81.52913453299058,
+        "overall": 81.72836332476435,
+        "entry_low": 545.26,
+        "entry_high": 550.7399999999999,
+        "fixed_stop": 520.6,
+        "fixed_target": 591.84,
+        "dynamic_stop": 497.0,
+        "dynamic_target": 650.0,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意",
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 23.0,
+        "experimental_score": 75.1191088260497
+      }
+    ],
+    "message": [
+      {
+        "code": "2345",
+        "name": "智邦",
+        "original_score": 87.02827763496144,
+        "message_score": 50.0,
+        "score": 83.3254498714653,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "b4b4e23b452d0a3a9dd0cd32",
+            "code": "2345",
+            "title": "公告本公司於新竹縣「國際AI智慧園區」產業專區二興建商辦大樓-簽訂工程承攬合約",
+            "published_at": "2026-12-11T16:54:47+08:00",
+            "first_seen_at": "2026-12-12T16:24:41.585934+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "original_score": 86.662382176521,
+        "message_score": 50.0,
+        "score": 82.99614395886891,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "7750",
+        "name": "新代",
+        "original_score": 85.8757497857755,
+        "message_score": 50.0,
+        "score": 82.28817480719795,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "original_score": 83.13367609254499,
+        "message_score": 50.0,
+        "score": 79.82030848329049,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "4f2b8f184c8d4cab4d9c9c01",
+            "code": "3653",
+            "title": "有關本公司部分資訊系統遭受攻擊之說明",
+            "published_at": "2026-12-11T10:56:17+08:00",
+            "first_seen_at": "2026-12-12T16:24:41.585934+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "6691",
+        "name": "洋基工程",
+        "original_score": 81.72836332476435,
+        "message_score": 50.0,
+        "score": 78.55552699228791,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      }
+    ]
   }
 ]

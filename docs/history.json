@@ -4,1342 +4,1342 @@
     "code": "7711",
     "name": "永擎",
     "entry_price": 575.0,
-    "latest_price": 348.5,
-    "return_pct": -39.391304347826086,
+    "latest_price": 328.0,
+    "return_pct": -42.95652173913044,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-01",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 314.5,
-    "latest_price": 242.5,
-    "return_pct": -22.893481717011134,
+    "latest_price": 236.0,
+    "return_pct": -24.960254372019076,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-01",
     "code": "3167",
     "name": "大量",
     "entry_price": 800.0,
-    "latest_price": 558.0,
-    "return_pct": -30.25,
+    "latest_price": 522.0,
+    "return_pct": -34.75,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-01",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 278.5,
-    "latest_price": 183.5,
-    "return_pct": -34.11131059245961,
+    "latest_price": 169.5,
+    "return_pct": -39.13824057450629,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-01",
     "code": "6531",
     "name": "愛普*",
     "entry_price": 958.0,
-    "latest_price": 438.0,
-    "return_pct": -54.27974947807933,
+    "latest_price": 430.0,
+    "return_pct": -55.11482254697286,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-02",
     "code": "7711",
     "name": "永擎",
     "entry_price": 610.0,
-    "latest_price": 348.5,
-    "return_pct": -42.868852459016395,
+    "latest_price": 328.0,
+    "return_pct": -46.22950819672131,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-02",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7050.0,
-    "latest_price": 3175.0,
-    "return_pct": -54.96453900709219,
+    "latest_price": 3080.0,
+    "return_pct": -56.312056737588655,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-02",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 281.5,
-    "latest_price": 183.5,
-    "return_pct": -34.81349911190053,
+    "latest_price": 169.5,
+    "return_pct": -39.786856127886324,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-02",
     "code": "3661",
     "name": "世芯-KY",
     "entry_price": 4200.0,
-    "latest_price": 3765.0,
-    "return_pct": -10.357142857142854,
+    "latest_price": 4040.0,
+    "return_pct": -3.809523809523807,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-02",
     "code": "4967",
     "name": "十銓",
     "entry_price": 278.0,
-    "latest_price": 204.5,
-    "return_pct": -26.43884892086331,
+    "latest_price": 197.0,
+    "return_pct": -29.136690647482013,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-03",
     "code": "7711",
     "name": "永擎",
     "entry_price": 575.0,
-    "latest_price": 348.5,
-    "return_pct": -39.391304347826086,
+    "latest_price": 328.0,
+    "return_pct": -42.95652173913044,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-03",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7000.0,
-    "latest_price": 3175.0,
-    "return_pct": -54.642857142857146,
+    "latest_price": 3080.0,
+    "return_pct": -56.00000000000001,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-03",
     "code": "6442",
     "name": "光聖",
     "entry_price": 1770.0,
-    "latest_price": 898.0,
-    "return_pct": -49.26553672316384,
+    "latest_price": 870.0,
+    "return_pct": -50.847457627118644,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-03",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 277.0,
-    "latest_price": 183.5,
-    "return_pct": -33.754512635379065,
+    "latest_price": 169.5,
+    "return_pct": -38.808664259927795,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-03",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 500.0,
-    "latest_price": 313.0,
-    "return_pct": -37.4,
+    "latest_price": 303.5,
+    "return_pct": -39.300000000000004,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-04",
     "code": "7711",
     "name": "永擎",
     "entry_price": 632.0,
-    "latest_price": 348.5,
-    "return_pct": -44.85759493670886,
+    "latest_price": 328.0,
+    "return_pct": -48.10126582278481,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-04",
     "code": "2382",
     "name": "廣達",
     "entry_price": 345.0,
-    "latest_price": 261.5,
-    "return_pct": -24.20289855072464,
+    "latest_price": 265.0,
+    "return_pct": -23.188405797101453,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-04",
     "code": "3661",
     "name": "世芯-KY",
     "entry_price": 4220.0,
-    "latest_price": 3765.0,
-    "return_pct": -10.781990521327012,
+    "latest_price": 4040.0,
+    "return_pct": -4.265402843601896,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-04",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7075.0,
-    "latest_price": 3175.0,
-    "return_pct": -55.12367491166077,
+    "latest_price": 3080.0,
+    "return_pct": -56.466431095406364,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-04",
     "code": "3167",
     "name": "大量",
     "entry_price": 803.0,
-    "latest_price": 558.0,
-    "return_pct": -30.510585305105852,
+    "latest_price": 522.0,
+    "return_pct": -34.993773349937726,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-07",
     "code": "7711",
     "name": "永擎",
     "entry_price": 660.0,
-    "latest_price": 348.5,
-    "return_pct": -47.196969696969695,
+    "latest_price": 328.0,
+    "return_pct": -50.303030303030305,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-07",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 297.0,
-    "latest_price": 183.5,
-    "return_pct": -38.215488215488215,
+    "latest_price": 169.5,
+    "return_pct": -42.92929292929293,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-07",
     "code": "8996",
     "name": "高力",
     "entry_price": 1240.0,
-    "latest_price": 1215.0,
-    "return_pct": -2.0161290322580627,
+    "latest_price": 1165.0,
+    "return_pct": -6.048387096774189,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-07",
     "code": "2330",
     "name": "台積電",
     "entry_price": 2460.0,
-    "latest_price": 2010.0,
-    "return_pct": -18.292682926829272,
+    "latest_price": 2050.0,
+    "return_pct": -16.666666666666664,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-07",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7000.0,
-    "latest_price": 3175.0,
-    "return_pct": -54.642857142857146,
+    "latest_price": 3080.0,
+    "return_pct": -56.00000000000001,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-08",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 298.5,
-    "latest_price": 183.5,
-    "return_pct": -38.52596314907872,
+    "latest_price": 169.5,
+    "return_pct": -43.21608040201005,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-08",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7700.0,
-    "latest_price": 3175.0,
-    "return_pct": -58.76623376623377,
+    "latest_price": 3080.0,
+    "return_pct": -60.0,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-08",
     "code": "3167",
     "name": "大量",
     "entry_price": 938.0,
-    "latest_price": 558.0,
-    "return_pct": -40.511727078891255,
+    "latest_price": 522.0,
+    "return_pct": -44.34968017057569,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-09",
     "code": "7610",
     "name": "聯友金屬-創",
     "entry_price": 2030.0,
-    "latest_price": 705.0,
-    "return_pct": -65.27093596059113,
+    "latest_price": 673.0,
+    "return_pct": -66.84729064039409,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-09",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 306.5,
-    "latest_price": 183.5,
-    "return_pct": -40.1305057096248,
+    "latest_price": 169.5,
+    "return_pct": -44.698205546492666,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-09",
     "code": "6515",
     "name": "穎崴",
     "entry_price": 7280.0,
-    "latest_price": 3175.0,
-    "return_pct": -56.387362637362635,
+    "latest_price": 3080.0,
+    "return_pct": -57.692307692307686,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-09",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 534.0,
-    "latest_price": 313.0,
-    "return_pct": -41.38576779026217,
+    "latest_price": 303.5,
+    "return_pct": -43.164794007490634,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-09",
     "code": "3167",
     "name": "大量",
     "entry_price": 900.0,
-    "latest_price": 558.0,
-    "return_pct": -38.0,
+    "latest_price": 522.0,
+    "return_pct": -42.00000000000001,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-10",
     "code": "7610",
     "name": "聯友金屬-創",
     "entry_price": 2035.0,
-    "latest_price": 705.0,
-    "return_pct": -65.35626535626535,
+    "latest_price": 673.0,
+    "return_pct": -66.92874692874693,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-10",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 312.0,
-    "latest_price": 183.5,
-    "return_pct": -41.18589743589743,
+    "latest_price": 169.5,
+    "return_pct": -45.67307692307693,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-10",
     "code": "3443",
     "name": "創意",
     "entry_price": 6225.0,
-    "latest_price": 5915.0,
-    "return_pct": -4.979919678714861,
+    "latest_price": 5985.0,
+    "return_pct": -3.855421686746985,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-11",
     "code": "3443",
     "name": "創意",
     "entry_price": 6120.0,
-    "latest_price": 5915.0,
-    "return_pct": -3.3496732026143783,
+    "latest_price": 5985.0,
+    "return_pct": -2.2058823529411797,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-11",
     "code": "6531",
     "name": "愛普*",
     "entry_price": 988.0,
-    "latest_price": 438.0,
-    "return_pct": -55.66801619433198,
+    "latest_price": 430.0,
+    "return_pct": -56.477732793522264,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-11",
     "code": "3006",
     "name": "晶豪科",
     "entry_price": 290.5,
-    "latest_price": 183.5,
-    "return_pct": -36.83304647160068,
+    "latest_price": 169.5,
+    "return_pct": -41.65232358003442,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-14",
     "code": "3443",
     "name": "創意",
     "entry_price": 6400.0,
-    "latest_price": 5915.0,
-    "return_pct": -7.578125000000002,
+    "latest_price": 5985.0,
+    "return_pct": -6.484374999999998,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-14",
     "code": "2855",
     "name": "統一證",
     "entry_price": 52.9,
-    "latest_price": 46.6,
-    "return_pct": -11.909262759924378,
+    "latest_price": 46.85,
+    "return_pct": -11.436672967863892,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-14",
     "code": "3044",
     "name": "健鼎",
     "entry_price": 510.0,
-    "latest_price": 482.0,
-    "return_pct": -5.490196078431375,
+    "latest_price": 485.5,
+    "return_pct": -4.803921568627456,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-15",
     "code": "3443",
     "name": "創意",
     "entry_price": 6035.0,
-    "latest_price": 5915.0,
-    "return_pct": -1.988400994200501,
+    "latest_price": 5985.0,
+    "return_pct": -0.8285004142502106,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-15",
     "code": "6214",
     "name": "精誠",
     "entry_price": 190.0,
-    "latest_price": 176.0,
-    "return_pct": -7.36842105263158,
+    "latest_price": 189.0,
+    "return_pct": -0.5263157894736858,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-15",
     "code": "6416",
     "name": "瑞祺電通",
     "entry_price": 118.0,
-    "latest_price": 121.0,
-    "return_pct": 2.5423728813559254,
+    "latest_price": 133.0,
+    "return_pct": 12.711864406779672,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-16",
     "code": "6672",
     "name": "騰輝電子-KY",
     "entry_price": 304.0,
-    "latest_price": 339.0,
-    "return_pct": 11.513157894736835,
+    "latest_price": 327.5,
+    "return_pct": 7.7302631578947345,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-16",
     "code": "3044",
     "name": "健鼎",
     "entry_price": 504.0,
-    "latest_price": 482.0,
-    "return_pct": -4.36507936507936,
+    "latest_price": 485.5,
+    "return_pct": -3.6706349206349187,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-16",
     "code": "6214",
     "name": "精誠",
     "entry_price": 191.0,
-    "latest_price": 176.0,
-    "return_pct": -7.853403141361259,
+    "latest_price": 189.0,
+    "return_pct": -1.0471204188481686,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-17",
     "code": "3443",
     "name": "創意",
     "entry_price": 6500.0,
-    "latest_price": 5915.0,
-    "return_pct": -8.999999999999996,
+    "latest_price": 5985.0,
+    "return_pct": -7.923076923076922,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-17",
     "code": "3036",
     "name": "文曄",
     "entry_price": 204.0,
-    "latest_price": 164.0,
-    "return_pct": -19.6078431372549,
+    "latest_price": 166.5,
+    "return_pct": -18.38235294117647,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-17",
     "code": "2395",
     "name": "研華",
     "entry_price": 686.0,
-    "latest_price": 649.0,
-    "return_pct": -5.393586005830908,
+    "latest_price": 676.0,
+    "return_pct": -1.4577259475218707,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-18",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 650.0,
-    "latest_price": 531.0,
-    "return_pct": -18.307692307692303,
+    "latest_price": 548.0,
+    "return_pct": -15.692307692307693,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-18",
     "code": "3443",
     "name": "創意",
     "entry_price": 7150.0,
-    "latest_price": 5915.0,
-    "return_pct": -17.272727272727273,
+    "latest_price": 5985.0,
+    "return_pct": -16.29370629370629,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-18",
     "code": "3702",
     "name": "大聯大",
     "entry_price": 114.5,
-    "latest_price": 79.8,
-    "return_pct": -30.305676855895204,
+    "latest_price": 80.0,
+    "return_pct": -30.13100436681223,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-18",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 540.0,
-    "latest_price": 313.0,
-    "return_pct": -42.03703703703704,
+    "latest_price": 303.5,
+    "return_pct": -43.7962962962963,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-18",
     "code": "7769",
     "name": "鴻勁",
     "entry_price": 6540.0,
-    "latest_price": 2750.0,
-    "return_pct": -57.95107033639144,
+    "latest_price": 2685.0,
+    "return_pct": -58.944954128440365,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-21",
     "code": "3443",
     "name": "創意",
     "entry_price": 7615.0,
-    "latest_price": 5915.0,
-    "return_pct": -22.324359816152327,
+    "latest_price": 5985.0,
+    "return_pct": -21.405121470781353,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-21",
     "code": "2855",
     "name": "統一證",
     "entry_price": 57.3,
-    "latest_price": 46.6,
-    "return_pct": -18.673647469458977,
+    "latest_price": 46.85,
+    "return_pct": -18.23734729493891,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-21",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 632.0,
-    "latest_price": 531.0,
-    "return_pct": -15.981012658227844,
+    "latest_price": 548.0,
+    "return_pct": -13.291139240506332,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-21",
     "code": "2360",
     "name": "致茂",
     "entry_price": 2375.0,
-    "latest_price": 1010.0,
-    "return_pct": -57.47368421052632,
+    "latest_price": 991.0,
+    "return_pct": -58.27368421052632,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-21",
     "code": "3036",
     "name": "文曄",
     "entry_price": 206.5,
-    "latest_price": 164.0,
-    "return_pct": -20.581113801452787,
+    "latest_price": 166.5,
+    "return_pct": -19.370460048426153,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-22",
     "code": "2360",
     "name": "致茂",
     "entry_price": 2440.0,
-    "latest_price": 1010.0,
-    "return_pct": -58.606557377049185,
+    "latest_price": 991.0,
+    "return_pct": -59.38524590163934,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-22",
     "code": "8996",
     "name": "高力",
     "entry_price": 1655.0,
-    "latest_price": 1215.0,
-    "return_pct": -26.586102719033235,
+    "latest_price": 1165.0,
+    "return_pct": -29.607250755287005,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-22",
     "code": "2855",
     "name": "統一證",
     "entry_price": 56.9,
-    "latest_price": 46.6,
-    "return_pct": -18.10193321616871,
+    "latest_price": 46.85,
+    "return_pct": -17.66256590509666,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-22",
     "code": "3044",
     "name": "健鼎",
     "entry_price": 539.0,
-    "latest_price": 482.0,
-    "return_pct": -10.575139146567714,
+    "latest_price": 485.5,
+    "return_pct": -9.92578849721707,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-22",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 635.0,
-    "latest_price": 531.0,
-    "return_pct": -16.37795275590551,
+    "latest_price": 548.0,
+    "return_pct": -13.700787401574798,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-23",
     "code": "3443",
     "name": "創意",
     "entry_price": 8385.0,
-    "latest_price": 5915.0,
-    "return_pct": -29.457364341085267,
+    "latest_price": 5985.0,
+    "return_pct": -28.622540250447226,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-23",
     "code": "2360",
     "name": "致茂",
     "entry_price": 2325.0,
-    "latest_price": 1010.0,
-    "return_pct": -56.55913978494625,
+    "latest_price": 991.0,
+    "return_pct": -57.376344086021504,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-23",
     "code": "2404",
     "name": "漢唐",
     "entry_price": 1250.0,
-    "latest_price": 880.0,
-    "return_pct": -29.600000000000005,
+    "latest_price": 846.0,
+    "return_pct": -32.32000000000001,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-23",
     "code": "8996",
     "name": "高力",
     "entry_price": 1540.0,
-    "latest_price": 1215.0,
-    "return_pct": -21.1038961038961,
+    "latest_price": 1165.0,
+    "return_pct": -24.350649350649356,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-23",
     "code": "3167",
     "name": "大量",
     "entry_price": 890.0,
-    "latest_price": 558.0,
-    "return_pct": -37.30337078651685,
+    "latest_price": 522.0,
+    "return_pct": -41.348314606741575,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-24",
     "code": "3653",
     "name": "健策",
     "entry_price": 6920.0,
-    "latest_price": 4720.0,
-    "return_pct": -31.79190751445087,
+    "latest_price": 5025.0,
+    "return_pct": -27.38439306358381,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-24",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 667.0,
-    "latest_price": 531.0,
-    "return_pct": -20.389805097451273,
+    "latest_price": 548.0,
+    "return_pct": -17.84107946026986,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-24",
     "code": "3167",
     "name": "大量",
     "entry_price": 949.0,
-    "latest_price": 558.0,
-    "return_pct": -41.20126448893572,
+    "latest_price": 522.0,
+    "return_pct": -44.99473129610115,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-24",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 385.0,
-    "latest_price": 242.5,
-    "return_pct": -37.01298701298701,
+    "latest_price": 236.0,
+    "return_pct": -38.701298701298704,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-24",
     "code": "2404",
     "name": "漢唐",
     "entry_price": 1285.0,
-    "latest_price": 880.0,
-    "return_pct": -31.517509727626457,
+    "latest_price": 846.0,
+    "return_pct": -34.16342412451362,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-29",
     "code": "3653",
     "name": "健策",
     "entry_price": 6895.0,
-    "latest_price": 4720.0,
-    "return_pct": -31.544597534445252,
+    "latest_price": 5025.0,
+    "return_pct": -27.1211022480058,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-29",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 378.0,
-    "latest_price": 242.5,
-    "return_pct": -35.84656084656085,
+    "latest_price": 236.0,
+    "return_pct": -37.56613756613757,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-29",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 654.0,
-    "latest_price": 531.0,
-    "return_pct": -18.80733944954128,
+    "latest_price": 548.0,
+    "return_pct": -16.207951070336392,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-29",
     "code": "8996",
     "name": "高力",
     "entry_price": 1585.0,
-    "latest_price": 1215.0,
-    "return_pct": -23.34384858044164,
+    "latest_price": 1165.0,
+    "return_pct": -26.498422712933756,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-29",
     "code": "2404",
     "name": "漢唐",
     "entry_price": 1220.0,
-    "latest_price": 880.0,
-    "return_pct": -27.86885245901639,
+    "latest_price": 846.0,
+    "return_pct": -30.655737704918028,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-30",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 719.0,
-    "latest_price": 531.0,
-    "return_pct": -26.14742698191933,
+    "latest_price": 548.0,
+    "return_pct": -23.78303198887344,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-30",
     "code": "3653",
     "name": "健策",
     "entry_price": 6800.0,
-    "latest_price": 4720.0,
-    "return_pct": -30.58823529411765,
+    "latest_price": 5025.0,
+    "return_pct": -26.102941176470583,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-30",
     "code": "2404",
     "name": "漢唐",
     "entry_price": 1290.0,
-    "latest_price": 880.0,
-    "return_pct": -31.782945736434108,
+    "latest_price": 846.0,
+    "return_pct": -34.41860465116279,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-30",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 585.0,
-    "latest_price": 313.0,
-    "return_pct": -46.495726495726494,
+    "latest_price": 303.5,
+    "return_pct": -48.11965811965811,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-09-30",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 371.0,
-    "latest_price": 242.5,
-    "return_pct": -34.63611859838275,
+    "latest_price": 236.0,
+    "return_pct": -36.38814016172507,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-01",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 733.0,
-    "latest_price": 531.0,
-    "return_pct": -27.557980900409273,
+    "latest_price": 548.0,
+    "return_pct": -25.2387448840382,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-01",
     "code": "3167",
     "name": "大量",
     "entry_price": 975.0,
-    "latest_price": 558.0,
-    "return_pct": -42.769230769230774,
+    "latest_price": 522.0,
+    "return_pct": -46.46153846153847,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-01",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 394.5,
-    "latest_price": 242.5,
-    "return_pct": -38.5297845373891,
+    "latest_price": 236.0,
+    "return_pct": -40.177439797211655,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-01",
     "code": "7822",
     "name": "倍利科",
     "entry_price": 1000.0,
-    "latest_price": 451.0,
-    "return_pct": -54.89999999999999,
+    "latest_price": 422.0,
+    "return_pct": -57.800000000000004,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-01",
     "code": "6672",
     "name": "騰輝電子-KY",
     "entry_price": 405.5,
-    "latest_price": 339.0,
-    "return_pct": -16.39950678175093,
+    "latest_price": 327.5,
+    "return_pct": -19.235511713933416,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-02",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 741.0,
-    "latest_price": 531.0,
-    "return_pct": -28.34008097165992,
+    "latest_price": 548.0,
+    "return_pct": -26.045883940620783,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-02",
     "code": "3167",
     "name": "大量",
     "entry_price": 981.0,
-    "latest_price": 558.0,
-    "return_pct": -43.11926605504587,
+    "latest_price": 522.0,
+    "return_pct": -46.78899082568807,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-02",
     "code": "6672",
     "name": "騰輝電子-KY",
     "entry_price": 439.0,
-    "latest_price": 339.0,
-    "return_pct": -22.779043280182233,
+    "latest_price": 327.5,
+    "return_pct": -25.39863325740319,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-02",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 618.0,
-    "latest_price": 313.0,
-    "return_pct": -49.35275080906148,
+    "latest_price": 303.5,
+    "return_pct": -50.88996763754046,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-02",
     "code": "2376",
     "name": "技嘉",
     "entry_price": 373.5,
-    "latest_price": 226.0,
-    "return_pct": -39.49129852744311,
+    "latest_price": 209.0,
+    "return_pct": -44.042838018741634,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-05",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 794.0,
-    "latest_price": 531.0,
-    "return_pct": -33.12342569269522,
+    "latest_price": 548.0,
+    "return_pct": -30.982367758186403,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-05",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 679.0,
-    "latest_price": 313.0,
-    "return_pct": -53.90279823269514,
+    "latest_price": 303.5,
+    "return_pct": -55.3019145802651,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-05",
     "code": "2376",
     "name": "技嘉",
     "entry_price": 388.5,
-    "latest_price": 226.0,
-    "return_pct": -41.82754182754182,
+    "latest_price": 209.0,
+    "return_pct": -46.20334620334621,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-05",
     "code": "6672",
     "name": "騰輝電子-KY",
     "entry_price": 451.0,
-    "latest_price": 339.0,
-    "return_pct": -24.833702882483365,
+    "latest_price": 327.5,
+    "return_pct": -27.383592017738355,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-05",
     "code": "6531",
     "name": "愛普*",
     "entry_price": 1055.0,
-    "latest_price": 438.0,
-    "return_pct": -58.48341232227487,
+    "latest_price": 430.0,
+    "return_pct": -59.241706161137444,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-06",
     "code": "3661",
     "name": "世芯-KY",
     "entry_price": 4180.0,
-    "latest_price": 3765.0,
-    "return_pct": -9.928229665071775,
+    "latest_price": 4040.0,
+    "return_pct": -3.349282296650713,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-06",
     "code": "2059",
     "name": "川湖",
     "entry_price": 13100.0,
-    "latest_price": 5875.0,
-    "return_pct": -55.152671755725194,
+    "latest_price": 5830.0,
+    "return_pct": -55.49618320610688,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-06",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 787.0,
-    "latest_price": 531.0,
-    "return_pct": -32.52858958068615,
+    "latest_price": 548.0,
+    "return_pct": -30.368487928843713,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-06",
     "code": "6196",
     "name": "帆宣",
     "entry_price": 663.0,
-    "latest_price": 313.0,
-    "return_pct": -52.79034690799397,
+    "latest_price": 303.5,
+    "return_pct": -54.223227752639524,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-06",
     "code": "2368",
     "name": "金像電",
     "entry_price": 1260.0,
-    "latest_price": 648.0,
-    "return_pct": -48.57142857142858,
+    "latest_price": 640.0,
+    "return_pct": -49.20634920634921,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-07",
     "code": "3661",
     "name": "世芯-KY",
     "entry_price": 4190.0,
-    "latest_price": 3765.0,
-    "return_pct": -10.14319809069213,
+    "latest_price": 4040.0,
+    "return_pct": -3.5799522673030992,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-07",
     "code": "2383",
     "name": "台光電",
     "entry_price": 5950.0,
-    "latest_price": 3590.0,
-    "return_pct": -39.66386554621849,
+    "latest_price": 3660.0,
+    "return_pct": -38.48739495798319,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-07",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 776.0,
-    "latest_price": 531.0,
-    "return_pct": -31.572164948453608,
+    "latest_price": 548.0,
+    "return_pct": -29.381443298969067,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-07",
     "code": "6442",
     "name": "光聖",
     "entry_price": 1815.0,
-    "latest_price": 898.0,
-    "return_pct": -50.52341597796144,
+    "latest_price": 870.0,
+    "return_pct": -52.066115702479344,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-07",
     "code": "2360",
     "name": "致茂",
     "entry_price": 2400.0,
-    "latest_price": 1010.0,
-    "return_pct": -57.91666666666666,
+    "latest_price": 991.0,
+    "return_pct": -58.70833333333334,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-08",
     "code": "3661",
     "name": "世芯-KY",
     "entry_price": 4345.0,
-    "latest_price": 3765.0,
-    "return_pct": -13.348676639815881,
+    "latest_price": 4040.0,
+    "return_pct": -7.0195627157652485,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-08",
     "code": "6442",
     "name": "光聖",
     "entry_price": 1785.0,
-    "latest_price": 898.0,
-    "return_pct": -49.69187675070028,
+    "latest_price": 870.0,
+    "return_pct": -51.26050420168067,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-08",
     "code": "2408",
     "name": "南亞科",
     "entry_price": 532.0,
-    "latest_price": 303.0,
-    "return_pct": -43.045112781954884,
+    "latest_price": 286.5,
+    "return_pct": -46.14661654135338,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-08",
     "code": "2383",
     "name": "台光電",
     "entry_price": 6000.0,
-    "latest_price": 3590.0,
-    "return_pct": -40.166666666666664,
+    "latest_price": 3660.0,
+    "return_pct": -39.0,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-08",
     "code": "6691",
     "name": "洋基工程",
     "entry_price": 789.0,
-    "latest_price": 531.0,
-    "return_pct": -32.69961977186312,
+    "latest_price": 548.0,
+    "return_pct": -30.544993662864385,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-12",
     "code": "2383",
     "name": "台光電",
     "entry_price": 6150.0,
-    "latest_price": 3590.0,
-    "return_pct": -41.6260162601626,
+    "latest_price": 3660.0,
+    "return_pct": -40.487804878048784,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-12",
     "code": "2467",
     "name": "志聖",
     "entry_price": 590.0,
-    "latest_price": 261.5,
-    "return_pct": -55.677966101694906,
+    "latest_price": 243.0,
+    "return_pct": -58.813559322033896,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-12",
     "code": "7769",
     "name": "鴻勁",
     "entry_price": 6490.0,
-    "latest_price": 2750.0,
-    "return_pct": -57.6271186440678,
+    "latest_price": 2685.0,
+    "return_pct": -58.62865947611711,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-12",
     "code": "2345",
     "name": "智邦",
     "entry_price": 2130.0,
-    "latest_price": 1535.0,
-    "return_pct": -27.934272300469488,
+    "latest_price": 1655.0,
+    "return_pct": -22.300469483568076,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-12",
     "code": "2360",
     "name": "致茂",
     "entry_price": 2365.0,
-    "latest_price": 1010.0,
-    "return_pct": -57.2938689217759,
+    "latest_price": 991.0,
+    "return_pct": -58.097251585623674,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-13",
     "code": "8996",
     "name": "高力",
     "entry_price": 1715.0,
-    "latest_price": 1215.0,
-    "return_pct": -29.154518950437314,
+    "latest_price": 1165.0,
+    "return_pct": -32.06997084548105,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-13",
@@ -1350,18 +1350,18 @@
     "return_pct": -4.734848484848486,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-13",
     "code": "2480",
     "name": "敦陽科",
     "entry_price": 192.5,
-    "latest_price": 183.0,
-    "return_pct": -4.935064935064936,
+    "latest_price": 188.0,
+    "return_pct": -2.3376623376623384,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-13",
@@ -1372,18 +1372,18 @@
     "return_pct": -2.732240437158473,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-13",
     "code": "2347",
     "name": "聯強",
     "entry_price": 100.5,
-    "latest_price": 70.4,
-    "return_pct": -29.9502487562189,
+    "latest_price": 71.2,
+    "return_pct": -29.154228855721385,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-14",
@@ -1394,62 +1394,62 @@
     "return_pct": -4.372623574144486,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-14",
     "code": "6505",
     "name": "台塑化",
     "entry_price": 119.5,
-    "latest_price": 77.5,
-    "return_pct": -35.14644351464435,
+    "latest_price": 73.1,
+    "return_pct": -38.828451882845194,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-14",
     "code": "2347",
     "name": "聯強",
     "entry_price": 102.5,
-    "latest_price": 70.4,
-    "return_pct": -31.317073170731703,
+    "latest_price": 71.2,
+    "return_pct": -30.536585365853654,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-14",
     "code": "3044",
     "name": "健鼎",
     "entry_price": 603.0,
-    "latest_price": 482.0,
-    "return_pct": -20.066334991708125,
+    "latest_price": 485.5,
+    "return_pct": -19.485903814262016,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-14",
     "code": "1303",
     "name": "南亞",
     "entry_price": 349.0,
-    "latest_price": 222.5,
-    "return_pct": -36.24641833810889,
+    "latest_price": 201.5,
+    "return_pct": -42.26361031518625,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-15",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 410.5,
-    "latest_price": 242.5,
-    "return_pct": -40.925700365408034,
+    "latest_price": 236.0,
+    "return_pct": -42.50913520097443,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-15",
@@ -1460,51 +1460,51 @@
     "return_pct": -2.1400778210116767,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-15",
     "code": "2347",
     "name": "聯強",
     "entry_price": 102.5,
-    "latest_price": 70.4,
-    "return_pct": -31.317073170731703,
+    "latest_price": 71.2,
+    "return_pct": -30.536585365853654,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-15",
     "code": "6446",
     "name": "藥華藥",
     "entry_price": 1205.0,
-    "latest_price": 1285.0,
-    "return_pct": 6.639004149377592,
+    "latest_price": 1210.0,
+    "return_pct": 0.4149377593360981,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-15",
     "code": "6415",
     "name": "矽力*-KY",
     "entry_price": 466.5,
-    "latest_price": 297.0,
-    "return_pct": -36.334405144694536,
+    "latest_price": 299.5,
+    "return_pct": -35.79849946409433,
     "age": 5,
     "status": "已完成",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-16",
     "code": "6446",
     "name": "藥華藥",
     "entry_price": 1245.0,
-    "latest_price": 1285.0,
-    "return_pct": 3.2128514056224855,
-    "age": 4,
-    "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "latest_price": 1210.0,
+    "return_pct": -2.8112449799196804,
+    "age": 5,
+    "status": "已完成",
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-16",
@@ -1513,195 +1513,228 @@
     "entry_price": 265.5,
     "latest_price": 251.5,
     "return_pct": -5.273069679849341,
-    "age": 4,
-    "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "age": 5,
+    "status": "已完成",
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-16",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 451.5,
-    "latest_price": 242.5,
-    "return_pct": -46.29014396456257,
-    "age": 4,
-    "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "latest_price": 236.0,
+    "return_pct": -47.72978959025471,
+    "age": 5,
+    "status": "已完成",
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-16",
     "code": "2615",
     "name": "萬海",
     "entry_price": 122.5,
-    "latest_price": 98.7,
-    "return_pct": -19.428571428571427,
-    "age": 4,
-    "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "latest_price": 100.0,
+    "return_pct": -18.36734693877551,
+    "age": 5,
+    "status": "已完成",
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-16",
     "code": "6415",
     "name": "矽力*-KY",
     "entry_price": 489.0,
-    "latest_price": 297.0,
-    "return_pct": -39.26380368098159,
-    "age": 4,
-    "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "latest_price": 299.5,
+    "return_pct": -38.75255623721882,
+    "age": 5,
+    "status": "已完成",
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-19",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 406.5,
-    "latest_price": 242.5,
-    "return_pct": -40.34440344403444,
-    "age": 3,
+    "latest_price": 236.0,
+    "return_pct": -41.94341943419434,
+    "age": 4,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-19",
     "code": "6415",
     "name": "矽力*-KY",
     "entry_price": 475.5,
-    "latest_price": 297.0,
-    "return_pct": -37.53943217665615,
-    "age": 3,
+    "latest_price": 299.5,
+    "return_pct": -37.0136698212408,
+    "age": 4,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-19",
     "code": "3034",
     "name": "聯詠",
     "entry_price": 585.0,
-    "latest_price": 429.5,
-    "return_pct": -26.581196581196586,
-    "age": 3,
+    "latest_price": 438.5,
+    "return_pct": -25.042735042735043,
+    "age": 4,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-20",
     "code": "4770",
     "name": "上品",
     "entry_price": 285.0,
-    "latest_price": 247.0,
-    "return_pct": -13.33333333333333,
-    "age": 2,
+    "latest_price": 240.5,
+    "return_pct": -15.614035087719301,
+    "age": 3,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-20",
     "code": "6672",
     "name": "騰輝電子-KY",
     "entry_price": 570.0,
-    "latest_price": 339.0,
-    "return_pct": -40.526315789473685,
-    "age": 2,
+    "latest_price": 327.5,
+    "return_pct": -42.54385964912281,
+    "age": 3,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-20",
     "code": "6933",
     "name": "AMAX-KY",
     "entry_price": 396.0,
-    "latest_price": 242.5,
-    "return_pct": -38.76262626262626,
-    "age": 2,
+    "latest_price": 236.0,
+    "return_pct": -40.40404040404041,
+    "age": 3,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-21",
     "code": "4770",
     "name": "上品",
     "entry_price": 313.5,
-    "latest_price": 247.0,
-    "return_pct": -21.212121212121215,
-    "age": 1,
+    "latest_price": 240.5,
+    "return_pct": -23.285486443381174,
+    "age": 2,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-21",
     "code": "3010",
     "name": "華立",
     "entry_price": 139.0,
-    "latest_price": 104.0,
-    "return_pct": -25.179856115107913,
-    "age": 1,
+    "latest_price": 105.0,
+    "return_pct": -24.460431654676263,
+    "age": 2,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-21",
     "code": "3231",
     "name": "緯創",
     "entry_price": 195.0,
-    "latest_price": 149.0,
-    "return_pct": -23.589743589743595,
-    "age": 1,
+    "latest_price": 146.5,
+    "return_pct": -24.871794871794872,
+    "age": 2,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-21",
     "code": "6415",
     "name": "矽力*-KY",
     "entry_price": 490.0,
-    "latest_price": 297.0,
-    "return_pct": -39.38775510204081,
-    "age": 1,
+    "latest_price": 299.5,
+    "return_pct": -38.87755102040816,
+    "age": 2,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-10-21",
     "code": "8996",
     "name": "高力",
     "entry_price": 1660.0,
-    "latest_price": 1215.0,
-    "return_pct": -26.80722891566265,
-    "age": 1,
+    "latest_price": 1165.0,
+    "return_pct": -29.819277108433738,
+    "age": 2,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-12-11",
     "code": "7750",
     "name": "新代",
     "entry_price": 1245.0,
-    "latest_price": 1245.0,
-    "return_pct": 0.0,
-    "age": 0,
+    "latest_price": 1325.0,
+    "return_pct": 6.425702811244971,
+    "age": 1,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-12-11",
     "code": "1795",
     "name": "美時",
     "entry_price": 129.5,
-    "latest_price": 129.5,
-    "return_pct": 0.0,
-    "age": 0,
+    "latest_price": 139.0,
+    "return_pct": 7.3359073359073435,
+    "age": 1,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
   },
   {
     "date": "2026-12-11",
     "code": "6446",
     "name": "藥華藥",
     "entry_price": 1285.0,
-    "latest_price": 1285.0,
-    "return_pct": 0.0,
+    "latest_price": 1210.0,
+    "return_pct": -5.836575875486383,
+    "age": 1,
+    "status": "追蹤中",
+    "last_update": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "code": "2345",
+    "name": "智邦",
+    "entry_price": 1655.0,
+    "latest_price": 1655.0,
+    "return_pct": 0,
     "age": 0,
     "status": "追蹤中",
-    "last_update": "2026-12-11"
+    "last_update": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "code": "2395",
+    "name": "研華",
+    "entry_price": 676.0,
+    "latest_price": 676.0,
+    "return_pct": 0,
+    "age": 0,
+    "status": "追蹤中",
+    "last_update": "2026-12-14"
+  },
+  {
+    "date": "2026-12-14",
+    "code": "7750",
+    "name": "新代",
+    "entry_price": 1325.0,
+    "latest_price": 1325.0,
+    "return_pct": 0,
+    "age": 0,
+    "status": "追蹤中",
+    "last_update": "2026-12-14"
   }
 ]

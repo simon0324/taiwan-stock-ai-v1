@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-12T21:18:43.991030+08:00",
+  "as_of": "2026-12-14T18:05:22.945588+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,27 @@
     }
   ],
   "events": [
+    {
+      "id": "4370a50e2bd32296ad508d81",
+      "title": "滙豐估Fed明年僅3月升息1碼　新台幣走貶非關台美利差",
+      "url": "https://www.cna.com.tw/news/afe/202612140176.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-14T16:32:04+08:00",
+      "first_seen_at": "2026-12-14T18:05:22.945588+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "cec07dd4ceaf98700faeee49",
       "title": "塞爾維亞俄資石油公司獲美延長制裁豁免　可續進口原油",

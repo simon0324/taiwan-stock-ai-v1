@@ -1,5 +1,44 @@
 [
   {
+    "id": "f8ad4edaa13bf6f8820d4851",
+    "code": "2409",
+    "title": "友達華亞廠賣給矽品元太  合計處分利益達121.53億元",
+    "published_at": "2026-12-14T17:40:18+08:00",
+    "first_seen_at": "2026-12-14T18:05:20.648247+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202612140210.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "f0bebba70cca91dd4931a7eb",
+    "code": "2301",
+    "title": "光寶科擬6.8億元加碼高雄廠　提升供電容量",
+    "published_at": "2026-12-14T15:40:33+08:00",
+    "first_seen_at": "2026-12-14T18:05:20.648247+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202612140162.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "含推測、否認或澄清語句，僅列入觀察"
+  },
+  {
+    "id": "8fb2b2c9517fddfdbc1a6579",
+    "code": "3149",
+    "title": "代美國孫公司 Lachesis Systems Inc.公告：\r\n與Aerkomm Inc.共同與中東某國家之國防供應\r\n商簽訂無人載具及其相關零件之採購框架協議",
+    "published_at": "2026-12-13T22:49:56+08:00",
+    "first_seen_at": "2026-12-14T18:05:20.648247+08:00",
+    "source": "證交所・公司重大訊息",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+    "official": true,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
     "id": "2c8d2ce24ed3dec88a539a00",
     "code": "6902",
     "title": "公告本公司資通安全事件",

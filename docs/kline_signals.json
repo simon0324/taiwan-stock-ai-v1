@@ -4210,5 +4210,37 @@
         }
       }
     ]
+  },
+  {
+    "rules_version": "kline-probability-1",
+    "market_date": "2026-12-14",
+    "observed_at": "2026-12-14T18:06:01.982103+08:00",
+    "picks": [
+      {
+        "code": "7610",
+        "name": "聯友金屬-創",
+        "predicted_up_probability": 67.5
+      },
+      {
+        "code": "6805",
+        "name": "富世達",
+        "predicted_up_probability": 64.5
+      },
+      {
+        "code": "3167",
+        "name": "大量",
+        "predicted_up_probability": 60.0
+      },
+      {
+        "code": "3563",
+        "name": "牧德",
+        "predicted_up_probability": 58.5
+      },
+      {
+        "code": "6781",
+        "name": "AES-KY",
+        "predicted_up_probability": 58.5
+      }
+    ]
   }
 ]
