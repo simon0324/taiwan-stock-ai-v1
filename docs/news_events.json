@@ -1,5 +1,44 @@
 [
   {
+    "id": "bc3ac9fb9c45c212cad376f6",
+    "code": "1301",
+    "title": "台塑通過發行100億元內無擔保公司債　充實營運資金",
+    "published_at": "2026-12-15T17:43:24+08:00",
+    "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202612150249.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "da9aefd20b1d2689259996cc",
+    "code": "2882",
+    "title": "國泰金上修台灣經濟成長率預測值至13.1%　估央行17日可能升息半碼",
+    "published_at": "2026-12-15T16:35:00+08:00",
+    "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "7c5cb9bf3117c1596d79178b",
+    "code": "2330",
+    "title": "台股量縮退守36000點　台積電撐住2000元大關",
+    "published_at": "2026-12-15T14:59:28+08:00",
+    "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202612150167.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
     "id": "b175ab27dd6cbc4894d67cab",
     "code": "2330",
     "title": "費半跌逾3%台積電ADR下挫　台股關注G20峰會觸及議題",
