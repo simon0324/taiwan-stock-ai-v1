@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-14T18:05:22.945588+08:00",
+  "as_of": "2026-12-15T10:48:57.092266+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,139 @@
     }
   ],
   "events": [
+    {
+      "id": "5b1cf2a40de753b03faf4ec4",
+      "title": "AI熱潮及聯準會升息引發投資人疑慮　美股收盤挫跌",
+      "url": "https://www.cna.com.tw/news/afe/202612150012.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-15T06:36:47+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "5d4c7e1ea8d8026635fa2fb4",
+      "title": "G20場邊川普與越南簽貿易協議　美國印度也簽署",
+      "url": "https://www.cna.com.tw/news/aopl/202612150011.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-15T06:29:45+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "566e638ac28ade2d65ac4c28",
+      "title": "荷莫茲海峽供應風險加劇　國際油價交投清淡小升",
+      "url": "https://www.cna.com.tw/news/afe/202612150010.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-15T06:12:43+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        },
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "544e398a1dadd42eef84fe74",
+      "title": "川普G20演說捍衛關稅政策　點名台積電盛讚魏哲家",
+      "url": "https://www.cna.com.tw/news/aopl/202612150009.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-15T05:28:40+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "31b6e62f33901a7a75523ef0",
+      "title": "川普稱G20將討論貿易、戰爭與和平　與習近平談AI",
+      "url": "https://www.cna.com.tw/news/aopl/202612150005.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-15T03:16:29+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "0e00bb321a3fc41642b0055a",
+      "title": "2越南航空公司與美企簽260億美元訂單　為貿易協議打頭陣",
+      "url": "https://www.cna.com.tw/news/aopl/202612140268.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-14T20:56:23+08:00",
+      "first_seen_at": "2026-12-15T10:48:57.092266+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "4370a50e2bd32296ad508d81",
       "title": "滙豐估Fed明年僅3月升息1碼　新台幣走貶非關台美利差",

@@ -1710,7 +1710,7 @@
     "name": "智邦",
     "entry_price": 1655.0,
     "latest_price": 1655.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-14"
@@ -1721,7 +1721,7 @@
     "name": "研華",
     "entry_price": 676.0,
     "latest_price": 676.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-14"
@@ -1732,7 +1732,7 @@
     "name": "新代",
     "entry_price": 1325.0,
     "latest_price": 1325.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-14"

@@ -4219,27 +4219,82 @@
       {
         "code": "7610",
         "name": "聯友金屬-創",
-        "predicted_up_probability": 67.5
+        "predicted_up_probability": 67.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6805",
         "name": "富世達",
-        "predicted_up_probability": 64.5
+        "predicted_up_probability": 64.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3167",
         "name": "大量",
-        "predicted_up_probability": 60.0
+        "predicted_up_probability": 60.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3563",
         "name": "牧德",
-        "predicted_up_probability": 58.5
+        "predicted_up_probability": 58.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6781",
         "name": "AES-KY",
-        "predicted_up_probability": 58.5
+        "predicted_up_probability": 58.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }
