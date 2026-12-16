@@ -1776,7 +1776,7 @@
     "name": "新代",
     "entry_price": 1415.0,
     "latest_price": 1415.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-16"
@@ -1787,7 +1787,7 @@
     "name": "健策",
     "entry_price": 5005.0,
     "latest_price": 5005.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-16"
@@ -1798,7 +1798,7 @@
     "name": "大聯大",
     "entry_price": 83.2,
     "latest_price": 83.2,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-16"

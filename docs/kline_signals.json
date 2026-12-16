@@ -4306,27 +4306,82 @@
       {
         "code": "2059",
         "name": "川湖",
-        "predicted_up_probability": 66.0
+        "predicted_up_probability": 66.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2376",
         "name": "技嘉",
-        "predicted_up_probability": 61.0
+        "predicted_up_probability": 61.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2360",
         "name": "致茂",
-        "predicted_up_probability": 55.5
+        "predicted_up_probability": 55.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3231",
         "name": "緯創",
-        "predicted_up_probability": 55.5
+        "predicted_up_probability": 55.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6515",
         "name": "穎崴",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }
