@@ -1743,7 +1743,7 @@
     "name": "新代",
     "entry_price": 1335.0,
     "latest_price": 1335.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-15"
@@ -1754,7 +1754,7 @@
     "name": "世芯-KY",
     "entry_price": 4090.0,
     "latest_price": 4090.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-15"
@@ -1765,7 +1765,7 @@
     "name": "研華",
     "entry_price": 660.0,
     "latest_price": 660.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-15"

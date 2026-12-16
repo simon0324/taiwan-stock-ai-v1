@@ -1,7 +1,7 @@
 {
   "rules_version": "beneficiary-1",
   "market_date": "2026-12-15",
-  "as_of": "2026-12-16T00:07:42.276766+08:00",
+  "as_of": "2026-12-16T10:42:03.228493+08:00",
   "ranking": [
     {
       "code": "2383",
@@ -14,15 +14,15 @@
       "source": "https://www.emctw.com/",
       "components": {
         "evidence": 65,
-        "quality": 97.92746113989637,
+        "quality": 97.92207792207792,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 60.10362694300518
+        "foreign": 60.25974025974026
       },
       "drawdown_20d_pct": -22.742110990206744,
       "revenue_yoy_pct": 226.1370469255743,
       "eps": 82.92,
-      "observation_score": 66.40889464594127,
+      "observation_score": 66.42316017316017,
       "foreign_data_available": true
     },
     {
@@ -37,15 +37,15 @@
       "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
       "components": {
         "evidence": 80,
-        "quality": 82.12435233160622,
+        "quality": 82.20779220779221,
         "pullback": 25.0,
         "reversal": 33.33333333333333,
-        "foreign": 96.11398963730569
+        "foreign": 96.36363636363636
       },
       "drawdown_20d_pct": -31.719128329297817,
       "revenue_yoy_pct": 71.13513627790559,
       "eps": 17.85,
-      "observation_score": 64.55915371329878,
+      "observation_score": 64.60497835497836,
       "foreign_data_available": true
     },
     {
@@ -60,15 +60,15 @@
       "source": "https://ase.aseglobal.com/VIPack/",
       "components": {
         "evidence": 85,
-        "quality": 77.84974093264249,
+        "quality": 77.92207792207793,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 8.808290155440414
+        "foreign": 8.831168831168831
       },
       "drawdown_20d_pct": -17.942176870748295,
       "revenue_yoy_pct": 61.56137554458053,
       "eps": 14.17,
-      "observation_score": 62.25993091537133,
+      "observation_score": 62.28030303030303,
       "foreign_data_available": true
     },
     {
@@ -82,15 +82,15 @@
       "source": "https://www.kinik.com.tw/",
       "components": {
         "evidence": 65,
-        "quality": 63.3419689119171,
+        "quality": 63.50649350649351,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 42.74611398963731
+        "foreign": 42.857142857142854
       },
       "drawdown_20d_pct": -21.391076115485564,
       "revenue_yoy_pct": 30.688947345249627,
       "eps": 10.35,
-      "observation_score": 56.026770293609665,
+      "observation_score": 56.07900432900433,
       "foreign_data_available": true
     },
     {
@@ -104,15 +104,15 @@
       "source": "https://www.twse.com.tw/staticFiles/news/event/ff808081786812360178c8ed241a0132.pdf",
       "components": {
         "evidence": 75,
-        "quality": 54.66321243523316,
+        "quality": 54.675324675324674,
         "pullback": 25.0,
         "reversal": 33.33333333333333,
-        "foreign": 50.0
+        "foreign": 50.12987012987013
       },
       "drawdown_20d_pct": -26.979166666666664,
       "revenue_yoy_pct": 13.16825770673081,
       "eps": 14.42,
-      "observation_score": 51.582469775474955,
+      "observation_score": 51.598484848484844,
       "foreign_data_available": true
     },
     {
@@ -127,15 +127,15 @@
       "source": "https://www.kyec.com.tw/Upfiles/EDUp/files/%E8%82%A1%E6%9D%B1%E6%9C%83/20250527%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E8%8B%B1%E6%96%87AGM%29.pdf",
       "components": {
         "evidence": 90,
-        "quality": 57.12435233160622,
+        "quality": 57.27272727272727,
         "pullback": 25.0,
         "reversal": 0.0,
-        "foreign": 18.911917098445596
+        "foreign": 18.961038961038962
       },
       "drawdown_20d_pct": -27.751196172248804,
       "revenue_yoy_pct": 35.76509499432813,
       "eps": 5.78,
-      "observation_score": 46.92227979274612,
+      "observation_score": 46.964285714285715,
       "foreign_data_available": true
     },
     {
@@ -149,15 +149,15 @@
       "source": "https://www.pti.com.tw/",
       "components": {
         "evidence": 60,
-        "quality": 60.49222797927462,
+        "quality": 60.64935064935065,
         "pullback": 65.0,
         "reversal": 0.0,
-        "foreign": 25.906735751295336
+        "foreign": 25.974025974025974
       },
       "drawdown_20d_pct": -20.39911308203991,
       "revenue_yoy_pct": 28.82267977042696,
       "eps": 9.05,
-      "observation_score": 45.46373056994819,
+      "observation_score": 45.50974025974026,
       "foreign_data_available": true
     }
   ],
