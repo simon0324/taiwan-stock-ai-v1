@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-16T10:41:29.037904+08:00",
+  "as_of": "2026-12-16T17:55:38.544110+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,48 @@
     }
   ],
   "events": [
+    {
+      "id": "09f6f0d606a7800933f81a7d",
+      "title": "G20峰會宣言未提俄烏戰爭　俄外長與美官員熱絡互動引批評",
+      "url": "https://www.cna.com.tw/news/aopl/202612160160.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-16T14:18:53+08:00",
+      "first_seen_at": "2026-12-16T17:55:38.544110+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "4ac1ba4753490808fb7f8858",
+      "title": "白宮盤點G20成果　川普締印越貿易協議、促俄烏停火",
+      "url": "https://www.cna.com.tw/news/aopl/202612160158.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-16T14:06:49+08:00",
+      "first_seen_at": "2026-12-16T17:55:38.544110+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "37243a32b1f43aa4073643ac",
       "title": "川普加深與澤倫斯基裂痕　俄烏戰爭搶占G20峰會焦點",

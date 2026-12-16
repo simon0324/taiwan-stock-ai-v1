@@ -7908,5 +7908,54 @@
       }
     ],
     "tracking_status": "tracking"
+  },
+  {
+    "rules_version": "unified-1",
+    "market_date": "2026-12-16",
+    "observed_at": "2026-12-16T17:55:42.382430+08:00",
+    "original": [
+      {
+        "code": "7750",
+        "name": "新代"
+      },
+      {
+        "code": "3653",
+        "name": "健策"
+      },
+      {
+        "code": "3702",
+        "name": "大聯大"
+      },
+      {
+        "code": "2395",
+        "name": "研華"
+      },
+      {
+        "code": "2345",
+        "name": "智邦"
+      }
+    ],
+    "unified": [
+      {
+        "code": "7750",
+        "name": "新代"
+      },
+      {
+        "code": "3653",
+        "name": "健策"
+      },
+      {
+        "code": "3702",
+        "name": "大聯大"
+      },
+      {
+        "code": "2395",
+        "name": "研華"
+      },
+      {
+        "code": "2345",
+        "name": "智邦"
+      }
+    ]
   }
 ]
