@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-17T01:38:41.439384+08:00",
+  "as_of": "2026-12-17T10:38:06.632233+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,27 @@
     }
   ],
   "events": [
+    {
+      "id": "78574e091fbc1641e91af435",
+      "title": "中東情勢未緩外加跌深回彈　油價走揚",
+      "url": "https://www.cna.com.tw/news/afe/202612170015.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-17T06:11:23+08:00",
+      "first_seen_at": "2026-12-17T10:38:06.632233+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "09f6f0d606a7800933f81a7d",
       "title": "G20峰會宣言未提俄烏戰爭　俄外長與美官員熱絡互動引批評",
