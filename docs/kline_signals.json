@@ -4384,5 +4384,37 @@
         }
       }
     ]
+  },
+  {
+    "rules_version": "kline-probability-1",
+    "market_date": "2026-12-17",
+    "observed_at": "2026-12-17T21:50:53.315279+08:00",
+    "picks": [
+      {
+        "code": "4576",
+        "name": "大銀微系統",
+        "predicted_up_probability": 57.0
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "predicted_up_probability": 55.0
+      },
+      {
+        "code": "7610",
+        "name": "聯友金屬-創",
+        "predicted_up_probability": 52.5
+      },
+      {
+        "code": "7711",
+        "name": "永擎",
+        "predicted_up_probability": 52.0
+      },
+      {
+        "code": "9958",
+        "name": "世紀鋼",
+        "predicted_up_probability": 51.5
+      }
+    ]
   }
 ]

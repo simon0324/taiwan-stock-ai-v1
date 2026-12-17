@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-17T10:38:06.632233+08:00",
+  "as_of": "2026-12-17T21:50:09.649404+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,69 @@
     }
   ],
   "events": [
+    {
+      "id": "1bc14c49de92fa357a7fa278",
+      "title": "歐洲央行決議升息1碼至2.75%　2026年第3次上調",
+      "url": "https://www.cna.com.tw/news/aopl/202612170357.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-17T21:20:43+08:00",
+      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "478e11af7d7672e4dc1930fc",
+      "title": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
+      "url": "https://www.cna.com.tw/news/afe/202612170321.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-17T19:26:25+08:00",
+      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "062bd2cd3e6e56c048e0f284",
+      "title": "中東衝突令天然氣價格飆　全球煤炭消費量今年將再創新高",
+      "url": "https://www.cna.com.tw/news/aopl/202612170218.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-17T16:39:44+08:00",
+      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "78574e091fbc1641e91af435",
       "title": "中東情勢未緩外加跌深回彈　油價走揚",

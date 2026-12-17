@@ -1,5 +1,18 @@
 [
   {
+    "id": "1d380c9a2a2fad7d802117c5",
+    "code": "2330",
+    "title": "台積電、三星電子齊加碼德州　打造美國半導體製造重鎮",
+    "published_at": "2026-12-17T13:47:54+08:00",
+    "first_seen_at": "2026-12-17T21:50:06.096031+08:00",
+    "source": "中央通訊社・科技",
+    "url": "https://www.cna.com.tw/news/ait/202612170139.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
     "id": "2ac728e69701c6abbe4e89d6",
     "code": "2317",
     "title": "鴻海攜手EMP設合資公司　打造波蘭首款自主研發電動車",
@@ -37,6 +50,19 @@
     "category": "待查證",
     "direction": 0,
     "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "1ff5ef7cde39c7d2915387d4",
+    "code": "2330",
+    "title": "路透：SpaceX攜博通研發AI晶片　擬委託台積電代工",
+    "published_at": "2026-12-17T08:31:51+08:00",
+    "first_seen_at": "2026-12-17T21:50:06.096031+08:00",
+    "source": "中央通訊社・科技",
+    "url": "https://www.cna.com.tw/news/ait/202612170026.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "含推測、否認或澄清語句，僅列入觀察"
   },
   {
     "id": "97a7fa096a44b39887f8059d",
