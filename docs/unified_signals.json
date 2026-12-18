@@ -7759,7 +7759,12 @@
         "name": "智邦",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 1585.0,
+            "exit_price": 1840.0,
+            "net_return_pct": 15.432376946572528
           },
           "4": {
             "status": "waiting"
@@ -7774,7 +7779,12 @@
         "name": "研華",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 660.0,
+            "exit_price": 776.0,
+            "net_return_pct": 16.912502508529
           },
           "4": {
             "status": "waiting"
@@ -7789,7 +7799,12 @@
         "name": "新代",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 1335.0,
+            "exit_price": 1630.0,
+            "net_return_pct": 21.414110739953436
           },
           "4": {
             "status": "waiting"
@@ -7804,7 +7819,12 @@
         "name": "健策",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 4800.0,
+            "exit_price": 5425.0,
+            "net_return_pct": 12.377083333333333
           },
           "4": {
             "status": "waiting"
@@ -7819,7 +7839,12 @@
         "name": "洋基工程",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 538.0,
+            "exit_price": 549.0,
+            "net_return_pct": 1.449814126394052
           },
           "4": {
             "status": "waiting"
@@ -7836,7 +7861,12 @@
         "name": "智邦",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 1585.0,
+            "exit_price": 1840.0,
+            "net_return_pct": 15.432376946572528
           },
           "4": {
             "status": "waiting"
@@ -7851,7 +7881,12 @@
         "name": "研華",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 660.0,
+            "exit_price": 776.0,
+            "net_return_pct": 16.912502508529
           },
           "4": {
             "status": "waiting"
@@ -7866,7 +7901,12 @@
         "name": "新代",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 1335.0,
+            "exit_price": 1630.0,
+            "net_return_pct": 21.414110739953436
           },
           "4": {
             "status": "waiting"
@@ -7881,7 +7921,12 @@
         "name": "健策",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 4800.0,
+            "exit_price": 5425.0,
+            "net_return_pct": 12.377083333333333
           },
           "4": {
             "status": "waiting"
@@ -7896,7 +7941,12 @@
         "name": "洋基工程",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 538.0,
+            "exit_price": 549.0,
+            "net_return_pct": 1.449814126394052
           },
           "4": {
             "status": "waiting"
@@ -8228,5 +8278,54 @@
       }
     ],
     "tracking_status": "tracking"
+  },
+  {
+    "rules_version": "unified-1",
+    "market_date": "2026-12-18",
+    "observed_at": "2026-12-18T21:27:03.194017+08:00",
+    "original": [
+      {
+        "code": "3036",
+        "name": "文曄"
+      },
+      {
+        "code": "3702",
+        "name": "大聯大"
+      },
+      {
+        "code": "2395",
+        "name": "研華"
+      },
+      {
+        "code": "6285",
+        "name": "啟碁"
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY"
+      }
+    ],
+    "unified": [
+      {
+        "code": "3036",
+        "name": "文曄"
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY"
+      },
+      {
+        "code": "2395",
+        "name": "研華"
+      },
+      {
+        "code": "6285",
+        "name": "啟碁"
+      },
+      {
+        "code": "2345",
+        "name": "智邦"
+      }
+    ]
   }
 ]

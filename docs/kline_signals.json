@@ -4222,7 +4222,12 @@
         "predicted_up_probability": 67.5,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 680.0,
+            "exit_price": 760.0,
+            "net_return_pct": 11.12812248186946
           },
           "4": {
             "status": "waiting"
@@ -4238,7 +4243,12 @@
         "predicted_up_probability": 64.5,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 1275.0,
+            "exit_price": 1380.0,
+            "net_return_pct": 7.613876319758672
           },
           "4": {
             "status": "waiting"
@@ -4254,7 +4264,12 @@
         "predicted_up_probability": 60.0,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 498.5,
+            "exit_price": 537.0,
+            "net_return_pct": 7.10431293881645
           },
           "4": {
             "status": "waiting"
@@ -4270,7 +4285,12 @@
         "predicted_up_probability": 58.5,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 477.5,
+            "exit_price": 592.0,
+            "net_return_pct": 23.288659535559507
           },
           "4": {
             "status": "waiting"
@@ -4286,7 +4306,12 @@
         "predicted_up_probability": 58.5,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 598.0,
+            "exit_price": 659.0,
+            "net_return_pct": 9.571060160373937
           },
           "4": {
             "status": "waiting"
@@ -4469,6 +4494,38 @@
             "status": "waiting"
           }
         }
+      }
+    ]
+  },
+  {
+    "rules_version": "kline-probability-1",
+    "market_date": "2026-12-18",
+    "observed_at": "2026-12-18T21:27:40.440010+08:00",
+    "picks": [
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "predicted_up_probability": 53.0
+      },
+      {
+        "code": "8996",
+        "name": "高力",
+        "predicted_up_probability": 50.5
+      },
+      {
+        "code": "2006",
+        "name": "東和鋼鐵",
+        "predicted_up_probability": 50.5
+      },
+      {
+        "code": "2059",
+        "name": "川湖",
+        "predicted_up_probability": 50.5
+      },
+      {
+        "code": "6214",
+        "name": "精誠",
+        "predicted_up_probability": 50.0
       }
     ]
   }

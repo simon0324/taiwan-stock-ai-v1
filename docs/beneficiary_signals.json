@@ -4091,7 +4091,12 @@
         "name": "日月光投控",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 482.5,
+            "exit_price": 526.0,
+            "net_return_pct": 8.39076412294381
           },
           "4": {
             "status": "waiting"
@@ -4106,7 +4111,12 @@
         "name": "台光電",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 3550.0,
+            "exit_price": 3780.0,
+            "net_return_pct": 5.864185110663984
           },
           "4": {
             "status": "waiting"
@@ -4121,7 +4131,12 @@
         "name": "京元電子",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 151.0,
+            "exit_price": 171.0,
+            "net_return_pct": 12.601817434952059
           },
           "4": {
             "status": "waiting"
@@ -4136,7 +4151,12 @@
         "name": "欣興",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 564.0,
+            "exit_price": 633.0,
+            "net_return_pct": 11.594943302480267
           },
           "4": {
             "status": "waiting"
@@ -4151,7 +4171,12 @@
         "name": "辛耘",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-18",
+            "entry_price": 350.5,
+            "exit_price": 380.0,
+            "net_return_pct": 7.793695123666391
           },
           "4": {
             "status": "waiting"
@@ -4324,6 +4349,33 @@
             "status": "waiting"
           }
         }
+      }
+    ]
+  },
+  {
+    "rules_version": "beneficiary-1",
+    "market_date": "2026-12-18",
+    "observed_at": "2026-12-18T21:27:36.391311+08:00",
+    "picks": [
+      {
+        "code": "3711",
+        "name": "日月光投控"
+      },
+      {
+        "code": "2449",
+        "name": "京元電子"
+      },
+      {
+        "code": "2383",
+        "name": "台光電"
+      },
+      {
+        "code": "6239",
+        "name": "力成"
+      },
+      {
+        "code": "3037",
+        "name": "欣興"
       }
     ]
   }
