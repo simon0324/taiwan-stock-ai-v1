@@ -4393,27 +4393,82 @@
       {
         "code": "4576",
         "name": "大銀微系統",
-        "predicted_up_probability": 57.0
+        "predicted_up_probability": 57.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2049",
         "name": "上銀",
-        "predicted_up_probability": 55.0
+        "predicted_up_probability": 55.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "7610",
         "name": "聯友金屬-創",
-        "predicted_up_probability": 52.5
+        "predicted_up_probability": 52.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "7711",
         "name": "永擎",
-        "predicted_up_probability": 52.0
+        "predicted_up_probability": 52.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "9958",
         "name": "世紀鋼",
-        "predicted_up_probability": 51.5
+        "predicted_up_probability": 51.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }

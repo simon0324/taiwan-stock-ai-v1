@@ -1,7 +1,7 @@
 {
   "rules_version": "beneficiary-1",
   "market_date": "2026-12-17",
-  "as_of": "2026-12-17T21:50:49.775845+08:00",
+  "as_of": "2026-12-18T09:37:38.996124+08:00",
   "ranking": [
     {
       "code": "2383",
@@ -14,15 +14,15 @@
       "source": "https://www.emctw.com/",
       "components": {
         "evidence": 65,
-        "quality": 97.911227154047,
+        "quality": 97.90575916230367,
         "pullback": 100.0,
         "reversal": 66.66666666666666,
-        "foreign": 18.01566579634465
+        "foreign": 18.06282722513089
       },
       "drawdown_20d_pct": -12.73122959738846,
       "revenue_yoy_pct": 226.1370469255743,
       "eps": 82.92,
-      "observation_score": 74.11270670147955,
+      "observation_score": 74.11605584642234,
       "foreign_data_available": true
     },
     {
@@ -37,15 +37,15 @@
       "source": "https://ase.aseglobal.com/VIPack/",
       "components": {
         "evidence": 85,
-        "quality": 77.67624020887729,
+        "quality": 77.74869109947645,
         "pullback": 100.0,
         "reversal": 33.33333333333333,
-        "foreign": 35.50913838120105
+        "foreign": 35.602094240837694
       },
       "drawdown_20d_pct": -9.183673469387754,
       "revenue_yoy_pct": 61.56137554458053,
       "eps": 14.17,
-      "observation_score": 70.1366405570061,
+      "observation_score": 70.16404886561955,
       "foreign_data_available": true
     },
     {
@@ -60,15 +60,15 @@
       "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
       "components": {
         "evidence": 80,
-        "quality": 81.98433420365535,
+        "quality": 82.06806282722513,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 72.0626631853786
+        "foreign": 72.25130890052355
       },
       "drawdown_20d_pct": -20.581113801452787,
       "revenue_yoy_pct": 71.13513627790559,
       "eps": 17.85,
-      "observation_score": 68.11901653611837,
+      "observation_score": 68.1588132635253,
       "foreign_data_available": true
     },
     {
@@ -83,15 +83,15 @@
       "source": "https://www.kyec.com.tw/Upfiles/EDUp/files/%E8%82%A1%E6%9D%B1%E6%9C%83/20250527%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E8%8B%B1%E6%96%87AGM%29.pdf",
       "components": {
         "evidence": 90,
-        "quality": 56.65796344647519,
+        "quality": 56.675392670157066,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 84.33420365535248
+        "foreign": 84.55497382198953
       },
       "drawdown_20d_pct": -17.703349282296653,
       "revenue_yoy_pct": 35.76509499432813,
       "eps": 5.78,
-      "observation_score": 66.01457789382071,
+      "observation_score": 66.04101221640488,
       "foreign_data_available": true
     },
     {
@@ -105,15 +105,15 @@
       "source": "https://www.kinik.com.tw/",
       "components": {
         "evidence": 65,
-        "quality": 63.18537859007833,
+        "quality": 63.21989528795811,
         "pullback": 65.0,
         "reversal": 66.66666666666666,
-        "foreign": 53.78590078328982
+        "foreign": 53.92670157068063
       },
       "drawdown_20d_pct": -16.79790026246719,
       "revenue_yoy_pct": 30.688947345249627,
       "eps": 10.35,
-      "observation_score": 63.7582680591819,
+      "observation_score": 63.780977312390924,
       "foreign_data_available": true
     },
     {
@@ -127,15 +127,15 @@
       "source": "https://www.pti.com.tw/",
       "components": {
         "evidence": 60,
-        "quality": 60.31331592689295,
+        "quality": 60.340314136125656,
         "pullback": 100.0,
         "reversal": 33.33333333333333,
-        "foreign": 72.32375979112271
+        "foreign": 72.5130890052356
       },
       "drawdown_20d_pct": -14.190687361419075,
       "revenue_yoy_pct": 28.82267977042696,
       "eps": 9.05,
-      "observation_score": 61.97737162750217,
+      "observation_score": 62.003054101221636,
       "foreign_data_available": true
     },
     {
@@ -149,15 +149,15 @@
       "source": "https://www.twse.com.tw/staticFiles/news/event/ff808081786812360178c8ed241a0132.pdf",
       "components": {
         "evidence": 75,
-        "quality": 54.56919060052219,
+        "quality": 54.58115183246073,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 71.54046997389034
+        "foreign": 71.72774869109948
       },
       "drawdown_20d_pct": -19.687500000000004,
       "revenue_yoy_pct": 13.16825770673081,
       "eps": 14.42,
-      "observation_score": 59.71301131418625,
+      "observation_score": 59.7347294938918,
       "foreign_data_available": true
     }
   ],
