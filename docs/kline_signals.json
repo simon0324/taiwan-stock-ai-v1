@@ -4505,27 +4505,82 @@
       {
         "code": "2344",
         "name": "華邦電",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "8996",
         "name": "高力",
-        "predicted_up_probability": 50.5
+        "predicted_up_probability": 50.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2006",
         "name": "東和鋼鐵",
-        "predicted_up_probability": 50.5
+        "predicted_up_probability": 50.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2059",
         "name": "川湖",
-        "predicted_up_probability": 50.5
+        "predicted_up_probability": 50.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6214",
         "name": "精誠",
-        "predicted_up_probability": 50.0
+        "predicted_up_probability": 50.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }

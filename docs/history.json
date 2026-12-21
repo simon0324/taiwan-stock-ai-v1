@@ -1842,7 +1842,7 @@
     "name": "文曄",
     "entry_price": 194.0,
     "latest_price": 194.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-18"
@@ -1853,7 +1853,7 @@
     "name": "大聯大",
     "entry_price": 85.2,
     "latest_price": 85.2,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-18"
@@ -1864,7 +1864,7 @@
     "name": "研華",
     "entry_price": 776.0,
     "latest_price": 776.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-18"
