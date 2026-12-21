@@ -4230,7 +4230,12 @@
             "net_return_pct": 11.12812248186946
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-21",
+            "entry_price": 680.0,
+            "exit_price": 785.0,
+            "net_return_pct": 14.788477034649478
           },
           "5": {
             "status": "waiting"
@@ -4251,7 +4256,12 @@
             "net_return_pct": 7.613876319758672
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-21",
+            "entry_price": 1275.0,
+            "exit_price": 1360.0,
+            "net_return_pct": 6.052287581699346
           },
           "5": {
             "status": "waiting"
@@ -4272,7 +4282,12 @@
             "net_return_pct": 7.10431293881645
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-21",
+            "entry_price": 498.5,
+            "exit_price": 556.0,
+            "net_return_pct": 10.898696088264796
           },
           "5": {
             "status": "waiting"
@@ -4293,7 +4308,12 @@
             "net_return_pct": 23.288659535559507
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-21",
+            "entry_price": 477.5,
+            "exit_price": 604.0,
+            "net_return_pct": 25.78972419148776
           },
           "5": {
             "status": "waiting"
@@ -4314,7 +4334,12 @@
             "net_return_pct": 9.571060160373937
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-15",
+            "exit_date": "2026-12-21",
+            "entry_price": 598.0,
+            "exit_price": 685.0,
+            "net_return_pct": 13.899746141757666
           },
           "5": {
             "status": "waiting"
