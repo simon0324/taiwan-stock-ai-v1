@@ -1,12 +1,12 @@
 {
   "rules_version": "beneficiary-1",
-  "market_date": "2026-12-22",
-  "as_of": "2026-12-23T10:42:47.300397+08:00",
+  "market_date": "2026-12-23",
+  "as_of": "2026-12-23T22:25:47.318307+08:00",
   "ranking": [
     {
       "code": "3711",
       "name": "日月光投控",
-      "price": 530.0,
+      "price": 496.5,
       "themes": [
         "台積電先進封裝",
         "聯發科AI／ASIC"
@@ -15,88 +15,21 @@
       "source": "https://ase.aseglobal.com/VIPack/",
       "components": {
         "evidence": 85,
-        "quality": 78.2051282051282,
-        "pullback": 100.0,
-        "reversal": 66.66666666666666,
-        "foreign": 64.35897435897436
+        "quality": 78.38874680306905,
+        "pullback": 65.0,
+        "reversal": 33.33333333333333,
+        "foreign": 80.56265984654732
       },
-      "drawdown_20d_pct": -9.863945578231291,
+      "drawdown_20d_pct": -15.561224489795922,
       "revenue_yoy_pct": 61.56137554458053,
       "eps": 14.17,
-      "observation_score": 79.82051282051282,
-      "foreign_data_available": true
-    },
-    {
-      "code": "6239",
-      "name": "力成",
-      "price": 196.0,
-      "themes": [
-        "AI/HPC需求擴散"
-      ],
-      "relationship": "記憶體與邏輯晶片封裝測試",
-      "source": "https://www.pti.com.tw/",
-      "components": {
-        "evidence": 60,
-        "quality": 60.51282051282051,
-        "pullback": 100.0,
-        "reversal": 66.66666666666666,
-        "foreign": 84.87179487179488
-      },
-      "drawdown_20d_pct": -13.082039911308208,
-      "revenue_yoy_pct": 28.82267977042696,
-      "eps": 9.05,
-      "observation_score": 69.94871794871794,
-      "foreign_data_available": true
-    },
-    {
-      "code": "2449",
-      "name": "京元電子",
-      "price": 170.0,
-      "themes": [
-        "台積電先進製程",
-        "聯發科AI／ASIC"
-      ],
-      "relationship": "AI/HPC與先進製程晶片測試",
-      "source": "https://www.kyec.com.tw/Upfiles/EDUp/files/%E8%82%A1%E6%9D%B1%E6%9C%83/20250527%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E8%8B%B1%E6%96%87AGM%29.pdf",
-      "components": {
-        "evidence": 90,
-        "quality": 56.794871794871796,
-        "pullback": 65.0,
-        "reversal": 66.66666666666666,
-        "foreign": 2.8205128205128207
-      },
-      "drawdown_20d_pct": -18.66028708133971,
-      "revenue_yoy_pct": 35.76509499432813,
-      "eps": 5.78,
-      "observation_score": 64.56410256410257,
-      "foreign_data_available": true
-    },
-    {
-      "code": "2383",
-      "name": "台光電",
-      "price": 3390.0,
-      "themes": [
-        "AI/HPC需求擴散"
-      ],
-      "relationship": "高速運算用高階銅箔基板",
-      "source": "https://www.emctw.com/",
-      "components": {
-        "evidence": 65,
-        "quality": 97.94871794871796,
-        "pullback": 25.0,
-        "reversal": 0.0,
-        "foreign": 79.48717948717949
-      },
-      "drawdown_20d_pct": -26.22415669205659,
-      "revenue_yoy_pct": 226.1370469255743,
-      "eps": 82.92,
-      "observation_score": 55.68589743589744,
+      "observation_score": 69.57011935208867,
       "foreign_data_available": true
     },
     {
       "code": "3037",
       "name": "欣興",
-      "price": 586.0,
+      "price": 532.0,
       "themes": [
         "台積電先進封裝",
         "聯發科AI／ASIC"
@@ -105,43 +38,88 @@
       "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
       "components": {
         "evidence": 80,
-        "quality": 82.3076923076923,
+        "quality": 82.48081841432224,
         "pullback": 25.0,
         "reversal": 33.33333333333333,
-        "foreign": 3.076923076923077
+        "foreign": 97.69820971867007
       },
-      "drawdown_20d_pct": -29.05569007263923,
+      "drawdown_20d_pct": -35.59322033898306,
       "revenue_yoy_pct": 71.13513627790559,
       "eps": 17.85,
-      "observation_score": 55.30128205128205,
+      "observation_score": 64.80669224211424,
       "foreign_data_available": true
     },
     {
-      "code": "3583",
-      "name": "辛耘",
-      "price": 371.5,
+      "code": "6239",
+      "name": "力成",
+      "price": 186.5,
       "themes": [
-        "台積電擴產"
+        "AI/HPC需求擴散"
       ],
-      "relationship": "半導體製程與先進封裝設備",
-      "source": "https://www.twse.com.tw/staticFiles/news/event/ff808081786812360178c8ed241a0132.pdf",
+      "relationship": "記憶體與邏輯晶片封裝測試",
+      "source": "https://www.pti.com.tw/",
       "components": {
-        "evidence": 75,
-        "quality": 55.0,
+        "evidence": 60,
+        "quality": 60.74168797953965,
         "pullback": 65.0,
-        "reversal": 0.0,
-        "foreign": 27.94871794871795
+        "reversal": 33.33333333333333,
+        "foreign": 85.93350383631713
       },
-      "drawdown_20d_pct": -22.60416666666667,
-      "revenue_yoy_pct": 13.16825770673081,
-      "eps": 14.42,
-      "observation_score": 48.794871794871796,
+      "drawdown_20d_pct": -17.294900221729492,
+      "revenue_yoy_pct": 28.82267977042696,
+      "eps": 9.05,
+      "observation_score": 58.19543904518329,
+      "foreign_data_available": true
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "price": 162.5,
+      "themes": [
+        "台積電先進製程",
+        "聯發科AI／ASIC"
+      ],
+      "relationship": "AI/HPC與先進製程晶片測試",
+      "source": "https://www.kyec.com.tw/Upfiles/EDUp/files/%E8%82%A1%E6%9D%B1%E6%9C%83/20250527%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E8%8B%B1%E6%96%87AGM%29.pdf",
+      "components": {
+        "evidence": 90,
+        "quality": 57.033248081841435,
+        "pullback": 65.0,
+        "reversal": 33.33333333333333,
+        "foreign": 3.0690537084398977
+      },
+      "drawdown_20d_pct": -22.248803827751196,
+      "revenue_yoy_pct": 35.76509499432813,
+      "eps": 5.78,
+      "observation_score": 57.981884057971016,
+      "foreign_data_available": true
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "price": 3090.0,
+      "themes": [
+        "AI/HPC需求擴散"
+      ],
+      "relationship": "高速運算用高階銅箔基板",
+      "source": "https://www.emctw.com/",
+      "components": {
+        "evidence": 65,
+        "quality": 97.95396419437341,
+        "pullback": 25.0,
+        "reversal": 0.0,
+        "foreign": 88.49104859335038
+      },
+      "drawdown_20d_pct": -32.752992383025024,
+      "revenue_yoy_pct": 226.1370469255743,
+      "eps": 82.92,
+      "observation_score": 56.58759590792839,
       "foreign_data_available": true
     },
     {
       "code": "1560",
       "name": "中砂",
-      "price": 605.0,
+      "price": 572.0,
       "themes": [
         "台積電先進製程"
       ],
@@ -149,15 +127,37 @@
       "source": "https://www.kinik.com.tw/",
       "components": {
         "evidence": 65,
-        "quality": 63.58974358974359,
+        "quality": 63.81074168797954,
         "pullback": 65.0,
         "reversal": 0.0,
-        "foreign": 33.58974358974359
+        "foreign": 84.91048593350384
       },
-      "drawdown_20d_pct": -20.603674540682416,
+      "drawdown_20d_pct": -24.934383202099742,
       "revenue_yoy_pct": 30.688947345249627,
       "eps": 10.35,
-      "observation_score": 48.506410256410255,
+      "observation_score": 53.69373401534527,
+      "foreign_data_available": true
+    },
+    {
+      "code": "3583",
+      "name": "辛耘",
+      "price": 338.0,
+      "themes": [
+        "台積電擴產"
+      ],
+      "relationship": "半導體製程與先進封裝設備",
+      "source": "https://www.twse.com.tw/staticFiles/news/event/ff808081786812360178c8ed241a0132.pdf",
+      "components": {
+        "evidence": 75,
+        "quality": 55.370843989769824,
+        "pullback": 25.0,
+        "reversal": 0.0,
+        "foreign": 38.61892583120205
+      },
+      "drawdown_20d_pct": -29.58333333333333,
+      "revenue_yoy_pct": 13.16825770673081,
+      "eps": 14.42,
+      "observation_score": 43.954603580562654,
       "foreign_data_available": true
     }
   ],

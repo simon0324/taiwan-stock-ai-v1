@@ -12644,7 +12644,12 @@
             "net_return_pct": 17.48667174409749
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 1515.0,
+            "exit_price": 1615.0,
+            "net_return_pct": 5.986290936785986
           },
           "5": {
             "status": "waiting"
@@ -12713,7 +12718,12 @@
             "net_return_pct": -10.71248360076698
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 5505.0,
+            "exit_price": 4480.0,
+            "net_return_pct": -19.12201029367242
           },
           "5": {
             "status": "waiting"
@@ -12780,7 +12790,12 @@
             "net_return_pct": 0.5903187721369539
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 84.7,
+            "exit_price": 87.5,
+            "net_return_pct": 2.7064462008126093
           },
           "5": {
             "status": "waiting"
@@ -12847,7 +12862,12 @@
             "net_return_pct": 15.209049082836076
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 706.0,
+            "exit_price": 813.0,
+            "net_return_pct": 14.503847467502462
           },
           "5": {
             "status": "waiting"
@@ -12915,7 +12935,12 @@
             "net_return_pct": -9.83404169196519
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 1830.0,
+            "exit_price": 1495.0,
+            "net_return_pct": -18.80995749848209
           },
           "5": {
             "status": "waiting"
@@ -12943,7 +12968,12 @@
             "net_return_pct": 17.48667174409749
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 1515.0,
+            "exit_price": 1615.0,
+            "net_return_pct": 5.986290936785986
           },
           "5": {
             "status": "waiting"
@@ -12969,7 +12999,12 @@
             "net_return_pct": -10.71248360076698
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 5505.0,
+            "exit_price": 4480.0,
+            "net_return_pct": -19.12201029367242
           },
           "5": {
             "status": "waiting"
@@ -12995,7 +13030,12 @@
             "net_return_pct": 0.5903187721369539
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 84.7,
+            "exit_price": 87.5,
+            "net_return_pct": 2.7064462008126093
           },
           "5": {
             "status": "waiting"
@@ -13021,7 +13061,12 @@
             "net_return_pct": 15.209049082836076
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 706.0,
+            "exit_price": 813.0,
+            "net_return_pct": 14.503847467502462
           },
           "5": {
             "status": "waiting"
@@ -13047,7 +13092,12 @@
             "net_return_pct": -9.83404169196519
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-23",
+            "entry_price": 1830.0,
+            "exit_price": 1495.0,
+            "net_return_pct": -18.80995749848209
           },
           "5": {
             "status": "waiting"
@@ -13115,7 +13165,12 @@
         "experimental_score": 81.87423115302661,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 4585.0,
+            "exit_price": 4200.0,
+            "net_return_pct": -8.945318585449446
           },
           "4": {
             "status": "waiting"
@@ -13179,7 +13234,12 @@
         "experimental_score": 77.69602682456795,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 5425.0,
+            "exit_price": 4480.0,
+            "net_return_pct": -17.927291346646186
           },
           "4": {
             "status": "waiting"
@@ -13245,7 +13305,12 @@
         "experimental_score": 75.90930700609223,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 1630.0,
+            "exit_price": 1615.0,
+            "net_return_pct": -1.5015588856481947
           },
           "4": {
             "status": "waiting"
@@ -13309,7 +13374,12 @@
         "experimental_score": 78.64882392011361,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 1840.0,
+            "exit_price": 1495.0,
+            "net_return_pct": -19.25221417069243
           },
           "4": {
             "status": "waiting"
@@ -13371,7 +13441,12 @@
         "experimental_score": 81.20391644908617,
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 776.0,
+            "exit_price": 813.0,
+            "net_return_pct": 4.161968427835052
           },
           "4": {
             "status": "waiting"
@@ -13394,7 +13469,12 @@
         "events": [],
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 4585.0,
+            "exit_price": 4200.0,
+            "net_return_pct": -8.945318585449446
           },
           "4": {
             "status": "waiting"
@@ -13415,7 +13495,12 @@
         "events": [],
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 5425.0,
+            "exit_price": 4480.0,
+            "net_return_pct": -17.927291346646186
           },
           "4": {
             "status": "waiting"
@@ -13436,7 +13521,12 @@
         "events": [],
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 1630.0,
+            "exit_price": 1615.0,
+            "net_return_pct": -1.5015588856481947
           },
           "4": {
             "status": "waiting"
@@ -13457,7 +13547,12 @@
         "events": [],
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 1840.0,
+            "exit_price": 1495.0,
+            "net_return_pct": -19.25221417069243
           },
           "4": {
             "status": "waiting"
@@ -13478,7 +13573,12 @@
         "events": [],
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-23",
+            "entry_price": 776.0,
+            "exit_price": 813.0,
+            "net_return_pct": 4.161968427835052
           },
           "4": {
             "status": "waiting"
@@ -14361,5 +14461,326 @@
       }
     ],
     "tracking_status": "tracking"
+  },
+  {
+    "rules_version": "international-1",
+    "market_date": "2026-12-23",
+    "observed_at": "2026-12-23T22:25:14.464556+08:00",
+    "original": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "price": 291.5,
+        "avg_value": 1173845175.75,
+        "revenue": 93.36232875628816,
+        "eps": 62.74,
+        "foreign": -1311872.0,
+        "trust": 6605000.0,
+        "foreign_5d": -7731616.0,
+        "trust_5d": 23544015.0,
+        "dealer_5d": 131513.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 21.205821205821195,
+        "volume_ratio": 2.8171137150920815,
+        "trend": 100.0,
+        "atr": 14.785714285714286,
+        "industry": "半導體",
+        "ma20": 244.275,
+        "ma60": 256.2083333333333,
+        "dist_ma20": 19.33271927131306,
+        "dist_ma60": 13.77459749552774,
+        "daily_change": 1.3913043478260834,
+        "atr_pct": 5.072286204361676,
+        "news": 1,
+        "institutional_intensity": 1.224841079191146,
+        "trust_volume_ratio": 1.0429478025533712,
+        "revenue_clipped": 93.36232875628816,
+        "revenue_score": 85.93350383631713,
+        "institutional_score": 99.74424552429667,
+        "stable": 90.85933503836316,
+        "growth": 90.41176470588235,
+        "strong": 91.230179028133,
+        "overall": 90.83375959079284,
+        "entry_low": 290.0425,
+        "entry_high": 292.9575,
+        "fixed_stop": 276.925,
+        "fixed_target": 314.82,
+        "dynamic_stop": 269.32142857142856,
+        "dynamic_target": 335.8571428571429,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "位置過高"
+        ],
+        "position_score": 5.0,
+        "position_label": "位置過高",
+        "sector_score": 45.98442714126808,
+        "experimental_score": 80.00791700923732
+      },
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "price": 1445.0,
+        "avg_value": 3567887681.5,
+        "revenue": 101.96478691901635,
+        "eps": 18.43,
+        "foreign": 998378.0,
+        "trust": 771296.0,
+        "foreign_5d": 2532637.0,
+        "trust_5d": 1359376.0,
+        "dealer_5d": 102750.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 18.442622950819665,
+        "volume_ratio": 4.479093401079644,
+        "trend": 100.0,
+        "atr": 79.28571428571429,
+        "industry": "生技醫療",
+        "ma20": 1261.0,
+        "ma60": 1226.9166666666667,
+        "dist_ma20": 14.591593973037265,
+        "dist_ma60": 17.774910004754464,
+        "daily_change": 9.056603773584904,
+        "atr_pct": 5.486900642609985,
+        "news": 0,
+        "institutional_intensity": 0.33419553109920946,
+        "trust_volume_ratio": 0.09826734068042986,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 92.07161125319693,
+        "stable": 87.47442455242967,
+        "growth": 86.64194373401534,
+        "strong": 88.79411764705883,
+        "overall": 87.63682864450128,
+        "entry_low": 1437.775,
+        "entry_high": 1452.225,
+        "fixed_stop": 1372.75,
+        "fixed_target": 1560.6000000000001,
+        "dynamic_stop": 1326.0714285714284,
+        "dynamic_target": 1682.8571428571431,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "爆量",
+          "營收基期異常留意"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置偏高",
+        "sector_score": 83.38709677419354,
+        "experimental_score": 81.16065918653577
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "price": 198.0,
+        "avg_value": 2064106014.4,
+        "revenue": 101.39901047374691,
+        "eps": 20.99,
+        "foreign": -6381662.0,
+        "trust": 10864000.0,
+        "foreign_5d": -45483287.0,
+        "trust_5d": 59992575.0,
+        "dealer_5d": -1286655.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 11.549295774647895,
+        "volume_ratio": 1.9863909515286375,
+        "trend": 100.0,
+        "atr": 8.607142857142858,
+        "industry": "電子通路",
+        "ma20": 174.175,
+        "ma60": 190.05,
+        "dist_ma20": 13.678771350653074,
+        "dist_ma60": 4.183109707971577,
+        "daily_change": 3.394255874673635,
+        "atr_pct": 4.347041847041847,
+        "news": 0,
+        "institutional_intensity": 0.7724523616381831,
+        "trust_volume_ratio": 1.0565214587156093,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 97.69820971867007,
+        "stable": 87.96035805626599,
+        "growth": 87.30690537084399,
+        "strong": 86.54347826086958,
+        "overall": 87.27024722932651,
+        "entry_low": 197.01,
+        "entry_high": 198.98999999999998,
+        "fixed_stop": 188.1,
+        "fixed_target": 213.84,
+        "dynamic_stop": 185.08928571428572,
+        "dynamic_target": 223.82142857142856,
+        "risk_flags": [
+          "營收基期異常留意"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 58.12316715542522,
+        "experimental_score": 83.0858685026988
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "price": 282.0,
+        "avg_value": 7403946690.55,
+        "revenue": 98.15210440690198,
+        "eps": 10.1,
+        "foreign": -271647.0,
+        "trust": 3923000.0,
+        "foreign_5d": 16563615.0,
+        "trust_5d": 21877041.0,
+        "dealer_5d": 57819.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 21.29032258064516,
+        "volume_ratio": 2.6557013019956472,
+        "trend": 100.0,
+        "atr": 19.75,
+        "industry": "通信網路",
+        "ma20": 223.025,
+        "ma60": 219.85,
+        "dist_ma20": 26.443223853828044,
+        "dist_ma60": 28.269274505344555,
+        "daily_change": 0.8944543828264706,
+        "atr_pct": 7.00354609929078,
+        "news": 0,
+        "institutional_intensity": 0.31890851736084747,
+        "trust_volume_ratio": 0.14120714389852043,
+        "revenue_clipped": 98.15210440690198,
+        "revenue_score": 87.21227621483376,
+        "institutional_score": 90.79283887468031,
+        "stable": 83.38874680306907,
+        "growth": 83.1074168797954,
+        "strong": 86.38107416879797,
+        "overall": 84.2924126172208,
+        "entry_low": 280.59,
+        "entry_high": 283.40999999999997,
+        "fixed_stop": 267.9,
+        "fixed_target": 304.56,
+        "dynamic_stop": 253.8,
+        "dynamic_target": 338.4,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "位置過高"
+        ],
+        "position_score": 5.0,
+        "position_label": "位置過高",
+        "sector_score": 88.06451612903226,
+        "experimental_score": 76.5517765310893
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "price": 87.5,
+        "avg_value": 1364988922.4,
+        "revenue": 86.96874895215487,
+        "eps": 14.42,
+        "foreign": -14400094.0,
+        "trust": 20624000.0,
+        "foreign_5d": -78706953.0,
+        "trust_5d": 84935611.0,
+        "dealer_5d": 432956.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 5.168269230769229,
+        "volume_ratio": 1.921144303053576,
+        "trend": 100.0,
+        "atr": 3.285714285714284,
+        "industry": "電子通路",
+        "ma20": 81.405,
+        "ma60": 95.67666666666666,
+        "dist_ma20": 7.487255082611632,
+        "dist_ma60": -8.546145002264572,
+        "daily_change": 2.100350058343059,
+        "atr_pct": 3.7551020408163245,
+        "news": 1,
+        "institutional_intensity": 0.5973296403460171,
+        "trust_volume_ratio": 1.0372420143899792,
+        "revenue_clipped": 86.96874895215487,
+        "revenue_score": 84.14322250639387,
+        "institutional_score": 95.39641943734016,
+        "stable": 85.38618925831203,
+        "growth": 82.49616368286445,
+        "strong": 81.24296675191816,
+        "overall": 83.04177323103154,
+        "entry_low": 87.0625,
+        "entry_high": 87.93749999999999,
+        "fixed_stop": 83.125,
+        "fixed_target": 94.5,
+        "dynamic_stop": 82.57142857142857,
+        "dynamic_target": 97.35714285714286,
+        "risk_flags": [
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 58.12316715542522,
+        "experimental_score": 77.99166560414807
+      }
+    ],
+    "weighted": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "original_score": 90.83375959079284,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 86.75038363171356,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "original_score": 87.63682864450128,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 83.87314578005115,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "original_score": 87.27024722932651,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 83.54322250639386,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "original_score": 84.2924126172208,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 80.86317135549872,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "original_score": 83.04177323103154,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 79.7375959079284,
+        "company_evidence": null,
+        "events": []
+      }
+    ]
   }
 ]

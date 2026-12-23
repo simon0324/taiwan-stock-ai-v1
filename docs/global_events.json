@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-23T10:41:56.530158+08:00",
+  "as_of": "2026-12-23T22:25:14.110819+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,69 @@
     }
   ],
   "events": [
+    {
+      "id": "7f0433d1f4c666d272e513ad",
+      "title": "路透：中國考慮擴大稀土出口管制　報復美國晶片法案",
+      "url": "https://www.cna.com.tw/news/aopl/202612230339.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-23T20:45:41+08:00",
+      "first_seen_at": "2026-12-23T22:25:14.110819+08:00",
+      "certainty": "推測／待確認",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "c93c52e24e535436c7df3810",
+      "title": "華爾街日報：川普稱美中目前往來順利　晶片管制恐致大規模貿易戰",
+      "url": "https://www.cna.com.tw/news/aopl/202612230321.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-23T19:37:01+08:00",
+      "first_seen_at": "2026-12-23T22:25:14.110819+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "ed90889cd24a8d82b196a93a",
+      "title": "11月工業生產指數創高　經部：美方出口管制影響僅短期",
+      "url": "https://www.cna.com.tw/news/afe/202612230315.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-23T19:24:49+08:00",
+      "first_seen_at": "2026-12-23T22:25:14.110819+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "a3ae0062e6d3abf40e10f46f",
       "title": "紐時：伊朗無人機驚見輝達晶片　美國出口管制受考驗",
@@ -624,48 +687,6 @@
           "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
           "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
           "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "09f6f0d606a7800933f81a7d",
-      "title": "G20峰會宣言未提俄烏戰爭　俄外長與美官員熱絡互動引批評",
-      "url": "https://www.cna.com.tw/news/aopl/202612160160.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-16T14:18:53+08:00",
-      "first_seen_at": "2026-12-16T17:55:38.544110+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "衝突／航運",
-          "industry": "航運、物流、能源與出口產業",
-          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
-          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
-          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "4ac1ba4753490808fb7f8858",
-      "title": "白宮盤點G20成果　川普締印越貿易協議、促俄烏停火",
-      "url": "https://www.cna.com.tw/news/aopl/202612160158.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-16T14:06:49+08:00",
-      "first_seen_at": "2026-12-16T17:55:38.544110+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "關稅／貿易",
-          "industry": "出口製造、電子、機械",
-          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
-          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
-          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
         }
       ],
       "beneficiary_stocks": [],

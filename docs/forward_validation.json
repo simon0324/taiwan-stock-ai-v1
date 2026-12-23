@@ -1,19 +1,19 @@
 {
-  "market_date": "2026-12-22",
+  "market_date": "2026-12-23",
   "rules_version": 2,
   "legacy_count": 20,
   "summary": {
     "revenue_only": {
-      "completed": 174,
-      "win_rate": 51.14942528735632,
-      "average_return": 1.030628177708339,
-      "signals": 38
+      "completed": 179,
+      "win_rate": 49.72067039106145,
+      "average_return": 0.8464635910439986,
+      "signals": 39
     },
     "with_eps": {
-      "completed": 175,
-      "win_rate": 33.714285714285715,
-      "average_return": -1.1517408665541686,
-      "signals": 38
+      "completed": 181,
+      "win_rate": 32.59668508287293,
+      "average_return": -1.2979638300158876,
+      "signals": 39
     }
   },
   "records": [
@@ -6192,12 +6192,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "score": 85.12953367875647,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-16",
       "entry_price": 4495.0,
       "shares": 22,
-      "held_days": 4
+      "held_days": 5,
+      "exit_date": "2026-12-23",
+      "exit_price": 4270.25,
+      "reason": "stop",
+      "return_pct": -5.563252098291031
     },
     {
       "signal_date": "2026-12-15",
@@ -6243,11 +6247,11 @@
       "name": "台汽電",
       "score": 98.21243523316062,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-17",
       "entry_price": 54.9,
       "shares": 1821,
-      "held_days": 3
+      "held_days": 4
     },
     {
       "signal_date": "2026-12-16",
@@ -6347,11 +6351,11 @@
       "name": "大聯大",
       "score": 90.78756476683938,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-17",
       "entry_price": 84.7,
       "shares": 1180,
-      "held_days": 3
+      "held_days": 4
     },
     {
       "signal_date": "2026-12-16",
@@ -6397,11 +6401,11 @@
       "name": "台汽電",
       "score": 98.78590078328982,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-18",
       "entry_price": 54.7,
       "shares": 1828,
-      "held_days": 2
+      "held_days": 3
     },
     {
       "signal_date": "2026-12-17",
@@ -6464,12 +6468,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "score": 96.37075718015666,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-18",
       "entry_price": 4585.0,
       "shares": 21,
-      "held_days": 2
+      "held_days": 3,
+      "exit_date": "2026-12-23",
+      "exit_price": 4355.75,
+      "reason": "stop",
+      "return_pct": -5.561873604403593
     },
     {
       "signal_date": "2026-12-17",
@@ -6496,12 +6504,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "score": 96.67885117493472,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-18",
       "entry_price": 4585.0,
       "shares": 21,
-      "held_days": 2
+      "held_days": 3,
+      "exit_date": "2026-12-23",
+      "exit_price": 4355.75,
+      "reason": "stop",
+      "return_pct": -5.561873604403593
     },
     {
       "signal_date": "2026-12-17",
@@ -6565,11 +6577,11 @@
       "name": "資拓宏宇",
       "score": 98.22077922077922,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-21",
       "entry_price": 83.9,
       "shares": 1191,
-      "held_days": 1
+      "held_days": 2
     },
     {
       "signal_date": "2026-12-18",
@@ -6597,11 +6609,11 @@
       "name": "台汽電",
       "score": 95.94805194805195,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-21",
       "entry_price": 54.9,
       "shares": 1821,
-      "held_days": 1
+      "held_days": 2
     },
     {
       "signal_date": "2026-12-18",
@@ -6628,12 +6640,16 @@
       "code": "3022",
       "name": "威強電",
       "score": 94.24675324675324,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-21",
       "entry_price": 95.9,
       "shares": 1042,
-      "held_days": 1
+      "held_days": 2,
+      "exit_date": "2026-12-23",
+      "exit_price": 91.105,
+      "reason": "stop",
+      "return_pct": -5.562406057173278
     },
     {
       "signal_date": "2026-12-18",
@@ -6660,12 +6676,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "score": 93.89090909090909,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-21",
       "entry_price": 4695.0,
       "shares": 21,
-      "held_days": 1
+      "held_days": 2,
+      "exit_date": "2026-12-23",
+      "exit_price": 4460.25,
+      "reason": "stop",
+      "return_pct": -5.561894619402607
     },
     {
       "signal_date": "2026-12-18",
@@ -6675,11 +6695,11 @@
       "name": "文曄",
       "score": 92.49870129870132,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-21",
       "entry_price": 188.5,
       "shares": 530,
-      "held_days": 1
+      "held_days": 2
     },
     {
       "signal_date": "2026-12-18",
@@ -6724,12 +6744,16 @@
       "code": "2464",
       "name": "盟立",
       "score": 95.95115681233932,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 191.0,
       "shares": 523,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 181.45,
+      "reason": "stop",
+      "return_pct": -5.56260198412302
     },
     {
       "signal_date": "2026-12-21",
@@ -6738,12 +6762,16 @@
       "code": "7750",
       "name": "新代",
       "score": 95.75835475578407,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 1790.0,
       "shares": 55,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 1700.5,
+      "reason": "stop",
+      "return_pct": -5.56272219400711
     },
     {
       "signal_date": "2026-12-21",
@@ -6753,11 +6781,11 @@
       "name": "啟碁",
       "score": 94.96143958868895,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 279.5,
       "shares": 357,
-      "held_days": 0
+      "held_days": 1
     },
     {
       "signal_date": "2026-12-21",
@@ -6767,11 +6795,11 @@
       "name": "研華",
       "score": 94.7172236503856,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 818.0,
       "shares": 122,
-      "held_days": 0
+      "held_days": 1
     },
     {
       "signal_date": "2026-12-21",
@@ -6780,12 +6808,16 @@
       "code": "4576",
       "name": "大銀微系統",
       "score": 94.70437017994858,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 317.5,
       "shares": 314,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 301.625,
+      "reason": "stop",
+      "return_pct": -5.562716284668237
     },
     {
       "signal_date": "2026-12-21",
@@ -6794,12 +6826,16 @@
       "code": "7750",
       "name": "新代",
       "score": 95.98971722365039,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 1790.0,
       "shares": 55,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 1700.5,
+      "reason": "stop",
+      "return_pct": -5.56272219400711
     },
     {
       "signal_date": "2026-12-21",
@@ -6809,11 +6845,11 @@
       "name": "研華",
       "score": 92.48329048843188,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 818.0,
       "shares": 122,
-      "held_days": 0
+      "held_days": 1
     },
     {
       "signal_date": "2026-12-21",
@@ -6822,12 +6858,16 @@
       "code": "3661",
       "name": "世芯-KY",
       "score": 92.25706940874036,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 4665.0,
       "shares": 21,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 4431.75,
+      "reason": "stop",
+      "return_pct": -5.56346654417394
     },
     {
       "signal_date": "2026-12-21",
@@ -6836,12 +6876,16 @@
       "code": "8996",
       "name": "高力",
       "score": 91.04370179948586,
-      "status": "active",
-      "last_processed_date": "2026-12-22",
+      "status": "completed",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 1260.0,
       "shares": 79,
-      "held_days": 0
+      "held_days": 1,
+      "exit_date": "2026-12-23",
+      "exit_price": 1197.0,
+      "reason": "stop",
+      "return_pct": -5.5635925256178425
     },
     {
       "signal_date": "2026-12-21",
@@ -6851,11 +6895,11 @@
       "name": "啟碁",
       "score": 90.87917737789203,
       "status": "active",
-      "last_processed_date": "2026-12-22",
+      "last_processed_date": "2026-12-23",
       "entry_date": "2026-12-22",
       "entry_price": 279.5,
       "shares": 357,
-      "held_days": 0
+      "held_days": 1
     },
     {
       "signal_date": "2026-12-22",
@@ -6864,7 +6908,12 @@
       "code": "7750",
       "name": "新代",
       "score": 96.23393316195373,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 1615.0,
+      "shares": 61,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6873,7 +6922,12 @@
       "code": "6285",
       "name": "啟碁",
       "score": 94.85861182519281,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 282.0,
+      "shares": 354,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6882,7 +6936,12 @@
       "code": "8926",
       "name": "台汽電",
       "score": 94.67866323907455,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 56.3,
+      "shares": 1776,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6891,7 +6950,12 @@
       "code": "4576",
       "name": "大銀微系統",
       "score": 94.21593830334191,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 286.0,
+      "shares": 349,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6900,7 +6964,12 @@
       "code": "3706",
       "name": "神達",
       "score": 93.99742930591259,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 73.0,
+      "shares": 1369,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6909,7 +6978,12 @@
       "code": "7750",
       "name": "新代",
       "score": 96.37017994858613,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 1615.0,
+      "shares": 61,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6918,7 +6992,12 @@
       "code": "2451",
       "name": "創見",
       "score": 94.38560411311055,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 291.5,
+      "shares": 343,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6927,7 +7006,12 @@
       "code": "2395",
       "name": "研華",
       "score": 90.92030848329048,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 813.0,
+      "shares": 123,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6936,7 +7020,12 @@
       "code": "6285",
       "name": "啟碁",
       "score": 90.8483290488432,
-      "status": "waiting_entry"
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 282.0,
+      "shares": 354,
+      "held_days": 0
     },
     {
       "signal_date": "2026-12-22",
@@ -6945,6 +7034,101 @@
       "code": "6526",
       "name": "達發",
       "score": 90.62210796915168,
+      "status": "active",
+      "last_processed_date": "2026-12-23",
+      "entry_date": "2026-12-23",
+      "entry_price": 904.0,
+      "shares": 110,
+      "held_days": 0
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "revenue_only",
+      "rank": 1,
+      "code": "3706",
+      "name": "神達",
+      "score": 95.63938618925832,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "revenue_only",
+      "rank": 2,
+      "code": "6446",
+      "name": "藥華藥",
+      "score": 95.0383631713555,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "revenue_only",
+      "rank": 3,
+      "code": "6285",
+      "name": "啟碁",
+      "score": 94.42455242966751,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "revenue_only",
+      "rank": 4,
+      "code": "6108",
+      "name": "競國",
+      "score": 94.30946291560102,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "revenue_only",
+      "rank": 5,
+      "code": "3704",
+      "name": "合勤控",
+      "score": 94.21994884910487,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "with_eps",
+      "rank": 1,
+      "code": "2451",
+      "name": "創見",
+      "score": 94.59846547314578,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "with_eps",
+      "rank": 2,
+      "code": "6446",
+      "name": "藥華藥",
+      "score": 93.16624040920716,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "with_eps",
+      "rank": 3,
+      "code": "6285",
+      "name": "啟碁",
+      "score": 90.52685421994885,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "with_eps",
+      "rank": 4,
+      "code": "3036",
+      "name": "文曄",
+      "score": 90.46547314578004,
+      "status": "waiting_entry"
+    },
+    {
+      "signal_date": "2026-12-23",
+      "variant": "with_eps",
+      "rank": 5,
+      "code": "2395",
+      "name": "研華",
+      "score": 90.28132992327366,
       "status": "waiting_entry"
     }
   ]

@@ -1,15 +1,15 @@
 {
-  "market_date": "2026-12-22",
+  "market_date": "2026-12-23",
   "summary": {
     "official": {
-      "completed": 30,
-      "win_rate": 93.33333333333333,
-      "average_return": 14.683947344029185
+      "completed": 40,
+      "win_rate": 75.0,
+      "average_return": 10.836647458945944
     },
     "experimental": {
-      "completed": 30,
-      "win_rate": 90.0,
-      "average_return": 13.501496861043073
+      "completed": 40,
+      "win_rate": 77.5,
+      "average_return": 11.211875073127326
     }
   },
   "records": [
@@ -19,13 +19,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1245.0,
-      "latest_price": 1790.0,
-      "return_pct": 43.775100401606416,
+      "latest_price": 1615.0,
+      "return_pct": 29.718875502008025,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 15.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -33,13 +33,13 @@
       "code": "6446",
       "name": "藥華藥",
       "entry_price": 1285.0,
-      "latest_price": 1325.0,
-      "return_pct": 3.112840466926059,
+      "latest_price": 1445.0,
+      "return_pct": 12.45136186770428,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 84.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -47,13 +47,13 @@
       "code": "6957",
       "name": "裕慶-KY",
       "entry_price": 507.0,
-      "latest_price": 440.0,
-      "return_pct": -13.214990138067062,
+      "latest_price": 441.0,
+      "return_pct": -13.017751479289942,
       "age": 5,
       "status": "已完成",
       "position_score": 25.0,
       "sector_score": 38.888888888888886,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -61,13 +61,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 649.0,
-      "latest_price": 818.0,
-      "return_pct": 26.040061633281965,
+      "latest_price": 813.0,
+      "return_pct": 25.269645608628654,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 25.958333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -75,13 +75,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 337.5,
-      "latest_price": 345.5,
-      "return_pct": 2.3703703703703782,
+      "latest_price": 359.0,
+      "return_pct": 6.37037037037036,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 84.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -89,13 +89,13 @@
       "code": "3023",
       "name": "信邦",
       "entry_price": 296.5,
-      "latest_price": 303.0,
-      "return_pct": 2.1922428330522825,
+      "latest_price": 315.0,
+      "return_pct": 6.2394603709949426,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 3.2543103448275863,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -103,13 +103,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1535.0,
-      "latest_price": 1660.0,
-      "return_pct": 8.143322475570036,
+      "latest_price": 1495.0,
+      "return_pct": -2.6058631921824116,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 45.20833333333333,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -123,7 +123,7 @@
       "status": "已完成",
       "position_score": 0.0,
       "sector_score": 84.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -131,13 +131,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 4720.0,
-      "latest_price": 4945.0,
-      "return_pct": 4.766949152542366,
+      "latest_price": 4480.0,
+      "return_pct": -5.0847457627118615,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 3.2543103448275863,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -145,13 +145,13 @@
       "code": "8926",
       "name": "台汽電",
       "entry_price": 48.0,
-      "latest_price": 56.0,
-      "return_pct": 16.666666666666675,
+      "latest_price": 56.3,
+      "return_pct": 17.29166666666666,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 55.625,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -159,13 +159,13 @@
       "code": "6446",
       "name": "藥華藥",
       "entry_price": 1285.0,
-      "latest_price": 1325.0,
-      "return_pct": 3.112840466926059,
+      "latest_price": 1445.0,
+      "return_pct": 12.45136186770428,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 84.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -173,13 +173,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 649.0,
-      "latest_price": 818.0,
-      "return_pct": 26.040061633281965,
+      "latest_price": 813.0,
+      "return_pct": 25.269645608628654,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 25.958333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -187,13 +187,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 337.5,
-      "latest_price": 345.5,
-      "return_pct": 2.3703703703703782,
+      "latest_price": 359.0,
+      "return_pct": 6.37037037037036,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 84.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -201,13 +201,13 @@
       "code": "2006",
       "name": "東和鋼鐵",
       "entry_price": 87.9,
-      "latest_price": 88.7,
-      "return_pct": 0.9101251422070522,
+      "latest_price": 89.5,
+      "return_pct": 1.8202502844141044,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 65.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -215,13 +215,13 @@
       "code": "3023",
       "name": "信邦",
       "entry_price": 296.5,
-      "latest_price": 303.0,
-      "return_pct": 2.1922428330522825,
+      "latest_price": 315.0,
+      "return_pct": 6.2394603709949426,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 3.2543103448275863,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -229,13 +229,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1245.0,
-      "latest_price": 1790.0,
-      "return_pct": 43.775100401606416,
+      "latest_price": 1615.0,
+      "return_pct": 29.718875502008025,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 15.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -243,13 +243,13 @@
       "code": "2542",
       "name": "興富發",
       "entry_price": 38.9,
-      "latest_price": 38.1,
-      "return_pct": -2.0565552699228773,
+      "latest_price": 37.6,
+      "return_pct": -3.3419023136246673,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 75.35714285714286,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -257,13 +257,13 @@
       "code": "9939",
       "name": "宏全",
       "entry_price": 124.5,
-      "latest_price": 136.0,
-      "return_pct": 9.236947791164663,
+      "latest_price": 136.5,
+      "return_pct": 9.63855421686748,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 38.888888888888886,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -271,13 +271,13 @@
       "code": "2207",
       "name": "和泰車",
       "entry_price": 540.0,
-      "latest_price": 569.0,
-      "return_pct": 5.370370370370381,
+      "latest_price": 564.0,
+      "return_pct": 4.444444444444451,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 66.875,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-11",
@@ -285,13 +285,13 @@
       "code": "1476",
       "name": "儒鴻",
       "entry_price": 394.0,
-      "latest_price": 396.5,
-      "return_pct": 0.6345177664974555,
+      "latest_price": 386.5,
+      "return_pct": -1.9035532994923887,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 76.25,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -299,13 +299,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1655.0,
-      "latest_price": 1660.0,
-      "return_pct": 0.30211480362538623,
+      "latest_price": 1495.0,
+      "return_pct": -9.667673716012082,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 65.69444444444444,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -313,13 +313,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 676.0,
-      "latest_price": 818.0,
-      "return_pct": 21.00591715976332,
+      "latest_price": 813.0,
+      "return_pct": 20.26627218934911,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 33.16666666666667,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -327,13 +327,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1325.0,
-      "latest_price": 1790.0,
-      "return_pct": 35.0943396226415,
+      "latest_price": 1615.0,
+      "return_pct": 21.886792452830186,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 26.940789473684212,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -341,13 +341,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5025.0,
-      "latest_price": 4945.0,
-      "return_pct": -1.5920398009950265,
+      "latest_price": 4480.0,
+      "return_pct": -10.845771144278604,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 7.489035087719298,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -355,13 +355,13 @@
       "code": "6691",
       "name": "洋基工程",
       "entry_price": 548.0,
-      "latest_price": 586.0,
-      "return_pct": 6.934306569343063,
+      "latest_price": 571.0,
+      "return_pct": 4.197080291970812,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 23.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -369,13 +369,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4040.0,
-      "latest_price": 4665.0,
-      "return_pct": 15.470297029702973,
+      "latest_price": 4200.0,
+      "return_pct": 3.960396039603964,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 6.461864406779661,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -383,13 +383,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 343.0,
-      "latest_price": 345.5,
-      "return_pct": 0.7288629737609353,
+      "latest_price": 359.0,
+      "return_pct": 4.664723032069973,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 91.11111111111111,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -403,7 +403,7 @@
       "status": "已完成",
       "position_score": 0.0,
       "sector_score": 91.11111111111111,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -411,13 +411,13 @@
       "code": "5388",
       "name": "中磊",
       "entry_price": 72.0,
-      "latest_price": 93.2,
-      "return_pct": 29.44444444444445,
+      "latest_price": 102.0,
+      "return_pct": 41.66666666666667,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 65.69444444444444,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -425,13 +425,13 @@
       "code": "3023",
       "name": "信邦",
       "entry_price": 290.5,
-      "latest_price": 303.0,
-      "return_pct": 4.302925989672968,
+      "latest_price": 315.0,
+      "return_pct": 8.43373493975903,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 7.489035087719298,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -439,13 +439,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1655.0,
-      "latest_price": 1660.0,
-      "return_pct": 0.30211480362538623,
+      "latest_price": 1495.0,
+      "return_pct": -9.667673716012082,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 65.69444444444444,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -453,13 +453,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 676.0,
-      "latest_price": 818.0,
-      "return_pct": 21.00591715976332,
+      "latest_price": 813.0,
+      "return_pct": 20.26627218934911,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 33.16666666666667,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -467,13 +467,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1325.0,
-      "latest_price": 1790.0,
-      "return_pct": 35.0943396226415,
+      "latest_price": 1615.0,
+      "return_pct": 21.886792452830186,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 26.940789473684212,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -481,13 +481,13 @@
       "code": "5388",
       "name": "中磊",
       "entry_price": 72.0,
-      "latest_price": 93.2,
-      "return_pct": 29.44444444444445,
+      "latest_price": 102.0,
+      "return_pct": 41.66666666666667,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 65.69444444444444,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -495,13 +495,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 343.0,
-      "latest_price": 345.5,
-      "return_pct": 0.7288629737609353,
+      "latest_price": 359.0,
+      "return_pct": 4.664723032069973,
       "age": 5,
       "status": "已完成",
       "position_score": 60.0,
       "sector_score": 91.11111111111111,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -509,13 +509,13 @@
       "code": "2207",
       "name": "和泰車",
       "entry_price": 537.0,
-      "latest_price": 569.0,
-      "return_pct": 5.959031657355673,
+      "latest_price": 564.0,
+      "return_pct": 5.027932960893855,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 88.25,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -523,13 +523,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 204.5,
-      "latest_price": 279.5,
-      "return_pct": 36.674816625916876,
+      "latest_price": 282.0,
+      "return_pct": 37.89731051344742,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 65.69444444444444,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -537,13 +537,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4040.0,
-      "latest_price": 4665.0,
-      "return_pct": 15.470297029702973,
+      "latest_price": 4200.0,
+      "return_pct": 3.960396039603964,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 6.461864406779661,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -551,13 +551,13 @@
       "code": "2542",
       "name": "興富發",
       "entry_price": 39.4,
-      "latest_price": 38.1,
-      "return_pct": -3.2994923857867953,
+      "latest_price": 37.6,
+      "return_pct": -4.568527918781717,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 63.125,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-14",
@@ -565,13 +565,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5025.0,
-      "latest_price": 4945.0,
-      "return_pct": -1.5920398009950265,
+      "latest_price": 4480.0,
+      "return_pct": -10.845771144278604,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 7.489035087719298,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -579,13 +579,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1335.0,
-      "latest_price": 1790.0,
-      "return_pct": 34.082397003745314,
+      "latest_price": 1615.0,
+      "return_pct": 20.97378277153559,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 24.5,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -593,13 +593,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4090.0,
-      "latest_price": 4665.0,
-      "return_pct": 14.058679706601463,
+      "latest_price": 4200.0,
+      "return_pct": 2.689486552567244,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 6.302966101694915,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -607,13 +607,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 660.0,
-      "latest_price": 818.0,
-      "return_pct": 23.93939393939395,
+      "latest_price": 813.0,
+      "return_pct": 23.181818181818194,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 19.541666666666668,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -621,13 +621,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1585.0,
-      "latest_price": 1660.0,
-      "return_pct": 4.731861198738163,
+      "latest_price": 1495.0,
+      "return_pct": -5.678233438485803,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -635,13 +635,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 211.5,
-      "latest_price": 279.5,
-      "return_pct": 32.15130023640662,
+      "latest_price": 282.0,
+      "return_pct": 33.33333333333333,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -655,7 +655,7 @@
       "status": "已完成",
       "position_score": 5.0,
       "sector_score": 78.47222222222223,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -663,13 +663,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 4800.0,
-      "latest_price": 4945.0,
-      "return_pct": 3.0208333333333393,
+      "latest_price": 4480.0,
+      "return_pct": -6.666666666666665,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 4.451754385964913,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -677,13 +677,13 @@
       "code": "5388",
       "name": "中磊",
       "entry_price": 72.0,
-      "latest_price": 93.2,
-      "return_pct": 29.44444444444445,
+      "latest_price": 102.0,
+      "return_pct": 41.66666666666667,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -691,13 +691,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 326.5,
-      "latest_price": 345.5,
-      "return_pct": 5.819295558958659,
+      "latest_price": 359.0,
+      "return_pct": 9.954058192955584,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 78.47222222222223,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -705,13 +705,13 @@
       "code": "6472",
       "name": "保瑞",
       "entry_price": 303.5,
-      "latest_price": 355.5,
-      "return_pct": 17.133443163097194,
+      "latest_price": 372.0,
+      "return_pct": 22.570016474464573,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 78.47222222222223,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -719,13 +719,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1585.0,
-      "latest_price": 1660.0,
-      "return_pct": 4.731861198738163,
+      "latest_price": 1495.0,
+      "return_pct": -5.678233438485803,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -733,13 +733,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 211.5,
-      "latest_price": 279.5,
-      "return_pct": 32.15130023640662,
+      "latest_price": 282.0,
+      "return_pct": 33.33333333333333,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -747,13 +747,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1335.0,
-      "latest_price": 1790.0,
-      "return_pct": 34.082397003745314,
+      "latest_price": 1615.0,
+      "return_pct": 20.97378277153559,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 24.5,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -761,13 +761,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4090.0,
-      "latest_price": 4665.0,
-      "return_pct": 14.058679706601463,
+      "latest_price": 4200.0,
+      "return_pct": 2.689486552567244,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 6.302966101694915,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -775,13 +775,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 660.0,
-      "latest_price": 818.0,
-      "return_pct": 23.93939393939395,
+      "latest_price": 813.0,
+      "return_pct": 23.181818181818194,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 19.541666666666668,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -789,13 +789,13 @@
       "code": "6782",
       "name": "視陽",
       "entry_price": 326.5,
-      "latest_price": 345.5,
-      "return_pct": 5.819295558958659,
+      "latest_price": 359.0,
+      "return_pct": 9.954058192955584,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 78.47222222222223,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -803,13 +803,13 @@
       "code": "5388",
       "name": "中磊",
       "entry_price": 72.0,
-      "latest_price": 93.2,
-      "return_pct": 29.44444444444445,
+      "latest_price": 102.0,
+      "return_pct": 41.66666666666667,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 60.19736842105263,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -817,13 +817,13 @@
       "code": "2207",
       "name": "和泰車",
       "entry_price": 533.0,
-      "latest_price": 569.0,
-      "return_pct": 6.7542213883677205,
+      "latest_price": 564.0,
+      "return_pct": 5.816135084427776,
       "age": 5,
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 86.375,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -837,7 +837,7 @@
       "status": "已完成",
       "position_score": 90.0,
       "sector_score": 38.541666666666664,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-15",
@@ -845,13 +845,13 @@
       "code": "6472",
       "name": "保瑞",
       "entry_price": 303.5,
-      "latest_price": 355.5,
-      "return_pct": 17.133443163097194,
+      "latest_price": 372.0,
+      "return_pct": 22.570016474464573,
       "age": 5,
       "status": "已完成",
       "position_score": 45.0,
       "sector_score": 78.47222222222223,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -859,13 +859,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1415.0,
-      "latest_price": 1790.0,
-      "return_pct": 26.501766784452307,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 1615.0,
+      "return_pct": 14.134275618374549,
+      "age": 5,
+      "status": "已完成",
       "position_score": 40.0,
       "sector_score": 40.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -873,13 +873,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5005.0,
-      "latest_price": 4945.0,
-      "return_pct": -1.1988011988012026,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 4480.0,
+      "return_pct": -10.48951048951049,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 12.232142857142858,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -887,13 +887,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 83.2,
-      "latest_price": 85.7,
-      "return_pct": 3.004807692307687,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 87.5,
+      "return_pct": 5.168269230769229,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 48.40909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -901,13 +901,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 687.0,
-      "latest_price": 818.0,
-      "return_pct": 19.068413391557492,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 813.0,
+      "return_pct": 18.34061135371179,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 31.833333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -915,13 +915,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1700.0,
-      "latest_price": 1660.0,
-      "return_pct": -2.352941176470591,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 1495.0,
+      "return_pct": -12.058823529411766,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 67.92763157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -929,13 +929,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 232.5,
-      "latest_price": 279.5,
-      "return_pct": 20.21505376344086,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 282.0,
+      "return_pct": 21.29032258064516,
+      "age": 5,
+      "status": "已完成",
       "position_score": 5.0,
       "sector_score": 67.92763157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -943,13 +943,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 177.5,
-      "latest_price": 191.5,
-      "return_pct": 7.887323943661961,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 198.0,
+      "return_pct": 11.549295774647895,
+      "age": 5,
+      "status": "已完成",
       "position_score": 90.0,
       "sector_score": 48.40909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -957,13 +957,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4495.0,
-      "latest_price": 4665.0,
-      "return_pct": 3.7819799777530694,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 4200.0,
+      "return_pct": -6.562847608453836,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 21.779661016949152,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -971,13 +971,13 @@
       "code": "8926",
       "name": "台汽電",
       "entry_price": 51.9,
-      "latest_price": 56.0,
-      "return_pct": 7.899807321772645,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 56.3,
+      "return_pct": 8.477842003853553,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 46.25,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -987,11 +987,11 @@
       "entry_price": 153.0,
       "latest_price": 168.0,
       "return_pct": 9.80392156862746,
-      "age": 4,
-      "status": "追蹤中",
+      "age": 5,
+      "status": "已完成",
       "position_score": 0.0,
       "sector_score": 72.15277777777777,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -999,13 +999,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 177.5,
-      "latest_price": 191.5,
-      "return_pct": 7.887323943661961,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 198.0,
+      "return_pct": 11.549295774647895,
+      "age": 5,
+      "status": "已完成",
       "position_score": 90.0,
       "sector_score": 48.40909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1013,13 +1013,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1415.0,
-      "latest_price": 1790.0,
-      "return_pct": 26.501766784452307,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 1615.0,
+      "return_pct": 14.134275618374549,
+      "age": 5,
+      "status": "已完成",
       "position_score": 40.0,
       "sector_score": 40.0,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1027,13 +1027,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1700.0,
-      "latest_price": 1660.0,
-      "return_pct": -2.352941176470591,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 1495.0,
+      "return_pct": -12.058823529411766,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 67.92763157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1041,13 +1041,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5005.0,
-      "latest_price": 4945.0,
-      "return_pct": -1.1988011988012026,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 4480.0,
+      "return_pct": -10.48951048951049,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 12.232142857142858,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1055,13 +1055,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 83.2,
-      "latest_price": 85.7,
-      "return_pct": 3.004807692307687,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 87.5,
+      "return_pct": 5.168269230769229,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 48.40909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1069,13 +1069,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 687.0,
-      "latest_price": 818.0,
-      "return_pct": 19.068413391557492,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 813.0,
+      "return_pct": 18.34061135371179,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 31.833333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1083,13 +1083,13 @@
       "code": "5388",
       "name": "中磊",
       "entry_price": 74.1,
-      "latest_price": 93.2,
-      "return_pct": 25.775978407557364,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 102.0,
+      "return_pct": 37.651821862348186,
+      "age": 5,
+      "status": "已完成",
       "position_score": 90.0,
       "sector_score": 67.92763157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1097,13 +1097,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4495.0,
-      "latest_price": 4665.0,
-      "return_pct": 3.7819799777530694,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 4200.0,
+      "return_pct": -6.562847608453836,
+      "age": 5,
+      "status": "已完成",
       "position_score": 60.0,
       "sector_score": 21.779661016949152,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1111,13 +1111,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 240.5,
-      "latest_price": 287.5,
-      "return_pct": 19.542619542619533,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 291.5,
+      "return_pct": 21.205821205821195,
+      "age": 5,
+      "status": "已完成",
       "position_score": 90.0,
       "sector_score": 21.779661016949152,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -1125,13 +1125,13 @@
       "code": "8926",
       "name": "台汽電",
       "entry_price": 51.9,
-      "latest_price": 56.0,
-      "return_pct": 7.899807321772645,
-      "age": 4,
-      "status": "追蹤中",
+      "latest_price": 56.3,
+      "return_pct": 8.477842003853553,
+      "age": 5,
+      "status": "已完成",
       "position_score": 45.0,
       "sector_score": 46.25,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1139,13 +1139,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4480.0,
-      "latest_price": 4665.0,
-      "return_pct": 4.129464285714279,
-      "age": 3,
+      "latest_price": 4200.0,
+      "return_pct": -6.25,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 38.4698275862069,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1153,13 +1153,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5505.0,
-      "latest_price": 4945.0,
-      "return_pct": -10.172570390554036,
-      "age": 3,
+      "latest_price": 4480.0,
+      "return_pct": -18.619436875567665,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 29.19642857142857,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1167,13 +1167,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1515.0,
-      "latest_price": 1790.0,
-      "return_pct": 18.15181518151816,
-      "age": 3,
+      "latest_price": 1615.0,
+      "return_pct": 6.600660066006592,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 53.375,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1181,13 +1181,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1830.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.289617486338797,
-      "age": 3,
+      "latest_price": 1495.0,
+      "return_pct": -18.306010928961747,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 73.55263157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1195,13 +1195,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 706.0,
-      "latest_price": 818.0,
-      "return_pct": 15.86402266288951,
-      "age": 3,
+      "latest_price": 813.0,
+      "return_pct": 15.155807365439088,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 62.333333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1209,13 +1209,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 84.7,
-      "latest_price": 85.7,
-      "return_pct": 1.1806375442739103,
-      "age": 3,
+      "latest_price": 87.5,
+      "return_pct": 3.305785123966931,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 44.65909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1223,13 +1223,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 186.0,
-      "latest_price": 191.5,
-      "return_pct": 2.9569892473118253,
-      "age": 3,
+      "latest_price": 198.0,
+      "return_pct": 6.451612903225801,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 44.65909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1237,13 +1237,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 255.5,
-      "latest_price": 279.5,
-      "return_pct": 9.393346379647749,
-      "age": 3,
+      "latest_price": 282.0,
+      "return_pct": 10.37181996086105,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 73.55263157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1251,13 +1251,13 @@
       "code": "8926",
       "name": "台汽電",
       "entry_price": 54.9,
-      "latest_price": 56.0,
-      "return_pct": 2.0036429872495543,
-      "age": 3,
+      "latest_price": 56.3,
+      "return_pct": 2.5500910746812266,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 10.0,
       "sector_score": 68.75,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1267,11 +1267,11 @@
       "entry_price": 168.0,
       "latest_price": 168.0,
       "return_pct": 0,
-      "age": 3,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 69.58333333333333,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1279,13 +1279,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4480.0,
-      "latest_price": 4665.0,
-      "return_pct": 4.129464285714279,
-      "age": 3,
+      "latest_price": 4200.0,
+      "return_pct": -6.25,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 38.4698275862069,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1293,13 +1293,13 @@
       "code": "2207",
       "name": "和泰車",
       "entry_price": 555.0,
-      "latest_price": 569.0,
-      "return_pct": 2.522522522522519,
-      "age": 3,
+      "latest_price": 564.0,
+      "return_pct": 1.6216216216216273,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 84.375,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1307,13 +1307,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 706.0,
-      "latest_price": 818.0,
-      "return_pct": 15.86402266288951,
-      "age": 3,
+      "latest_price": 813.0,
+      "return_pct": 15.155807365439088,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 62.333333333333336,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1321,13 +1321,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 84.7,
-      "latest_price": 85.7,
-      "return_pct": 1.1806375442739103,
-      "age": 3,
+      "latest_price": 87.5,
+      "return_pct": 3.305785123966931,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 44.65909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1335,13 +1335,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1830.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.289617486338797,
-      "age": 3,
+      "latest_price": 1495.0,
+      "return_pct": -18.306010928961747,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 73.55263157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1349,13 +1349,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 186.0,
-      "latest_price": 191.5,
-      "return_pct": 2.9569892473118253,
-      "age": 3,
+      "latest_price": 198.0,
+      "return_pct": 6.451612903225801,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 44.65909090909091,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1363,13 +1363,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5505.0,
-      "latest_price": 4945.0,
-      "return_pct": -10.172570390554036,
-      "age": 3,
+      "latest_price": 4480.0,
+      "return_pct": -18.619436875567665,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 29.19642857142857,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1377,13 +1377,13 @@
       "code": "7750",
       "name": "新代",
       "entry_price": 1515.0,
-      "latest_price": 1790.0,
-      "return_pct": 18.15181518151816,
-      "age": 3,
+      "latest_price": 1615.0,
+      "return_pct": 6.600660066006592,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 53.375,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1391,13 +1391,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 255.5,
-      "latest_price": 279.5,
-      "return_pct": 9.393346379647749,
-      "age": 3,
+      "latest_price": 282.0,
+      "return_pct": 10.37181996086105,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 73.55263157894737,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-17",
@@ -1407,11 +1407,11 @@
       "entry_price": 288.0,
       "latest_price": 294.5,
       "return_pct": 2.256944444444442,
-      "age": 3,
+      "age": 4,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 62.291666666666664,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1419,13 +1419,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 194.0,
-      "latest_price": 191.5,
-      "return_pct": -1.2886597938144284,
-      "age": 2,
+      "latest_price": 198.0,
+      "return_pct": 2.0618556701030855,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 79.48863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1433,13 +1433,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 85.2,
-      "latest_price": 85.7,
-      "return_pct": 0.5868544600938996,
-      "age": 2,
+      "latest_price": 87.5,
+      "return_pct": 2.699530516431925,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 79.48863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1447,13 +1447,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 776.0,
-      "latest_price": 818.0,
-      "return_pct": 5.4123711340206215,
-      "age": 2,
+      "latest_price": 813.0,
+      "return_pct": 4.768041237113407,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 91.70833333333334,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1461,13 +1461,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 252.0,
-      "latest_price": 279.5,
-      "return_pct": 10.912698412698418,
-      "age": 2,
+      "latest_price": 282.0,
+      "return_pct": 11.904761904761907,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 82.20394736842105,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1475,13 +1475,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4585.0,
-      "latest_price": 4665.0,
-      "return_pct": 1.7448200654307522,
-      "age": 2,
+      "latest_price": 4200.0,
+      "return_pct": -8.3969465648855,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1489,13 +1489,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1840.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.782608695652172,
-      "age": 2,
+      "latest_price": 1495.0,
+      "return_pct": -18.75,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 82.20394736842105,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1503,13 +1503,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 260.5,
-      "latest_price": 287.5,
-      "return_pct": 10.364683301343568,
-      "age": 2,
+      "latest_price": 291.5,
+      "return_pct": 11.900191938579653,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1517,13 +1517,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5425.0,
-      "latest_price": 4945.0,
-      "return_pct": -8.847926267281103,
-      "age": 2,
+      "latest_price": 4480.0,
+      "return_pct": -17.419354838709676,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 54.82142857142857,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1531,13 +1531,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1600.0,
-      "latest_price": 1625.0,
-      "return_pct": 1.5625,
-      "age": 2,
+      "latest_price": 1545.0,
+      "return_pct": -3.4375000000000044,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 91.70833333333334,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1545,13 +1545,13 @@
       "code": "3443",
       "name": "創意",
       "entry_price": 6760.0,
-      "latest_price": 6700.0,
-      "return_pct": -0.887573964497046,
-      "age": 2,
+      "latest_price": 6030.0,
+      "return_pct": -10.798816568047343,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1559,13 +1559,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 194.0,
-      "latest_price": 191.5,
-      "return_pct": -1.2886597938144284,
-      "age": 2,
+      "latest_price": 198.0,
+      "return_pct": 2.0618556701030855,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 25.0,
       "sector_score": 79.48863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1573,13 +1573,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 85.2,
-      "latest_price": 85.7,
-      "return_pct": 0.5868544600938996,
-      "age": 2,
+      "latest_price": 87.5,
+      "return_pct": 2.699530516431925,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 79.48863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1587,13 +1587,13 @@
       "code": "2382",
       "name": "廣達",
       "entry_price": 281.0,
-      "latest_price": 286.5,
-      "return_pct": 1.9572953736654908,
-      "age": 2,
+      "latest_price": 289.5,
+      "return_pct": 3.0249110320284656,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 75.0,
       "sector_score": 91.70833333333334,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1601,13 +1601,13 @@
       "code": "3653",
       "name": "健策",
       "entry_price": 5425.0,
-      "latest_price": 4945.0,
-      "return_pct": -8.847926267281103,
-      "age": 2,
+      "latest_price": 4480.0,
+      "return_pct": -17.419354838709676,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 54.82142857142857,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1615,13 +1615,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1840.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.782608695652172,
-      "age": 2,
+      "latest_price": 1495.0,
+      "return_pct": -18.75,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 82.20394736842105,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1629,13 +1629,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4585.0,
-      "latest_price": 4665.0,
-      "return_pct": 1.7448200654307522,
-      "age": 2,
+      "latest_price": 4200.0,
+      "return_pct": -8.3969465648855,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1643,13 +1643,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 260.5,
-      "latest_price": 287.5,
-      "return_pct": 10.364683301343568,
-      "age": 2,
+      "latest_price": 291.5,
+      "return_pct": 11.900191938579653,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1657,13 +1657,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1600.0,
-      "latest_price": 1625.0,
-      "return_pct": 1.5625,
-      "age": 2,
+      "latest_price": 1545.0,
+      "return_pct": -3.4375000000000044,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 91.70833333333334,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1671,13 +1671,13 @@
       "code": "3443",
       "name": "創意",
       "entry_price": 6760.0,
-      "latest_price": 6700.0,
-      "return_pct": -0.887573964497046,
-      "age": 2,
+      "latest_price": 6030.0,
+      "return_pct": -10.798816568047343,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 65.80043859649123,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-18",
@@ -1685,13 +1685,13 @@
       "code": "2207",
       "name": "和泰車",
       "entry_price": 557.0,
-      "latest_price": 569.0,
-      "return_pct": 2.1543985637342944,
-      "age": 2,
+      "latest_price": 564.0,
+      "return_pct": 1.2567324955116588,
+      "age": 3,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 92.5,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1699,13 +1699,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 188.5,
-      "latest_price": 191.5,
-      "return_pct": 1.5915119363395291,
-      "age": 1,
+      "latest_price": 198.0,
+      "return_pct": 5.039787798408479,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 71.98863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1713,13 +1713,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 280.5,
-      "latest_price": 287.5,
-      "return_pct": 2.4955436720142554,
-      "age": 1,
+      "latest_price": 291.5,
+      "return_pct": 3.9215686274509887,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1727,13 +1727,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 277.0,
-      "latest_price": 279.5,
-      "return_pct": 0.902527075812265,
-      "age": 1,
+      "latest_price": 282.0,
+      "return_pct": 1.8050541516245522,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.16447368421052,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1741,13 +1741,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 853.0,
-      "latest_price": 818.0,
-      "return_pct": -4.1031652989449,
-      "age": 1,
+      "latest_price": 813.0,
+      "return_pct": -4.689331770222738,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 95.03787878787878,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1755,13 +1755,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1675.0,
-      "latest_price": 1625.0,
-      "return_pct": -2.985074626865669,
-      "age": 1,
+      "latest_price": 1545.0,
+      "return_pct": -7.761194029850749,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 95.03787878787878,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1769,13 +1769,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 86.1,
-      "latest_price": 85.7,
-      "return_pct": -0.464576074332157,
-      "age": 1,
+      "latest_price": 87.5,
+      "return_pct": 1.6260162601626105,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 71.98863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1783,13 +1783,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4695.0,
-      "latest_price": 4665.0,
-      "return_pct": -0.6389776357827448,
-      "age": 1,
+      "latest_price": 4200.0,
+      "return_pct": -10.543130990415339,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1797,13 +1797,13 @@
       "code": "3443",
       "name": "創意",
       "entry_price": 6800.0,
-      "latest_price": 6700.0,
-      "return_pct": -1.4705882352941124,
-      "age": 1,
+      "latest_price": 6030.0,
+      "return_pct": -11.32352941176471,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1811,13 +1811,13 @@
       "code": "6579",
       "name": "研揚",
       "entry_price": 167.0,
-      "latest_price": 169.5,
-      "return_pct": 1.4970059880239583,
-      "age": 1,
+      "latest_price": 165.0,
+      "return_pct": -1.19760479041916,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 95.03787878787878,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1825,13 +1825,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1840.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.782608695652172,
-      "age": 1,
+      "latest_price": 1495.0,
+      "return_pct": -18.75,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 90.16447368421052,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1839,13 +1839,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 188.5,
-      "latest_price": 191.5,
-      "return_pct": 1.5915119363395291,
-      "age": 1,
+      "latest_price": 198.0,
+      "return_pct": 5.039787798408479,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 71.98863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1853,13 +1853,13 @@
       "code": "2382",
       "name": "廣達",
       "entry_price": 285.5,
-      "latest_price": 286.5,
-      "return_pct": 0.3502626970227629,
-      "age": 1,
+      "latest_price": 289.5,
+      "return_pct": 1.4010507880910739,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 95.03787878787878,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1867,13 +1867,13 @@
       "code": "3443",
       "name": "創意",
       "entry_price": 6800.0,
-      "latest_price": 6700.0,
-      "return_pct": -1.4705882352941124,
-      "age": 1,
+      "latest_price": 6030.0,
+      "return_pct": -11.32352941176471,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1881,13 +1881,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1675.0,
-      "latest_price": 1625.0,
-      "return_pct": -2.985074626865669,
-      "age": 1,
+      "latest_price": 1545.0,
+      "return_pct": -7.761194029850749,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 95.03787878787878,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1895,13 +1895,13 @@
       "code": "2345",
       "name": "智邦",
       "entry_price": 1840.0,
-      "latest_price": 1660.0,
-      "return_pct": -9.782608695652172,
-      "age": 1,
+      "latest_price": 1495.0,
+      "return_pct": -18.75,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 90.16447368421052,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1909,13 +1909,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 277.0,
-      "latest_price": 279.5,
-      "return_pct": 0.902527075812265,
-      "age": 1,
+      "latest_price": 282.0,
+      "return_pct": 1.8050541516245522,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.16447368421052,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1923,13 +1923,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 86.1,
-      "latest_price": 85.7,
-      "return_pct": -0.464576074332157,
-      "age": 1,
+      "latest_price": 87.5,
+      "return_pct": 1.6260162601626105,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 71.98863636363637,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1937,13 +1937,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4695.0,
-      "latest_price": 4665.0,
-      "return_pct": -0.6389776357827448,
-      "age": 1,
+      "latest_price": 4200.0,
+      "return_pct": -10.543130990415339,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1951,13 +1951,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 280.5,
-      "latest_price": 287.5,
-      "return_pct": 2.4955436720142554,
-      "age": 1,
+      "latest_price": 291.5,
+      "return_pct": 3.9215686274509887,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-21",
@@ -1965,13 +1965,13 @@
       "code": "4961",
       "name": "天鈺",
       "entry_price": 198.0,
-      "latest_price": 196.0,
-      "return_pct": -1.0101010101010055,
-      "age": 1,
+      "latest_price": 189.0,
+      "return_pct": -4.545454545454541,
+      "age": 2,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 88.0482456140351,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -1979,13 +1979,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 287.5,
-      "latest_price": 287.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 291.5,
+      "return_pct": 1.3913043478260834,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.32258064516128,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -1993,13 +1993,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 191.5,
-      "latest_price": 191.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 198.0,
+      "return_pct": 3.394255874673635,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 73.37243401759531,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2007,13 +2007,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 279.5,
-      "latest_price": 279.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 282.0,
+      "return_pct": 0.8944543828264706,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.12903225806451,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2021,13 +2021,13 @@
       "code": "2395",
       "name": "研華",
       "entry_price": 818.0,
-      "latest_price": 818.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 813.0,
+      "return_pct": -0.6112469437652757,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2035,13 +2035,13 @@
       "code": "6526",
       "name": "達發",
       "entry_price": 925.0,
-      "latest_price": 925.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 904.0,
+      "return_pct": -2.2702702702702693,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 0.0,
       "sector_score": 90.32258064516128,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2049,13 +2049,13 @@
       "code": "6446",
       "name": "藥華藥",
       "entry_price": 1325.0,
-      "latest_price": 1325.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 1445.0,
+      "return_pct": 9.056603773584904,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 67.09677419354838,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2063,13 +2063,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1625.0,
-      "latest_price": 1625.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 1545.0,
+      "return_pct": -4.923076923076919,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 70.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2077,13 +2077,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 85.7,
-      "latest_price": 85.7,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 87.5,
+      "return_pct": 2.100350058343059,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 73.37243401759531,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2091,13 +2091,13 @@
       "code": "2376",
       "name": "技嘉",
       "entry_price": 246.0,
-      "latest_price": 246.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 236.5,
+      "return_pct": -3.861788617886175,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2105,13 +2105,13 @@
       "code": "6579",
       "name": "研揚",
       "entry_price": 169.5,
-      "latest_price": 169.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 165.0,
+      "return_pct": -2.6548672566371723,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2119,13 +2119,13 @@
       "code": "3036",
       "name": "文曄",
       "entry_price": 191.5,
-      "latest_price": 191.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 198.0,
+      "return_pct": 3.394255874673635,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 40.0,
       "sector_score": 73.37243401759531,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2133,13 +2133,13 @@
       "code": "2451",
       "name": "創見",
       "entry_price": 287.5,
-      "latest_price": 287.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 291.5,
+      "return_pct": 1.3913043478260834,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.32258064516128,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2147,13 +2147,13 @@
       "code": "6446",
       "name": "藥華藥",
       "entry_price": 1325.0,
-      "latest_price": 1325.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 1445.0,
+      "return_pct": 9.056603773584904,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 67.09677419354838,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2161,13 +2161,13 @@
       "code": "6669",
       "name": "緯穎",
       "entry_price": 1625.0,
-      "latest_price": 1625.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 1545.0,
+      "return_pct": -4.923076923076919,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 70.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2175,13 +2175,13 @@
       "code": "2382",
       "name": "廣達",
       "entry_price": 286.5,
-      "latest_price": 286.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 289.5,
+      "return_pct": 1.0471204188481575,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2189,13 +2189,13 @@
       "code": "6285",
       "name": "啟碁",
       "entry_price": 279.5,
-      "latest_price": 279.5,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 282.0,
+      "return_pct": 0.8944543828264706,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 5.0,
       "sector_score": 90.12903225806451,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2203,13 +2203,13 @@
       "code": "3661",
       "name": "世芯-KY",
       "entry_price": 4665.0,
-      "latest_price": 4665.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 4200.0,
+      "return_pct": -9.967845659163988,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 60.0,
       "sector_score": 90.32258064516128,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2217,13 +2217,13 @@
       "code": "2376",
       "name": "技嘉",
       "entry_price": 246.0,
-      "latest_price": 246.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 236.5,
+      "return_pct": -3.861788617886175,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 92.98142717497556,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2231,13 +2231,13 @@
       "code": "3702",
       "name": "大聯大",
       "entry_price": 85.7,
-      "latest_price": 85.7,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 87.5,
+      "return_pct": 2.100350058343059,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 45.0,
       "sector_score": 73.37243401759531,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
     },
     {
       "date": "2026-12-22",
@@ -2245,13 +2245,293 @@
       "code": "6691",
       "name": "洋基工程",
       "entry_price": 586.0,
-      "latest_price": 586.0,
-      "return_pct": 0.0,
-      "age": 0,
+      "latest_price": 571.0,
+      "return_pct": -2.5597269624573427,
+      "age": 1,
       "status": "追蹤中",
       "position_score": 90.0,
       "sector_score": 86.48233486943164,
-      "last_update": "2026-12-22"
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "2451",
+      "name": "創見",
+      "entry_price": 291.5,
+      "latest_price": 291.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 45.98442714126808,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "6446",
+      "name": "藥華藥",
+      "entry_price": 1445.0,
+      "latest_price": 1445.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 25.0,
+      "sector_score": 83.38709677419354,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "3036",
+      "name": "文曄",
+      "entry_price": 198.0,
+      "latest_price": 198.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 60.0,
+      "sector_score": 58.12316715542522,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "6285",
+      "name": "啟碁",
+      "entry_price": 282.0,
+      "latest_price": 282.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 88.06451612903226,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "3702",
+      "name": "大聯大",
+      "entry_price": 87.5,
+      "latest_price": 87.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 45.0,
+      "sector_score": 58.12316715542522,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "2395",
+      "name": "研華",
+      "entry_price": 813.0,
+      "latest_price": 813.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 78.45552297165199,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "6526",
+      "name": "達發",
+      "entry_price": 904.0,
+      "latest_price": 904.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 45.98442714126808,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "2316",
+      "name": "楠梓電",
+      "entry_price": 143.0,
+      "latest_price": 143.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 40.0,
+      "sector_score": 20.54329371816638,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "2382",
+      "name": "廣達",
+      "entry_price": 289.5,
+      "latest_price": 289.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 90.0,
+      "sector_score": 78.45552297165199,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "official",
+      "code": "3706",
+      "name": "神達",
+      "entry_price": 73.0,
+      "latest_price": 73.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 78.45552297165199,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "3036",
+      "name": "文曄",
+      "entry_price": 198.0,
+      "latest_price": 198.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 60.0,
+      "sector_score": 58.12316715542522,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "6446",
+      "name": "藥華藥",
+      "entry_price": 1445.0,
+      "latest_price": 1445.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 25.0,
+      "sector_score": 83.38709677419354,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "2382",
+      "name": "廣達",
+      "entry_price": 289.5,
+      "latest_price": 289.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 90.0,
+      "sector_score": 78.45552297165199,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "2451",
+      "name": "創見",
+      "entry_price": 291.5,
+      "latest_price": 291.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 45.98442714126808,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "3702",
+      "name": "大聯大",
+      "entry_price": 87.5,
+      "latest_price": 87.5,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 45.0,
+      "sector_score": 58.12316715542522,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "2609",
+      "name": "陽明",
+      "entry_price": 60.2,
+      "latest_price": 60.2,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 90.0,
+      "sector_score": 68.7741935483871,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "6285",
+      "name": "啟碁",
+      "entry_price": 282.0,
+      "latest_price": 282.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 5.0,
+      "sector_score": 88.06451612903226,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "6579",
+      "name": "研揚",
+      "entry_price": 165.0,
+      "latest_price": 165.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 60.0,
+      "sector_score": 78.45552297165199,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "4961",
+      "name": "天鈺",
+      "entry_price": 189.0,
+      "latest_price": 189.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 90.0,
+      "sector_score": 45.98442714126808,
+      "last_update": "2026-12-23"
+    },
+    {
+      "date": "2026-12-23",
+      "version": "experimental",
+      "code": "6782",
+      "name": "視陽",
+      "entry_price": 359.0,
+      "latest_price": 359.0,
+      "return_pct": 0,
+      "age": 0,
+      "status": "追蹤中",
+      "position_score": 60.0,
+      "sector_score": 83.38709677419354,
+      "last_update": "2026-12-23"
     }
   ]
 }
