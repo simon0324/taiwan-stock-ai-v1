@@ -4667,27 +4667,82 @@
       {
         "code": "1519",
         "name": "華城",
-        "predicted_up_probability": 52.5
+        "predicted_up_probability": 52.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2603",
         "name": "長榮",
-        "predicted_up_probability": 52.0
+        "predicted_up_probability": 52.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6472",
         "name": "保瑞",
-        "predicted_up_probability": 51.5
+        "predicted_up_probability": 51.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2451",
         "name": "創見",
-        "predicted_up_probability": 51.5
+        "predicted_up_probability": 51.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2328",
         "name": "廣宇",
-        "predicted_up_probability": 50.0
+        "predicted_up_probability": 50.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }
