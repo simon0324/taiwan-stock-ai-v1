@@ -1985,7 +1985,7 @@
     "name": "創見",
     "entry_price": 291.5,
     "latest_price": 291.5,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-23"
@@ -1996,7 +1996,7 @@
     "name": "藥華藥",
     "entry_price": 1445.0,
     "latest_price": 1445.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-23"
@@ -2007,7 +2007,7 @@
     "name": "文曄",
     "entry_price": 198.0,
     "latest_price": 198.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-23"

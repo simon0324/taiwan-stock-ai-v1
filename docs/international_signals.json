@@ -14518,7 +14518,18 @@
         "position_score": 5.0,
         "position_label": "位置過高",
         "sector_score": 45.98442714126808,
-        "experimental_score": 80.00791700923732
+        "experimental_score": 80.00791700923732,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6446",
@@ -14572,7 +14583,18 @@
         "position_score": 25.0,
         "position_label": "位置偏高",
         "sector_score": 83.38709677419354,
-        "experimental_score": 81.16065918653577
+        "experimental_score": 81.16065918653577,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3036",
@@ -14623,7 +14645,18 @@
         "position_score": 60.0,
         "position_label": "位置偏高",
         "sector_score": 58.12316715542522,
-        "experimental_score": 83.0858685026988
+        "experimental_score": 83.0858685026988,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6285",
@@ -14676,7 +14709,18 @@
         "position_score": 5.0,
         "position_label": "位置過高",
         "sector_score": 88.06451612903226,
-        "experimental_score": 76.5517765310893
+        "experimental_score": 76.5517765310893,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3702",
@@ -14727,7 +14771,18 @@
         "position_score": 45.0,
         "position_label": "待止穩",
         "sector_score": 58.12316715542522,
-        "experimental_score": 77.99166560414807
+        "experimental_score": 77.99166560414807,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ],
     "weighted": [
@@ -14739,7 +14794,18 @@
         "event_adjustment": 0.0,
         "weighted_score": 86.75038363171356,
         "company_evidence": null,
-        "events": []
+        "events": [],
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6446",
@@ -14749,7 +14815,18 @@
         "event_adjustment": 0.0,
         "weighted_score": 83.87314578005115,
         "company_evidence": null,
-        "events": []
+        "events": [],
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3036",
@@ -14759,7 +14836,18 @@
         "event_adjustment": 0.0,
         "weighted_score": 83.54322250639386,
         "company_evidence": null,
-        "events": []
+        "events": [],
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6285",
@@ -14769,7 +14857,18 @@
         "event_adjustment": 0.0,
         "weighted_score": 80.86317135549872,
         "company_evidence": null,
-        "events": []
+        "events": [],
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3702",
@@ -14779,8 +14878,20 @@
         "event_adjustment": 0.0,
         "weighted_score": 79.7375959079284,
         "company_evidence": null,
-        "events": []
+        "events": [],
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
-    ]
+    ],
+    "tracking_status": "tracking"
   }
 ]

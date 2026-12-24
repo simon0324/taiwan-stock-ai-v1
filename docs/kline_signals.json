@@ -4804,27 +4804,82 @@
       {
         "code": "2379",
         "name": "瑞昱",
-        "predicted_up_probability": 56.0
+        "predicted_up_probability": 56.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3231",
         "name": "緯創",
-        "predicted_up_probability": 54.0
+        "predicted_up_probability": 54.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2395",
         "name": "研華",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6442",
         "name": "光聖",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "6670",
         "name": "復盛應用",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }

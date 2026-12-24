@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-23T22:25:14.110819+08:00",
+  "as_of": "2026-12-24T10:51:20.420647+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,90 @@
     }
   ],
   "events": [
+    {
+      "id": "4a7ea964f9c8d523bc524844",
+      "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
+      "url": "https://www.cna.com.tw/news/aopl/202612240021.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-24T08:13:46+08:00",
+      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "關稅／貿易",
+          "industry": "出口製造、電子、機械",
+          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
+          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
+          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "8ee905a40bb911ebe580e622",
+      "title": "耶誕休戰前俄羅斯空襲烏克蘭  教宗致電澤倫斯基聲援",
+      "url": "https://www.cna.com.tw/news/aopl/202612240019.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-24T07:56:42+08:00",
+      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "5ea0f3dfecec54e5c6c1e435",
+      "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
+      "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-24T05:24:25+08:00",
+      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "9b1f3c0cf595a4f4c32d66dd",
+      "title": "美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力",
+      "url": "https://www.cna.com.tw/news/aopl/202612230354.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-23T22:14:18+08:00",
+      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "7f0433d1f4c666d272e513ad",
       "title": "路透：中國考慮擴大稀土出口管制　報復美國晶片法案",
@@ -658,27 +742,6 @@
       "source": "中央通訊社・國際",
       "published_at": "2026-12-17T16:39:44+08:00",
       "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "能源供應",
-          "industry": "能源、石化、航空與運輸",
-          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
-          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
-          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "78574e091fbc1641e91af435",
-      "title": "中東情勢未緩外加跌深回彈　油價走揚",
-      "url": "https://www.cna.com.tw/news/afe/202612170015.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-17T06:11:23+08:00",
-      "first_seen_at": "2026-12-17T10:38:06.632233+08:00",
       "certainty": "媒體標題報導；未獨立查證",
       "channels": [
         {
