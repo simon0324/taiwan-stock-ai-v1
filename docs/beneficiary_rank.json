@@ -1,12 +1,12 @@
 {
   "rules_version": "beneficiary-1",
-  "market_date": "2026-12-23",
-  "as_of": "2026-12-24T10:51:58.865165+08:00",
+  "market_date": "2026-12-24",
+  "as_of": "2026-12-25T10:42:35.896349+08:00",
   "ranking": [
     {
       "code": "3711",
       "name": "日月光投控",
-      "price": 496.5,
+      "price": 508.0,
       "themes": [
         "台積電先進封裝",
         "聯發科AI／ASIC"
@@ -15,44 +15,21 @@
       "source": "https://ase.aseglobal.com/VIPack/",
       "components": {
         "evidence": 85,
-        "quality": 78.38874680306905,
-        "pullback": 65.0,
+        "quality": 78.33333333333334,
+        "pullback": 100.0,
         "reversal": 33.33333333333333,
-        "foreign": 80.56265984654732
+        "foreign": 96.41025641025641
       },
-      "drawdown_20d_pct": -15.561224489795922,
+      "drawdown_20d_pct": -13.605442176870753,
       "revenue_yoy_pct": 61.56137554458053,
       "eps": 14.17,
-      "observation_score": 69.57011935208867,
-      "foreign_data_available": true
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "price": 532.0,
-      "themes": [
-        "台積電先進封裝",
-        "聯發科AI／ASIC"
-      ],
-      "relationship": "AI晶片與高階封裝所需ABF載板",
-      "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
-      "components": {
-        "evidence": 80,
-        "quality": 82.48081841432224,
-        "pullback": 25.0,
-        "reversal": 33.33333333333333,
-        "foreign": 97.69820971867007
-      },
-      "drawdown_20d_pct": -35.59322033898306,
-      "revenue_yoy_pct": 71.13513627790559,
-      "eps": 17.85,
-      "observation_score": 64.80669224211424,
+      "observation_score": 76.39102564102564,
       "foreign_data_available": true
     },
     {
       "code": "6239",
       "name": "力成",
-      "price": 186.5,
+      "price": 189.0,
       "themes": [
         "AI/HPC需求擴散"
       ],
@@ -60,21 +37,21 @@
       "source": "https://www.pti.com.tw/",
       "components": {
         "evidence": 60,
-        "quality": 60.74168797953965,
+        "quality": 60.641025641025635,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 85.93350383631713
+        "foreign": 85.12820512820512
       },
-      "drawdown_20d_pct": -17.294900221729492,
+      "drawdown_20d_pct": -16.186252771618626,
       "revenue_yoy_pct": 28.82267977042696,
       "eps": 9.05,
-      "observation_score": 58.19543904518329,
+      "observation_score": 58.089743589743584,
       "foreign_data_available": true
     },
     {
       "code": "2449",
       "name": "京元電子",
-      "price": 162.5,
+      "price": 162.0,
       "themes": [
         "台積電先進製程",
         "聯發科AI／ASIC"
@@ -83,21 +60,44 @@
       "source": "https://www.kyec.com.tw/Upfiles/EDUp/files/%E8%82%A1%E6%9D%B1%E6%9C%83/20250527%E8%AD%B0%E4%BA%8B%E9%8C%84%28%E8%8B%B1%E6%96%87AGM%29.pdf",
       "components": {
         "evidence": 90,
-        "quality": 57.033248081841435,
+        "quality": 56.92307692307692,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 3.0690537084398977
+        "foreign": 3.3333333333333335
       },
-      "drawdown_20d_pct": -22.248803827751196,
+      "drawdown_20d_pct": -22.488038277511958,
       "revenue_yoy_pct": 35.76509499432813,
       "eps": 5.78,
-      "observation_score": 57.981884057971016,
+      "observation_score": 57.980769230769226,
+      "foreign_data_available": true
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "price": 561.0,
+      "themes": [
+        "台積電先進封裝",
+        "聯發科AI／ASIC"
+      ],
+      "relationship": "AI晶片與高階封裝所需ABF載板",
+      "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
+      "components": {
+        "evidence": 80,
+        "quality": 82.3076923076923,
+        "pullback": 25.0,
+        "reversal": 0.0,
+        "foreign": 92.56410256410257
+      },
+      "drawdown_20d_pct": -32.082324455205814,
+      "revenue_yoy_pct": 71.13513627790559,
+      "eps": 17.85,
+      "observation_score": 57.583333333333336,
       "foreign_data_available": true
     },
     {
       "code": "2383",
       "name": "台光電",
-      "price": 3090.0,
+      "price": 3250.0,
       "themes": [
         "AI/HPC需求擴散"
       ],
@@ -105,21 +105,21 @@
       "source": "https://www.emctw.com/",
       "components": {
         "evidence": 65,
-        "quality": 97.95396419437341,
+        "quality": 97.94871794871796,
         "pullback": 25.0,
         "reversal": 0.0,
-        "foreign": 88.49104859335038
+        "foreign": 65.8974358974359
       },
-      "drawdown_20d_pct": -32.752992383025024,
+      "drawdown_20d_pct": -29.270946681175193,
       "revenue_yoy_pct": 226.1370469255743,
       "eps": 82.92,
-      "observation_score": 56.58759590792839,
+      "observation_score": 54.32692307692308,
       "foreign_data_available": true
     },
     {
       "code": "1560",
       "name": "中砂",
-      "price": 572.0,
+      "price": 573.0,
       "themes": [
         "台積電先進製程"
       ],
@@ -127,21 +127,21 @@
       "source": "https://www.kinik.com.tw/",
       "components": {
         "evidence": 65,
-        "quality": 63.81074168797954,
+        "quality": 63.71794871794872,
         "pullback": 65.0,
         "reversal": 0.0,
-        "foreign": 84.91048593350384
+        "foreign": 35.8974358974359
       },
-      "drawdown_20d_pct": -24.934383202099742,
+      "drawdown_20d_pct": -24.803149606299215,
       "revenue_yoy_pct": 30.688947345249627,
       "eps": 10.35,
-      "observation_score": 53.69373401534527,
+      "observation_score": 48.769230769230774,
       "foreign_data_available": true
     },
     {
       "code": "3583",
       "name": "辛耘",
-      "price": 338.0,
+      "price": 343.0,
       "themes": [
         "台積電擴產"
       ],
@@ -149,15 +149,15 @@
       "source": "https://www.twse.com.tw/staticFiles/news/event/ff808081786812360178c8ed241a0132.pdf",
       "components": {
         "evidence": 75,
-        "quality": 55.370843989769824,
+        "quality": 55.256410256410255,
         "pullback": 25.0,
         "reversal": 0.0,
-        "foreign": 38.61892583120205
+        "foreign": 42.82051282051282
       },
-      "drawdown_20d_pct": -29.58333333333333,
+      "drawdown_20d_pct": -28.541666666666664,
       "revenue_yoy_pct": 13.16825770673081,
       "eps": 14.42,
-      "observation_score": 43.954603580562654,
+      "observation_score": 44.34615384615385,
       "foreign_data_available": true
     }
   ],

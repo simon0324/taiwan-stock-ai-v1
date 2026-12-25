@@ -8085,7 +8085,12 @@
             "net_return_pct": 5.986290936785986
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 1515.0,
+            "exit_price": 1590.0,
+            "net_return_pct": 4.344249809596344
           }
         }
       },
@@ -8110,7 +8115,12 @@
             "net_return_pct": -19.12201029367242
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 5505.0,
+            "exit_price": 4925.0,
+            "net_return_pct": -11.073771319002928
           }
         }
       },
@@ -8135,7 +8145,12 @@
             "net_return_pct": 2.7064462008126093
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 84.7,
+            "exit_price": 94.7,
+            "net_return_pct": 11.1689514375114
           }
         }
       },
@@ -8160,7 +8175,12 @@
             "net_return_pct": 14.503847467502462
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 706.0,
+            "exit_price": 807.0,
+            "net_return_pct": 13.658007353384367
           }
         }
       },
@@ -8185,7 +8205,12 @@
             "net_return_pct": -18.80995749848209
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 1830.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -13.641975308641976
           }
         }
       }
@@ -8212,7 +8237,12 @@
             "net_return_pct": 5.986290936785986
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 1515.0,
+            "exit_price": 1590.0,
+            "net_return_pct": 4.344249809596344
           }
         }
       },
@@ -8237,7 +8267,12 @@
             "net_return_pct": -19.12201029367242
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 5505.0,
+            "exit_price": 4925.0,
+            "net_return_pct": -11.073771319002928
           }
         }
       },
@@ -8262,7 +8297,12 @@
             "net_return_pct": 2.7064462008126093
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 84.7,
+            "exit_price": 94.7,
+            "net_return_pct": 11.1689514375114
           }
         }
       },
@@ -8287,7 +8327,12 @@
             "net_return_pct": 14.503847467502462
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 706.0,
+            "exit_price": 807.0,
+            "net_return_pct": 13.658007353384367
           }
         }
       },
@@ -8312,7 +8357,12 @@
             "net_return_pct": -18.80995749848209
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-17",
+            "exit_date": "2026-12-24",
+            "entry_price": 1830.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -13.641975308641976
           }
         }
       }
@@ -8337,7 +8387,12 @@
             "net_return_pct": -8.945318585449446
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 4585.0,
+            "exit_price": 4125.0,
+            "net_return_pct": -10.572778729812535
           },
           "5": {
             "status": "waiting"
@@ -8357,7 +8412,12 @@
             "net_return_pct": -17.927291346646186
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 5425.0,
+            "exit_price": 4925.0,
+            "net_return_pct": -9.76036866359447
           },
           "5": {
             "status": "waiting"
@@ -8377,7 +8437,12 @@
             "net_return_pct": -1.5015588856481947
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 1630.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -3.028261088202756
           },
           "5": {
             "status": "waiting"
@@ -8397,7 +8462,12 @@
             "net_return_pct": -19.25221417069243
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 1840.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -14.11231884057971
           },
           "5": {
             "status": "waiting"
@@ -8417,7 +8487,12 @@
             "net_return_pct": 4.161968427835052
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 776.0,
+            "exit_price": 807.0,
+            "net_return_pct": 3.3917928479381443
           },
           "5": {
             "status": "waiting"
@@ -8439,7 +8514,12 @@
             "net_return_pct": -8.945318585449446
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 4585.0,
+            "exit_price": 4125.0,
+            "net_return_pct": -10.572778729812535
           },
           "5": {
             "status": "waiting"
@@ -8459,7 +8539,12 @@
             "net_return_pct": -17.927291346646186
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 5425.0,
+            "exit_price": 4925.0,
+            "net_return_pct": -9.76036866359447
           },
           "5": {
             "status": "waiting"
@@ -8479,7 +8564,12 @@
             "net_return_pct": -1.5015588856481947
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 1630.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -3.028261088202756
           },
           "5": {
             "status": "waiting"
@@ -8499,7 +8589,12 @@
             "net_return_pct": -19.25221417069243
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 1840.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -14.11231884057971
           },
           "5": {
             "status": "waiting"
@@ -8519,7 +8614,12 @@
             "net_return_pct": 4.161968427835052
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-18",
+            "exit_date": "2026-12-24",
+            "entry_price": 776.0,
+            "exit_price": 807.0,
+            "net_return_pct": 3.3917928479381443
           },
           "5": {
             "status": "waiting"
@@ -8539,7 +8639,12 @@
         "name": "文曄",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 188.5,
+            "exit_price": 214.5,
+            "net_return_pct": 13.14727251758736
           },
           "4": {
             "status": "waiting"
@@ -8554,7 +8659,12 @@
         "name": "大聯大",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 86.1,
+            "exit_price": 94.7,
+            "net_return_pct": 9.360065497610488
           },
           "4": {
             "status": "waiting"
@@ -8569,7 +8679,12 @@
         "name": "研華",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 853.0,
+            "exit_price": 807.0,
+            "net_return_pct": -5.95384815783409
           },
           "4": {
             "status": "waiting"
@@ -8584,7 +8699,12 @@
         "name": "啟碁",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 277.0,
+            "exit_price": 278.5,
+            "net_return_pct": -0.04612916165262736
           },
           "4": {
             "status": "waiting"
@@ -8599,7 +8719,12 @@
         "name": "世芯-KY",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 4695.0,
+            "exit_price": 4125.0,
+            "net_return_pct": -12.671027942593438
           },
           "4": {
             "status": "waiting"
@@ -8616,7 +8741,12 @@
         "name": "文曄",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 188.5,
+            "exit_price": 214.5,
+            "net_return_pct": 13.14727251758736
           },
           "4": {
             "status": "waiting"
@@ -8631,7 +8761,12 @@
         "name": "世芯-KY",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 4695.0,
+            "exit_price": 4125.0,
+            "net_return_pct": -12.671027942593438
           },
           "4": {
             "status": "waiting"
@@ -8646,7 +8781,12 @@
         "name": "研華",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 853.0,
+            "exit_price": 807.0,
+            "net_return_pct": -5.95384815783409
           },
           "4": {
             "status": "waiting"
@@ -8661,7 +8801,12 @@
         "name": "啟碁",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 277.0,
+            "exit_price": 278.5,
+            "net_return_pct": -0.04612916165262736
           },
           "4": {
             "status": "waiting"
@@ -8676,7 +8821,12 @@
         "name": "智邦",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-24",
+            "entry_price": 1840.0,
+            "exit_price": 1590.0,
+            "net_return_pct": -14.11231884057971
           },
           "4": {
             "status": "waiting"

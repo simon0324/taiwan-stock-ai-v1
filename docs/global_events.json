@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-24T10:51:20.420647+08:00",
+  "as_of": "2026-12-25T10:41:58.891406+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,111 @@
     }
   ],
   "events": [
+    {
+      "id": "f1c18abd3d87c7aed3a05ca0",
+      "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+      "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-25T08:18:03+08:00",
+      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "f28ccf3ed504b12f3a47c965",
+      "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
+      "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-25T06:18:53+08:00",
+      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "5eadca2dd6ab2f8d61531999",
+      "title": "國際油價持穩　全年漲幅估至少4成",
+      "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-25T04:29:45+08:00",
+      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "29c89e1720f9d09fc4f16abf",
+      "title": "川普：很快會簽署晶片出口管制法案",
+      "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-25T02:38:34+08:00",
+      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "c33cdb4d92f5c17cc9572db9",
+      "title": "美國擴大晶片出口管制　輝達中國業務添變數",
+      "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-24T18:06:18+08:00",
+      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "4a7ea964f9c8d523bc524844",
       "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
@@ -624,132 +729,6 @@
           "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
           "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
           "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "772923527a8e5f3170189ab6",
-      "title": "中東油輪遇襲加劇供應疑慮　國際油價續漲",
-      "url": "https://www.cna.com.tw/news/afe/202612180010.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-18T05:01:10+08:00",
-      "first_seen_at": "2026-12-18T09:37:18.523099+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "能源供應",
-          "industry": "能源、石化、航空與運輸",
-          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
-          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
-          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "7d0af4c84462be0d90fcfcab",
-      "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
-      "url": "https://www.cna.com.tw/news/afe/202612180002.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-18T01:44:49+08:00",
-      "first_seen_at": "2026-12-18T09:37:18.523099+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "利率政策",
-          "industry": "金融、負債敏感與出口產業",
-          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
-          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
-          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "5b6c491ff118462c26e92709",
-      "title": "歐洲央行升息1碼符合預期　持續緊盯通膨壓力",
-      "url": "https://www.cna.com.tw/news/aopl/202612170365.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-17T21:57:05+08:00",
-      "first_seen_at": "2026-12-18T09:37:18.523099+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "利率政策",
-          "industry": "金融、負債敏感與出口產業",
-          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
-          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
-          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "1bc14c49de92fa357a7fa278",
-      "title": "歐洲央行決議升息1碼至2.75%　2026年第3次上調",
-      "url": "https://www.cna.com.tw/news/aopl/202612170357.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-17T21:20:43+08:00",
-      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "利率政策",
-          "industry": "金融、負債敏感與出口產業",
-          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
-          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
-          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "478e11af7d7672e4dc1930fc",
-      "title": "美議員查輝達晶片流向　經部：積極研議擴大出口管制",
-      "url": "https://www.cna.com.tw/news/afe/202612170321.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-17T19:26:25+08:00",
-      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "062bd2cd3e6e56c048e0f284",
-      "title": "中東衝突令天然氣價格飆　全球煤炭消費量今年將再創新高",
-      "url": "https://www.cna.com.tw/news/aopl/202612170218.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-17T16:39:44+08:00",
-      "first_seen_at": "2026-12-17T21:50:09.649404+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "能源供應",
-          "industry": "能源、石化、航空與運輸",
-          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
-          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
-          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
         }
       ],
       "beneficiary_stocks": [],

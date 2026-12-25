@@ -1,36 +1,19 @@
 {
-  "market_date": "2026-12-23",
+  "market_date": "2026-12-24",
   "ranking": [
-    {
-      "code": "3036",
-      "name": "文曄",
-      "industry": "電子通路",
-      "overall": 87.27024722932651,
-      "experimental_score": 83.0858685026988,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 13.678771350653074,
-      "dist_ma60": 4.183109707971577,
-      "sector_score": 58.12316715542522,
-      "risk_flags": [
-        "營收基期異常留意"
-      ]
-    },
     {
       "code": "6446",
       "name": "藥華藥",
       "industry": "生技醫療",
-      "overall": 87.63682864450128,
-      "experimental_score": 81.16065918653577,
-      "position_score": 25.0,
+      "overall": 87.42735042735042,
+      "experimental_score": 84.38493245106147,
+      "position_score": 60.0,
       "position_label": "位置偏高",
-      "dist_ma20": 14.591593973037265,
-      "dist_ma60": 17.774910004754464,
-      "sector_score": 83.38709677419354,
+      "dist_ma20": 13.007651559741017,
+      "dist_ma60": 16.906839861984977,
+      "sector_score": 81.4336917562724,
       "risk_flags": [
         "波動偏高",
-        "短線漲幅偏大",
-        "爆量",
         "營收基期異常留意"
       ]
     },
@@ -38,361 +21,13 @@
       "code": "2382",
       "name": "廣達",
       "industry": "電腦及週邊設備",
-      "overall": 80.01705029838023,
-      "experimental_score": 80.93726890220579,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 6.014831090359785,
-      "dist_ma60": -2.2647348431565573,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2451",
-      "name": "創見",
-      "industry": "半導體",
-      "overall": 89.83375959079284,
-      "experimental_score": 79.15791700923731,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 19.33271927131306,
-      "dist_ma60": 13.77459749552774,
-      "sector_score": 45.98442714126808,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "2609",
-      "name": "陽明",
-      "industry": "航運",
-      "overall": 76.18499573742541,
-      "experimental_score": 77.19595605423095,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 4.668347387638017,
-      "dist_ma60": 1.5976597659766112,
-      "sector_score": 68.7741935483871,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "industry": "電子通路",
-      "overall": 82.04177323103154,
-      "experimental_score": 77.14166560414807,
-      "position_score": 45.0,
-      "position_label": "待止穩",
-      "dist_ma20": 7.487255082611632,
-      "dist_ma60": -8.546145002264572,
-      "sector_score": 58.12316715542522,
-      "risk_flags": [
-        "待止穩"
-      ]
-    },
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "industry": "通信網路",
-      "overall": 84.2924126172208,
-      "experimental_score": 76.5517765310893,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 26.443223853828044,
-      "dist_ma60": 28.269274505344555,
-      "sector_score": 88.06451612903226,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "6579",
-      "name": "研揚",
-      "industry": "電腦及週邊設備",
-      "overall": 78.17988064791133,
-      "experimental_score": 76.37567469930723,
+      "overall": 86.08547008547009,
+      "experimental_score": 82.81022073014483,
       "position_score": 60.0,
       "position_label": "位置偏高",
-      "dist_ma20": 12.994350282485879,
-      "dist_ma60": 14.869176770899806,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "波動偏高"
-      ]
-    },
-    {
-      "code": "4961",
-      "name": "天鈺",
-      "industry": "半導體",
-      "overall": 76.55157715260016,
-      "experimental_score": 76.36806193677354,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 4.956268221574356,
-      "dist_ma60": 5.395232120451698,
-      "sector_score": 45.98442714126808,
-      "risk_flags": [
-        "波動偏高"
-      ]
-    },
-    {
-      "code": "6782",
-      "name": "視陽",
-      "industry": "生技醫療",
-      "overall": 77.63427109974425,
-      "experimental_score": 76.15848527349229,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 8.829101932550198,
-      "dist_ma60": 27.030932090938563,
-      "sector_score": 83.38709677419354,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "6691",
-      "name": "洋基工程",
-      "industry": "其他電子",
-      "overall": 75.47144075021312,
-      "experimental_score": 75.93413477593,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 3.3671252715423705,
-      "dist_ma60": -5.798894663037202,
-      "sector_score": 55.66820276497696,
-      "risk_flags": [
-        "波動偏高",
-        "營收基期異常留意"
-      ]
-    },
-    {
-      "code": "2395",
-      "name": "研華",
-      "industry": "電腦及週邊設備",
-      "overall": 83.97953964194373,
-      "experimental_score": 75.80538484423477,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 20.132988548208353,
-      "dist_ma60": 22.955158420084175,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "8926",
-      "name": "台汽電",
-      "industry": "油電燃氣",
-      "overall": 76.99744245524296,
-      "experimental_score": 75.7704067321178,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 14.326327545943741,
-      "dist_ma60": 6.932573599240266,
-      "sector_score": 86.45161290322581,
-      "risk_flags": [
-        "營收基期異常留意"
-      ]
-    },
-    {
-      "code": "2207",
-      "name": "和泰車",
-      "industry": "汽車",
-      "overall": 71.17220801364023,
-      "experimental_score": 74.10928003740064,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 5.027932960893855,
-      "dist_ma60": 6.4787136968629255,
-      "sector_score": 92.25806451612902,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2316",
-      "name": "楠梓電",
-      "industry": "電子零組件",
-      "overall": 80.38789428815005,
-      "experimental_score": 73.35687483083586,
-      "position_score": 40.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 12.887310045391743,
-      "dist_ma60": 5.786183683282564,
-      "sector_score": 20.54329371816638,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "爆量"
-      ]
-    },
-    {
-      "code": "3706",
-      "name": "神達",
-      "industry": "電腦及週邊設備",
-      "overall": 80.77664109121908,
-      "experimental_score": 73.08292107611881,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 17.401093599228055,
-      "dist_ma60": 4.629496918446319,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "短線漲幅偏大",
-        "營收基期異常留意",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "6491",
-      "name": "晶碩",
-      "industry": "生技醫療",
-      "overall": 70.47314578005115,
-      "experimental_score": 73.07152875175315,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 2.5882987328120777,
-      "dist_ma60": -2.0739056769682795,
-      "sector_score": 83.38709677419354,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2535",
-      "name": "達欣工",
-      "industry": "建材營造",
-      "overall": 70.58397271952259,
-      "experimental_score": 72.79207573632539,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 7.295641114579721,
-      "dist_ma60": 4.931873433465883,
-      "sector_score": 75.91397849462365,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "6526",
-      "name": "達發",
-      "industry": "半導體",
-      "overall": 82.21227621483376,
-      "experimental_score": 72.6796561396721,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 21.627985200134535,
-      "dist_ma60": 21.77544285040749,
-      "sector_score": 45.98442714126808,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "3023",
-      "name": "信邦",
-      "industry": "電子零組件",
-      "overall": 78.13725490196079,
-      "experimental_score": 71.94383135257499,
-      "position_score": 45.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 10.974106041923548,
-      "dist_ma60": 9.816681676883299,
-      "sector_score": 20.54329371816638,
-      "risk_flags": [
-        "波動偏高",
-        "爆量"
-      ]
-    },
-    {
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "industry": "鋼鐵",
-      "overall": 69.79113384484229,
-      "experimental_score": 71.56439925198691,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 4.391438735638897,
-      "dist_ma60": 3.826298795460259,
-      "sector_score": 64.83870967741936,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2376",
-      "name": "技嘉",
-      "industry": "電腦及週邊設備",
-      "overall": 73.77493606138108,
-      "experimental_score": 71.13147180075653,
-      "position_score": 45.0,
-      "position_label": "待止穩",
-      "dist_ma20": -3.6561768000814676,
-      "dist_ma60": -21.469880184841873,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "波動偏高",
-        "營收基期異常留意",
-        "待止穩"
-      ]
-    },
-    {
-      "code": "5388",
-      "name": "中磊",
-      "industry": "通信網路",
-      "overall": 77.65132139812447,
-      "experimental_score": 70.40684899485741,
-      "position_score": 0.0,
-      "position_label": "位置過高",
-      "dist_ma20": 37.74476704929101,
-      "dist_ma60": 41.391738286664825,
-      "sector_score": 88.06451612903226,
-      "risk_flags": [
-        "短線漲幅偏大",
-        "爆量",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "2615",
-      "name": "萬海",
-      "industry": "航運",
-      "overall": 67.92242114237,
-      "experimental_score": 70.17276764843385,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 1.5102748205001237,
-      "dist_ma60": -5.4965656068964535,
-      "sector_score": 68.7741935483871,
-      "risk_flags": [
-        "營收基期異常留意"
-      ]
-    },
-    {
-      "code": "9939",
-      "name": "宏全",
-      "industry": "其他",
-      "overall": 72.37681159420289,
-      "experimental_score": 69.8894654823126,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 9.528585757271824,
-      "dist_ma60": 10.586011342155,
-      "sector_score": 47.38351254480287,
+      "dist_ma20": 8.098237925682472,
+      "dist_ma60": 0.20311442112390665,
+      "sector_score": 72.75142314990512,
       "risk_flags": [
         "一般"
       ]
@@ -401,189 +36,152 @@
       "code": "6669",
       "name": "緯穎",
       "industry": "電腦及週邊設備",
-      "overall": 72.29752770673485,
-      "experimental_score": 69.87567469930723,
-      "position_score": 45.0,
-      "position_label": "待止穩",
-      "dist_ma20": -0.22602518566354757,
-      "dist_ma60": -11.512027491408938,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "波動偏高",
-        "待止穩"
-      ]
-    },
-    {
-      "code": "6472",
-      "name": "保瑞",
-      "industry": "生技醫療",
-      "overall": 76.68797953964194,
-      "experimental_score": 69.85413744740534,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 21.578560339897045,
-      "dist_ma60": 2.8310796802653693,
-      "sector_score": 83.38709677419354,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "6670",
-      "name": "復盛應用",
-      "industry": "運動休閒",
-      "overall": 65.72719522591645,
-      "experimental_score": 69.38424497428704,
+      "overall": 81.49572649572649,
+      "experimental_score": 81.90893867886277,
       "position_score": 90.0,
       "position_label": "位置適中",
-      "dist_ma20": 5.347880522267934,
-      "dist_ma60": 8.835576360444719,
-      "sector_score": 90.32258064516128,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "8112",
-      "name": "至上",
-      "industry": "電子通路",
-      "overall": 67.57033248081841,
-      "experimental_score": 69.3409409664669,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 1.0087946197620212,
-      "dist_ma60": -2.0095773823215812,
-      "sector_score": 58.12316715542522,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "industry": "航運",
-      "overall": 65.78005115089513,
-      "experimental_score": 68.35175315568021,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 0.18552875695734272,
-      "dist_ma60": 1.4101212440695843,
-      "sector_score": 68.7741935483871,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "8454",
-      "name": "富邦媒",
-      "industry": "數位雲端",
-      "overall": 63.9002557544757,
-      "experimental_score": 68.31521739130434,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 6.21792576679796,
-      "dist_ma60": -1.2756516916250682,
-      "sector_score": 100.0,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "2049",
-      "name": "上銀",
-      "industry": "電機機械",
-      "overall": 74.40323955669224,
-      "experimental_score": 68.07147866159086,
-      "position_score": 5.0,
-      "position_label": "待止穩",
-      "dist_ma20": 20.585427935093858,
-      "dist_ma60": 21.868217261984512,
-      "sector_score": 86.57450076804915,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "待止穩"
-      ]
-    },
-    {
-      "code": "1519",
-      "name": "華城",
-      "industry": "電機機械",
-      "overall": 67.76641091219096,
-      "experimental_score": 67.93017431376478,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 10.409356725146202,
-      "dist_ma60": 3.7590679270169236,
-      "sector_score": 86.57450076804915,
+      "dist_ma20": 7.803700724054696,
+      "dist_ma60": -3.629476914225438,
+      "sector_score": 72.75142314990512,
       "risk_flags": [
         "波動偏高"
       ]
     },
     {
-      "code": "3029",
-      "name": "零壹",
-      "industry": "資訊服務",
-      "overall": 67.2148337595908,
-      "experimental_score": 67.71683808633318,
+      "code": "2451",
+      "name": "創見",
+      "industry": "半導體",
+      "overall": 89.5042735042735,
+      "experimental_score": 79.62390695514634,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 20.299231702385768,
+      "dist_ma60": 16.029641185647424,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "industry": "電子通路",
+      "overall": 87.0,
+      "experimental_score": 79.17434017595308,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 15.171784737002136,
+      "dist_ma60": -0.6869068218761432,
+      "sector_score": 54.48680351906158,
+      "risk_flags": [
+        "位置過高"
+      ]
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "industry": "航運",
+      "overall": 78.76068376068376,
+      "experimental_score": 78.98529087400055,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 4.643104643104645,
+      "dist_ma60": 1.9552679701786424,
+      "sector_score": 60.774193548387096,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "industry": "電子通路",
+      "overall": 88.71794871794873,
+      "experimental_score": 78.6345965862095,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 21.54696132596685,
+      "dist_ma60": 12.785908334063611,
+      "sector_score": 54.48680351906158,
+      "risk_flags": [
+        "短線漲幅偏大",
+        "營收基期異常留意",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "6782",
+      "name": "視陽",
+      "industry": "生技醫療",
+      "overall": 79.01709401709402,
+      "experimental_score": 77.23621450234354,
       "position_score": 60.0,
       "position_label": "位置偏高",
-      "dist_ma20": 12.574850299401197,
-      "dist_ma60": 28.148532848610742,
-      "sector_score": 91.68458781362007,
+      "dist_ma20": 8.604091456077011,
+      "dist_ma60": 26.89299627991446,
+      "sector_score": 81.4336917562724,
       "risk_flags": [
-        "波動偏高",
-        "營收基期異常留意"
+        "一般"
       ]
     },
     {
-      "code": "6166",
-      "name": "凌華",
-      "industry": "電腦及週邊設備",
-      "overall": 74.32651321398124,
-      "experimental_score": 67.60031238046665,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 25.868055555555557,
-      "dist_ma60": 24.337027979801196,
-      "sector_score": 78.45552297165199,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
-      "code": "3704",
-      "name": "合勤控",
+      "code": "6285",
+      "name": "啟碁",
       "industry": "通信網路",
-      "overall": 73.51662404092072,
-      "experimental_score": 67.39235624123422,
-      "position_score": 5.0,
+      "overall": 82.99145299145299,
+      "experimental_score": 77.04918665563825,
+      "position_score": 25.0,
       "position_label": "位置過高",
-      "dist_ma20": 33.436772692009306,
-      "dist_ma60": 42.75073950330914,
-      "sector_score": 88.06451612903226,
+      "dist_ma20": 22.525296964364273,
+      "dist_ma60": 26.2513694231423,
+      "sector_score": 80.12903225806451,
       "risk_flags": [
         "波動偏高",
-        "短線漲幅偏大",
-        "爆量",
         "位置過高"
       ]
     },
     {
-      "code": "7750",
-      "name": "新代",
-      "industry": "電機機械",
-      "overall": 71.03665814151748,
-      "experimental_score": 67.20988445869231,
-      "position_score": 25.0,
+      "code": "6579",
+      "name": "研揚",
+      "industry": "電腦及週邊設備",
+      "overall": 78.75213675213674,
+      "experimental_score": 76.57688739681149,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 13.628677713899219,
+      "dist_ma60": 16.754502808826068,
+      "sector_score": 72.75142314990512,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "2535",
+      "name": "達欣工",
+      "industry": "建材營造",
+      "overall": 71.02564102564102,
+      "experimental_score": 74.27502067824648,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 6.675882725649451,
+      "dist_ma60": 4.650505735435373,
+      "sector_score": 98.06451612903226,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "industry": "電腦及週邊設備",
+      "overall": 77.1025641025641,
+      "experimental_score": 73.67475064467475,
+      "position_score": 45.0,
       "position_label": "待止穩",
-      "dist_ma20": 17.540029112081523,
-      "dist_ma60": 1.807102332422783,
-      "sector_score": 86.57450076804915,
+      "dist_ma20": -1.1687512815255263,
+      "dist_ma60": -19.40922390971158,
+      "sector_score": 72.75142314990512,
       "risk_flags": [
         "波動偏高",
         "營收基期異常留意",
@@ -591,65 +189,161 @@
       ]
     },
     {
-      "code": "2480",
-      "name": "敦陽科",
-      "industry": "資訊服務",
-      "overall": 62.71099744245524,
-      "experimental_score": 66.88857721676796,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 5.304621848739499,
-      "dist_ma60": 11.414679323917575,
-      "sector_score": 91.68458781362007,
+      "code": "6526",
+      "name": "達發",
+      "industry": "半導體",
+      "overall": 81.67521367521367,
+      "experimental_score": 72.96920610044549,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 15.586225200716619,
+      "dist_ma60": 16.944146079484423,
+      "sector_score": 20.905489530277308,
       "risk_flags": [
         "波動偏高",
-        "法人賣超"
+        "位置過高"
       ]
     },
     {
-      "code": "6214",
-      "name": "精誠",
-      "industry": "資訊服務",
-      "overall": 73.18414322250639,
-      "experimental_score": 66.79075112981144,
-      "position_score": 0.0,
-      "position_label": "位置過高",
-      "dist_ma20": 25.36676447052548,
-      "dist_ma60": 25.05543237250556,
-      "sector_score": 91.68458781362007,
+      "code": "3023",
+      "name": "信邦",
+      "industry": "電子零組件",
+      "overall": 77.8119658119658,
+      "experimental_score": 72.7898596781449,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 8.141160027952488,
+      "dist_ma60": 7.968254891130555,
+      "sector_score": 12.993774759479344,
       "risk_flags": [
         "波動偏高",
-        "短線漲幅偏大",
+        "爆量"
+      ]
+    },
+    {
+      "code": "6472",
+      "name": "保瑞",
+      "industry": "生技醫療",
+      "overall": 77.65811965811966,
+      "experimental_score": 72.58108629721534,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 22.357102660985607,
+      "dist_ma60": 5.374904802566305,
+      "sector_score": 81.4336917562724,
+      "risk_flags": [
+        "波動偏高",
         "爆量",
         "位置過高"
       ]
     },
     {
-      "code": "1232",
-      "name": "大統益",
-      "industry": "食品",
-      "overall": 65.39641943734016,
-      "experimental_score": 66.754698457223,
+      "code": "6691",
+      "name": "洋基工程",
+      "industry": "其他電子",
+      "overall": 72.14529914529913,
+      "experimental_score": 72.52626925046278,
       "position_score": 90.0,
       "position_label": "位置適中",
-      "dist_ma20": 2.934670402595474,
-      "dist_ma60": 7.826982492276002,
-      "sector_score": 43.35483870967742,
+      "dist_ma20": 3.556956325979299,
+      "dist_ma60": -4.990085922009257,
+      "sector_score": 44.055299539170505,
+      "risk_flags": [
+        "波動偏高",
+        "法人賣超",
+        "營收基期異常留意"
+      ]
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "industry": "油電燃氣",
+      "overall": 76.88888888888889,
+      "experimental_score": 72.27491039426523,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 15.430861723446899,
+      "dist_ma60": 9.46754933324887,
+      "sector_score": 88.38709677419354,
+      "risk_flags": [
+        "營收基期異常留意",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "8112",
+      "name": "至上",
+      "industry": "電子通路",
+      "overall": 71.13675213675214,
+      "experimental_score": 72.1905794921924,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 2.4182076813655806,
+      "dist_ma60": -0.5483236365158461,
+      "sector_score": 54.48680351906158,
       "risk_flags": [
         "一般"
       ]
     },
     {
-      "code": "8016",
-      "name": "矽創",
-      "industry": "半導體",
-      "overall": 65.06820119352089,
-      "experimental_score": 66.60719237155615,
+      "code": "3706",
+      "name": "神達",
+      "industry": "電腦及週邊設備",
+      "overall": 80.01709401709401,
+      "experimental_score": 72.15210107202516,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 19.33894803750198,
+      "dist_ma60": 7.760373071864168,
+      "sector_score": 72.75142314990512,
+      "risk_flags": [
+        "短線漲幅偏大",
+        "營收基期異常留意",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "industry": "鋼鐵",
+      "overall": 70.58974358974358,
+      "experimental_score": 71.60612076095946,
       "position_score": 90.0,
       "position_label": "位置適中",
-      "dist_ma20": 4.2796865581675725,
-      "dist_ma60": -2.130869319253248,
-      "sector_score": 45.98442714126808,
+      "dist_ma20": 3.306025216431352,
+      "dist_ma60": 3.0625060380639724,
+      "sector_score": 52.096774193548384,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "industry": "半導體",
+      "overall": 77.94017094017094,
+      "experimental_score": 71.29441977565916,
+      "position_score": 40.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 14.751831881653544,
+      "dist_ma60": 12.293677279696947,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高",
+        "短線漲幅偏大"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "industry": "其他電子",
+      "overall": 70.6923076923077,
+      "experimental_score": 71.29122651542005,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 2.8101439342015144,
+      "dist_ma60": -3.1146835079661206,
+      "sector_score": 44.055299539170505,
       "risk_flags": [
         "一般"
       ]
@@ -658,77 +352,121 @@
       "code": "3022",
       "name": "威強電",
       "industry": "電腦及週邊設備",
-      "overall": 73.154305200341,
-      "experimental_score": 66.60393556887244,
-      "position_score": 5.0,
+      "overall": 76.52136752136751,
+      "experimental_score": 71.18073355065764,
+      "position_score": 25.0,
       "position_label": "位置過高",
-      "dist_ma20": 16.447034972123674,
-      "dist_ma60": 12.760736196319034,
-      "sector_score": 78.45552297165199,
+      "dist_ma20": 17.39780658025922,
+      "dist_ma60": 15.549740360632969,
+      "sector_score": 72.75142314990512,
       "risk_flags": [
         "波動偏高",
-        "短線漲幅偏大",
         "位置過高"
       ]
     },
     {
-      "code": "3413",
-      "name": "京鼎",
-      "industry": "半導體",
-      "overall": 64.92327365728902,
-      "experimental_score": 66.48400396575906,
+      "code": "6491",
+      "name": "晶碩",
+      "industry": "生技醫療",
+      "overall": 67.88034188034187,
+      "experimental_score": 70.7699751861042,
       "position_score": 90.0,
       "position_label": "位置適中",
-      "dist_ma20": 2.2715266772319165,
-      "dist_ma60": -5.70203922587349,
-      "sector_score": 45.98442714126808,
+      "dist_ma20": 3.026227303295226,
+      "dist_ma60": -1.328925052062091,
+      "sector_score": 81.4336917562724,
       "risk_flags": [
         "一般"
       ]
     },
     {
-      "code": "2317",
-      "name": "鴻海",
-      "industry": "其他電子",
-      "overall": 63.2608695652174,
-      "experimental_score": 65.55514926868364,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 0.49215978024492735,
-      "dist_ma60": -5.652267354395013,
-      "sector_score": 55.66820276497696,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
-      "code": "8271",
-      "name": "宇瞻",
-      "industry": "半導體",
-      "overall": 69.09036658141518,
-      "experimental_score": 65.5260329512663,
-      "position_score": 45.0,
-      "position_label": "待止穩",
-      "dist_ma20": 1.104209799861966,
-      "dist_ma60": -12.113183022546615,
-      "sector_score": 45.98442714126808,
+      "code": "2395",
+      "name": "研華",
+      "industry": "電腦及週邊設備",
+      "overall": 75.94871794871796,
+      "experimental_score": 70.69398141390552,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 17.356213189849502,
+      "dist_ma60": 21.737818675516674,
+      "sector_score": 72.75142314990512,
       "risk_flags": [
         "波動偏高",
-        "營收基期異常留意",
-        "待止穩"
+        "位置過高"
       ]
     },
     {
-      "code": "3596",
-      "name": "智易",
+      "code": "2301",
+      "name": "光寶科",
+      "industry": "電腦及週邊設備",
+      "overall": 68.13675213675212,
+      "experimental_score": 70.55381047373456,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 3.577020354088889,
+      "dist_ma60": -7.9853061806769094,
+      "sector_score": 72.75142314990512,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "industry": "電機機械",
+      "overall": 71.73504273504274,
+      "experimental_score": 70.53239001142227,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 12.912912912912923,
+      "dist_ma60": 7.790241249026031,
+      "sector_score": 71.15207373271889,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "4961",
+      "name": "天鈺",
+      "industry": "半導體",
+      "overall": 71.14529914529915,
+      "experimental_score": 70.51877875001814,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 1.0520487264673362,
+      "dist_ma60": 1.761070582222013,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高",
+        "法人賣超"
+      ]
+    },
+    {
+      "code": "9939",
+      "name": "宏全",
+      "industry": "其他",
+      "overall": 71.71794871794872,
+      "experimental_score": 70.00685139233526,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 9.850746268656717,
+      "dist_ma60": 11.620382852520894,
+      "sector_score": 60.93189964157706,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "5388",
+      "name": "中磊",
       "industry": "通信網路",
-      "overall": 71.87127024722933,
-      "experimental_score": 65.49380551659654,
+      "overall": 77.34188034188034,
+      "experimental_score": 69.7470499035015,
       "position_score": 0.0,
       "position_label": "位置過高",
-      "dist_ma20": 39.85543788872079,
-      "dist_ma60": 40.84983917386151,
-      "sector_score": 88.06451612903226,
+      "dist_ma20": 43.86126256322671,
+      "dist_ma60": 50.51546391752577,
+      "sector_score": 80.12903225806451,
       "risk_flags": [
         "短線漲幅偏大",
         "爆量",
@@ -736,99 +474,354 @@
       ]
     },
     {
-      "code": "9958",
-      "name": "世紀鋼",
-      "industry": "鋼鐵",
-      "overall": 67.48934356351236,
-      "experimental_score": 65.10787751285648,
-      "position_score": 45.0,
-      "position_label": "待止穩",
-      "dist_ma20": 11.149464963755618,
-      "dist_ma60": -11.471578802666848,
-      "sector_score": 64.83870967741936,
+      "code": "2316",
+      "name": "楠梓電",
+      "industry": "電子零組件",
+      "overall": 80.66666666666667,
+      "experimental_score": 69.71635540464062,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 21.752617293524622,
+      "dist_ma60": 16.128555050112816,
+      "sector_score": 12.993774759479344,
       "risk_flags": [
         "波動偏高",
-        "待止穩"
+        "短線漲幅偏大",
+        "位置過高"
       ]
     },
     {
-      "code": "2645",
-      "name": "長榮航太",
-      "industry": "航運",
-      "overall": 65.33248081841433,
-      "experimental_score": 64.97131837307153,
-      "position_score": 60.0,
-      "position_label": "位置偏高",
-      "dist_ma20": 9.978375038616004,
-      "dist_ma60": 8.492482730597327,
-      "sector_score": 68.7741935483871,
+      "code": "6416",
+      "name": "瑞祺電通",
+      "industry": "通信網路",
+      "overall": 74.28205128205128,
+      "experimental_score": 69.64619520264681,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 28.867855842737544,
+      "dist_ma60": 45.66302737696824,
+      "sector_score": 80.12903225806451,
       "risk_flags": [
         "波動偏高",
-        "爆量"
+        "位置過高"
       ]
     },
     {
       "code": "6505",
       "name": "台塑化",
       "industry": "油電燃氣",
-      "overall": 67.01193520886615,
-      "experimental_score": 64.78272557269752,
-      "position_score": 35.0,
+      "overall": 71.41025641025641,
+      "experimental_score": 69.61807278742764,
+      "position_score": 45.0,
       "position_label": "待止穩",
-      "dist_ma20": -6.791772820480957,
-      "dist_ma60": -17.737601228451826,
-      "sector_score": 86.45161290322581,
+      "dist_ma20": -4.250000000000009,
+      "dist_ma60": -15.799501685475603,
+      "sector_score": 88.38709677419354,
       "risk_flags": [
         "波動偏高",
         "待止穩"
       ]
     },
     {
-      "code": "2027",
-      "name": "大成鋼",
-      "industry": "鋼鐵",
-      "overall": 61.03154305200341,
-      "experimental_score": 64.11874707807385,
+      "code": "2207",
+      "name": "和泰車",
+      "industry": "汽車",
+      "overall": 64.54700854700855,
+      "experimental_score": 68.14452715743037,
       "position_score": 90.0,
       "position_label": "位置適中",
-      "dist_ma20": 2.5136612021857907,
-      "dist_ma60": -0.45809087532500126,
-      "sector_score": 64.83870967741936,
+      "dist_ma20": 4.530263646490895,
+      "dist_ma60": 6.156311869520126,
+      "sector_score": 85.59139784946237,
       "risk_flags": [
         "一般"
+      ]
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "industry": "航運",
+      "overall": 65.95726495726495,
+      "experimental_score": 68.10238489109457,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 1.8541409147095234,
+      "dist_ma60": -4.830836041085984,
+      "sector_score": 60.774193548387096,
+      "risk_flags": [
+        "營收基期異常留意"
+      ]
+    },
+    {
+      "code": "3704",
+      "name": "合勤控",
+      "industry": "通信網路",
+      "overall": 72.42735042735042,
+      "experimental_score": 68.06969947615107,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 27.342567803515315,
+      "dist_ma60": 38.944159857753704,
+      "sector_score": 80.12903225806451,
+      "risk_flags": [
+        "波動偏高",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "7750",
+      "name": "新代",
+      "industry": "電機機械",
+      "overall": 68.76923076923076,
+      "experimental_score": 68.01144984048209,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 14.08071748878923,
+      "dist_ma60": 0.6222972260309989,
+      "sector_score": 71.15207373271889,
+      "risk_flags": [
+        "波動偏高",
+        "營收基期異常留意"
+      ]
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "industry": "半導體",
+      "overall": 68.03418803418803,
+      "experimental_score": 67.8743343055737,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": -1.4454664914586024,
+      "dist_ma60": 7.231055846800394,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高",
+        "營收基期異常留意"
+      ]
+    },
+    {
+      "code": "8271",
+      "name": "宇瞻",
+      "industry": "半導體",
+      "overall": 72.5982905982906,
+      "experimental_score": 67.25382148506088,
+      "position_score": 45.0,
+      "position_label": "待止穩",
+      "dist_ma20": 1.1216566005176842,
+      "dist_ma60": -11.604987932421551,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高",
+        "營收基期異常留意",
+        "待止穩"
+      ]
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "industry": "電機機械",
+      "overall": 74.25641025641026,
+      "experimental_score": 67.17555240458466,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 23.204247345409136,
+      "dist_ma60": 26.442307692307686,
+      "sector_score": 71.15207373271889,
+      "risk_flags": [
+        "波動偏高",
+        "短線漲幅偏大",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "5269",
+      "name": "祥碩",
+      "industry": "半導體",
+      "overall": 70.54700854700855,
+      "experimental_score": 67.01023174147113,
+      "position_score": 60.0,
+      "position_label": "位置偏高",
+      "dist_ma20": 14.200806622797701,
+      "dist_ma60": 4.805194805194812,
+      "sector_score": 20.905489530277308,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "6139",
+      "name": "亞翔",
+      "industry": "其他電子",
+      "overall": 65.46153846153845,
+      "experimental_score": 66.8450726692662,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 2.051370453370094,
+      "dist_ma60": -6.262370358641434,
+      "sector_score": 44.055299539170505,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "1232",
+      "name": "大統益",
+      "industry": "食品",
+      "overall": 64.01709401709401,
+      "experimental_score": 66.27259443065894,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 2.2476862053768087,
+      "dist_ma60": 7.302533532041733,
+      "sector_score": 57.16129032258064,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "2851",
+      "name": "中再保",
+      "industry": "金融保險",
+      "overall": 64.93162393162392,
+      "experimental_score": 66.244666265634,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 7.842563892625298,
+      "dist_ma60": 1.1945049115554163,
+      "sector_score": 41.05571847507332,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "6670",
+      "name": "復盛應用",
+      "industry": "運動休閒",
+      "overall": 62.7094017094017,
+      "experimental_score": 65.71159360352908,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 3.3315517548548,
+      "dist_ma60": 7.057158678397846,
+      "sector_score": 68.17204301075269,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "industry": "資訊服務",
+      "overall": 73.67521367521367,
+      "experimental_score": 65.65798180314309,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 23.557187827911854,
+      "dist_ma60": 24.834349324145233,
+      "sector_score": 50.68100358422939,
+      "risk_flags": [
+        "波動偏高",
+        "短線漲幅偏大",
+        "爆量",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "industry": "通信網路",
+      "overall": 71.72649572649573,
+      "experimental_score": 65.47397298042459,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 36.52773219560223,
+      "dist_ma60": 40.01234083132328,
+      "sector_score": 80.12903225806451,
+      "risk_flags": [
+        "短線漲幅偏大",
+        "爆量",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "3209",
+      "name": "全科",
+      "industry": "電子通路",
+      "overall": 63.17094017094016,
+      "experimental_score": 65.41963932125222,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 3.22654724997129,
+      "dist_ma60": 0.5836612154325405,
+      "sector_score": 54.48680351906158,
+      "risk_flags": [
+        "一般"
+      ]
+    },
+    {
+      "code": "2480",
+      "name": "敦陽科",
+      "industry": "資訊服務",
+      "overall": 62.94017094017094,
+      "experimental_score": 65.03319547835676,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 5.8532134011211046,
+      "dist_ma60": 12.4031007751938,
+      "sector_score": 50.68100358422939,
+      "risk_flags": [
+        "波動偏高"
+      ]
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "industry": "生技醫療",
+      "overall": 68.66666666666667,
+      "experimental_score": 64.93835125448028,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 34.728340675477256,
+      "dist_ma60": 21.734130889068236,
+      "sector_score": 81.4336917562724,
+      "risk_flags": [
+        "波動偏高",
+        "營收基期異常留意",
+        "位置過高"
       ]
     }
   ],
   "sectors": [
     {
+      "industry": "建材營造",
+      "members": 6,
+      "score": 98.06451612903226,
+      "avg_momentum5": 7.104327981141612
+    },
+    {
+      "industry": "橡膠",
+      "members": 1,
+      "score": 94.19354838709677,
+      "avg_momentum5": 5.457746478873249
+    },
+    {
       "industry": "數位雲端",
       "members": 5,
-      "score": 100.0,
-      "avg_momentum5": 26.135561483522366
+      "score": 92.0,
+      "avg_momentum5": 20.338264002420416
     },
     {
-      "industry": "汽車",
-      "members": 6,
-      "score": 92.25806451612902,
-      "avg_momentum5": 8.127443772412457
+      "industry": "油電燃氣",
+      "members": 2,
+      "score": 88.38709677419354,
+      "avg_momentum5": 4.006795666659313
     },
     {
-      "industry": "資訊服務",
-      "members": 9,
-      "score": 91.68458781362007,
-      "avg_momentum5": 9.724315880539397
-    },
-    {
-      "industry": "運動休閒",
-      "members": 6,
-      "score": 90.32258064516128,
-      "avg_momentum5": 7.936231618538155
-    },
-    {
-      "industry": "通信網路",
-      "members": 20,
-      "score": 88.06451612903226,
-      "avg_momentum5": 10.869852030858636
+      "industry": "居家生活",
+      "members": 1,
+      "score": 86.45161290322581,
+      "avg_momentum5": 3.338171262699574
     }
   ]
 }
