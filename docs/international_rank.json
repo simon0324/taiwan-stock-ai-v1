@@ -1,7 +1,7 @@
 {
   "rules_version": "international-1",
   "market_date": "2026-12-24",
-  "as_of": "2026-12-25T10:41:59.402083+08:00",
+  "as_of": "2026-12-25T22:20:35.820367+08:00",
   "source_status": "正常",
   "ranking": [
     {
@@ -3004,9 +3004,9 @@
       "code": "2618",
       "name": "長榮航",
       "original_score": 35.794871794871796,
-      "event_score": 45.306206908748415,
-      "event_adjustment": -0.4693793091251586,
-      "weighted_score": 36.746005306259455,
+      "event_score": 45.80392730950419,
+      "event_adjustment": -0.41960726904958146,
+      "weighted_score": 36.795777346335036,
       "company_evidence": {
         "factor": "fuel",
         "name": "長榮航",
@@ -3020,7 +3020,7 @@
           "title": "國際油價持穩　全年漲幅估至少4成",
           "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
           "published_at": "2026-12-25T04:29:45+08:00",
-          "points": -23.550560891782602,
+          "points": -21.05330667175143,
           "inference": "成本提高／運價下降的條件式偏空推論"
         },
         {
@@ -3028,7 +3028,7 @@
           "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
           "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
           "published_at": "2026-12-24T05:24:25+08:00",
-          "points": 18.856767800531017,
+          "points": 16.857233981255614,
           "inference": "成本降低／運價上升的條件式偏多推論"
         }
       ]
@@ -3394,6 +3394,39 @@
       "events": []
     },
     {
+      "code": "2610",
+      "name": "華航",
+      "original_score": 30.376068376068375,
+      "event_score": 45.80392730950419,
+      "event_adjustment": -0.41960726904958146,
+      "weighted_score": 31.918854269411955,
+      "company_evidence": {
+        "factor": "fuel",
+        "name": "華航",
+        "url": "https://calec.china-airlines.com/csr/en/management_risk.html",
+        "evidence": "公司風險管理說明將燃油列為主要成本及國際經濟敏感風險。",
+        "risk": "原油非航空燃油；需求、匯率、避險及票價轉嫁可能抵銷成本效果。"
+      },
+      "events": [
+        {
+          "event_id": "5eadca2dd6ab2f8d61531999",
+          "title": "國際油價持穩　全年漲幅估至少4成",
+          "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
+          "published_at": "2026-12-25T04:29:45+08:00",
+          "points": -21.05330667175143,
+          "inference": "成本提高／運價下降的條件式偏空推論"
+        },
+        {
+          "event_id": "5ea0f3dfecec54e5c6c1e435",
+          "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
+          "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
+          "published_at": "2026-12-24T05:24:25+08:00",
+          "points": 16.857233981255614,
+          "inference": "成本降低／運價上升的條件式偏多推論"
+        }
+      ]
+    },
+    {
       "code": "1808",
       "name": "潤隆",
       "original_score": 29.854700854700855,
@@ -3412,39 +3445,6 @@
       "weighted_score": 31.86923076923077,
       "company_evidence": null,
       "events": []
-    },
-    {
-      "code": "2610",
-      "name": "華航",
-      "original_score": 30.376068376068375,
-      "event_score": 45.306206908748415,
-      "event_adjustment": -0.4693793091251586,
-      "weighted_score": 31.869082229336378,
-      "company_evidence": {
-        "factor": "fuel",
-        "name": "華航",
-        "url": "https://calec.china-airlines.com/csr/en/management_risk.html",
-        "evidence": "公司風險管理說明將燃油列為主要成本及國際經濟敏感風險。",
-        "risk": "原油非航空燃油；需求、匯率、避險及票價轉嫁可能抵銷成本效果。"
-      },
-      "events": [
-        {
-          "event_id": "5eadca2dd6ab2f8d61531999",
-          "title": "國際油價持穩　全年漲幅估至少4成",
-          "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
-          "published_at": "2026-12-25T04:29:45+08:00",
-          "points": -23.550560891782602,
-          "inference": "成本提高／運價下降的條件式偏空推論"
-        },
-        {
-          "event_id": "5ea0f3dfecec54e5c6c1e435",
-          "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
-          "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
-          "published_at": "2026-12-24T05:24:25+08:00",
-          "points": 18.856767800531017,
-          "inference": "成本降低／運價上升的條件式偏多推論"
-        }
-      ]
     },
     {
       "code": "6831",

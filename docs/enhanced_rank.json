@@ -10,7 +10,7 @@
     "us": 0.1
   },
   "market_date": "2026-12-24",
-  "as_of": "2026-12-25T10:42:05.604156+08:00",
+  "as_of": "2026-12-25T22:20:41.642613+08:00",
   "complete": true,
   "problems": [],
   "coverage": {
@@ -2065,7 +2065,7 @@
     {
       "code": "2330",
       "name": "台積電",
-      "enhanced_score": 63.09792666584561,
+      "enhanced_score": 63.09791921592399,
       "scores": {
         "technical": 45.08099781355595,
         "institutional": 53.229974160206716,
@@ -2073,7 +2073,7 @@
         "risk": 100.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 59.35226763493344
+        "us": 59.35219313571717
       },
       "details": {
         "relative_market_5d": 0.47015573331361526,
@@ -3437,7 +3437,7 @@
     {
       "code": "3034",
       "name": "聯詠",
-      "enhanced_score": 57.113823043466034,
+      "enhanced_score": 57.11380814362278,
       "scores": {
         "technical": 43.407374279467305,
         "institutional": 48.83720930232558,
@@ -3445,7 +3445,7 @@
         "risk": 100.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 58.35749251236915
+        "us": 58.35734351393661
       },
       "details": {
         "relative_market_5d": -0.15786918901106173,
@@ -3605,7 +3605,7 @@
     {
       "code": "3661",
       "name": "世芯-KY",
-      "enhanced_score": 56.7936103679756,
+      "enhanced_score": 56.79359546813235,
       "scores": {
         "technical": 32.15215662890081,
         "institutional": 57.622739018087856,
@@ -3613,7 +3613,7 @@
         "risk": 60.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 58.35749251236915
+        "us": 58.35734351393661
       },
       "details": {
         "relative_market_5d": -8.889358108108114,
@@ -4053,7 +4053,7 @@
     {
       "code": "2454",
       "name": "聯發科",
-      "enhanced_score": 55.8823068046206,
+      "enhanced_score": 55.88229190477734,
       "scores": {
         "technical": 32.14172132776783,
         "institutional": 58.656330749354005,
@@ -4061,7 +4061,7 @@
         "risk": 80.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 58.35749251236915
+        "us": 58.35734351393661
       },
       "details": {
         "relative_market_5d": -3.5968299126193926,
@@ -4977,7 +4977,7 @@
     {
       "code": "2303",
       "name": "聯電",
-      "enhanced_score": 53.24034348718131,
+      "enhanced_score": 53.24032858733806,
       "scores": {
         "technical": 27.569568674219834,
         "institutional": 71.83462532299741,
@@ -4985,7 +4985,7 @@
         "risk": 80.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 58.35749251236915
+        "us": 58.35734351393661
       },
       "details": {
         "relative_market_5d": -5.378723671406605,
@@ -7357,7 +7357,7 @@
     {
       "code": "3711",
       "name": "日月光投控",
-      "enhanced_score": 45.40654725402673,
+      "enhanced_score": 45.40653235418347,
       "scores": {
         "technical": 26.73225998807394,
         "institutional": 17.31266149870801,
@@ -7365,7 +7365,7 @@
         "risk": 80.0,
         "domestic": 50.0,
         "international": 50,
-        "us": 58.35749251236915
+        "us": 58.35734351393661
       },
       "details": {
         "relative_market_5d": -5.834164822928877,
@@ -7861,14 +7861,14 @@
     {
       "code": "2610",
       "name": "華航",
-      "enhanced_score": 43.8250043827102,
+      "enhanced_score": 43.84989040274799,
       "scores": {
         "technical": 14.535877559133372,
         "institutional": 44.18604651162791,
         "fundamental": 39.02565051528782,
         "risk": 100.0,
         "domestic": 50.0,
-        "international": 45.306206908748415,
+        "international": 45.80392730950419,
         "us": 62.833852421062915
       },
       "details": {
@@ -8617,14 +8617,14 @@
     {
       "code": "2618",
       "name": "長榮航",
-      "enhanced_score": 40.50575314453199,
+      "enhanced_score": 40.53063916456978,
       "scores": {
         "technical": 34.31077320612204,
         "institutional": 4.651162790697675,
         "fundamental": 47.24565848659113,
         "risk": 80.0,
         "domestic": 50.0,
-        "international": 45.306206908748415,
+        "international": 45.80392730950419,
         "us": 62.833852421062915
       },
       "details": {
