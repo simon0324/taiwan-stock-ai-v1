@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-28T10:17:15.369034+08:00",
+  "as_of": "2026-12-29T01:18:11.543813+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,48 @@
     }
   ],
   "events": [
+    {
+      "id": "64b9cbcec74e41d29a3813bc",
+      "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+      "url": "https://www.cna.com.tw/news/aopl/202612280320.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-28T23:16:09+08:00",
+      "first_seen_at": "2026-12-29T01:18:11.543813+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "6a598aad0db5304c80f9f5e1",
+      "title": "美空襲哈瓦那軍事設施　古巴批違反國際法並與美斷交",
+      "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-28T22:48:00+08:00",
+      "first_seen_at": "2026-12-29T01:18:11.543813+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "6454a3e012854c2eda3095c3",
       "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
@@ -708,27 +750,6 @@
           "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
           "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
           "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "f049975a10ae22877c5a59fe",
-      "title": "日本央行2027年升息面臨政治考驗　夏季後可能按兵不動",
-      "url": "https://www.cna.com.tw/news/aopl/202612210280.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-21T20:41:11+08:00",
-      "first_seen_at": "2026-12-22T00:18:19.979421+08:00",
-      "certainty": "推測／待確認",
-      "channels": [
-        {
-          "category": "利率政策",
-          "industry": "金融、負債敏感與出口產業",
-          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
-          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
-          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
         }
       ],
       "beneficiary_stocks": [],
