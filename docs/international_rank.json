@@ -1,7 +1,7 @@
 {
   "rules_version": "international-1",
   "market_date": "2026-12-24",
-  "as_of": "2026-12-25T22:20:35.820367+08:00",
+  "as_of": "2026-12-28T10:17:15.664127+08:00",
   "source_status": "正常",
   "ranking": [
     {
@@ -35,22 +35,22 @@
       "events": []
     },
     {
-      "code": "3702",
-      "name": "大聯大",
-      "original_score": 87.0,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 83.3,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2382",
       "name": "廣達",
       "original_score": 86.08547008547009,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 82.47692307692309,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "original_score": 86.0,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 82.4,
       "company_evidence": null,
       "events": []
     },
@@ -85,22 +85,22 @@
       "events": []
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "original_score": 80.66666666666667,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 77.60000000000001,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "3706",
       "name": "神達",
       "original_score": 80.01709401709401,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 77.0153846153846,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "original_score": 79.66666666666667,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 76.7,
       "company_evidence": null,
       "events": []
     },
@@ -112,22 +112,6 @@
       "event_adjustment": 0.0,
       "weighted_score": 76.11538461538463,
       "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2609",
-      "name": "陽明",
-      "original_score": 78.76068376068376,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 75.88461538461539,
-      "company_evidence": {
-        "factor": "container",
-        "name": "陽明",
-        "url": "https://e-solution.yangming.com/News/press_release/PressContent.aspx?BulletinType=PressRelease&localSiteD=&uid=14788",
-        "evidence": "2025/03/12 公司財報新聞稿說明 2024 年貨量與運價上升的營運環境。",
-        "risk": "即期指數不等於公司長約運價；航線、貨量、船舶供給及成本可能抵銷效果。"
-      },
       "events": []
     },
     {
@@ -157,16 +141,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 75.03076923076922,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "6472",
-      "name": "保瑞",
-      "original_score": 77.65811965811966,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 74.8923076923077,
       "company_evidence": null,
       "events": []
     },
@@ -201,6 +175,16 @@
       "events": []
     },
     {
+      "code": "6472",
+      "name": "保瑞",
+      "original_score": 76.65811965811966,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 73.99230769230769,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "3022",
       "name": "威強電",
       "original_score": 76.52136752136751,
@@ -218,6 +202,22 @@
       "event_adjustment": 0.0,
       "weighted_score": 73.35384615384616,
       "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "original_score": 74.76068376068376,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 72.28461538461539,
+      "company_evidence": {
+        "factor": "container",
+        "name": "陽明",
+        "url": "https://e-solution.yangming.com/News/press_release/PressContent.aspx?BulletinType=PressRelease&localSiteD=&uid=14788",
+        "evidence": "2025/03/12 公司財報新聞稿說明 2024 年貨量與運價上升的營運環境。",
+        "risk": "即期指數不等於公司長約運價；航線、貨量、船舶供給及成本可能抵銷效果。"
+      },
       "events": []
     },
     {
@@ -701,16 +701,6 @@
       "events": []
     },
     {
-      "code": "2634",
-      "name": "漢翔",
-      "original_score": 62.478632478632484,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 61.23076923076923,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2606",
       "name": "裕民",
       "original_score": 61.478632478632484,
@@ -721,12 +711,12 @@
       "events": []
     },
     {
-      "code": "2330",
-      "name": "台積電",
-      "original_score": 61.0940170940171,
+      "code": "2634",
+      "name": "漢翔",
+      "original_score": 61.478632478632484,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 59.98461538461539,
+      "weighted_score": 60.330769230769235,
       "company_evidence": null,
       "events": []
     },
@@ -747,16 +737,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 59.86153846153845,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2645",
-      "name": "長榮航太",
-      "original_score": 60.72649572649573,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 59.65384615384615,
       "company_evidence": null,
       "events": []
     },
@@ -831,6 +811,16 @@
       "events": []
     },
     {
+      "code": "2330",
+      "name": "台積電",
+      "original_score": 60.0940170940171,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 59.08461538461539,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2603",
       "name": "長榮",
       "original_score": 60.008547008547005,
@@ -841,12 +831,12 @@
       "events": []
     },
     {
-      "code": "6944",
-      "name": "兆聯實業",
-      "original_score": 59.93162393162393,
+      "code": "2645",
+      "name": "長榮航太",
+      "original_score": 59.72649572649573,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 58.93846153846154,
+      "weighted_score": 58.753846153846155,
       "company_evidence": null,
       "events": []
     },
@@ -1091,6 +1081,16 @@
       "events": []
     },
     {
+      "code": "6944",
+      "name": "兆聯實業",
+      "original_score": 55.93162393162393,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 55.33846153846154,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "1319",
       "name": "東陽",
       "original_score": 55.84615384615384,
@@ -1131,32 +1131,12 @@
       "events": []
     },
     {
-      "code": "1504",
-      "name": "東元",
-      "original_score": 55.53846153846154,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 54.98461538461539,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "1229",
       "name": "聯華",
       "original_score": 55.21367521367521,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 54.692307692307686,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "6442",
-      "name": "光聖",
-      "original_score": 55.05128205128205,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 54.54615384615385,
       "company_evidence": null,
       "events": []
     },
@@ -1201,16 +1181,6 @@
       "events": []
     },
     {
-      "code": "3563",
-      "name": "牧德",
-      "original_score": 54.521367521367516,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 54.069230769230764,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "8454",
       "name": "富邦媒",
       "original_score": 54.38461538461539,
@@ -1251,6 +1221,16 @@
       "events": []
     },
     {
+      "code": "6442",
+      "name": "光聖",
+      "original_score": 54.05128205128205,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 53.646153846153844,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "6277",
       "name": "宏正",
       "original_score": 53.92307692307691,
@@ -1281,12 +1261,32 @@
       "events": []
     },
     {
+      "code": "1504",
+      "name": "東元",
+      "original_score": 53.53846153846154,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 53.184615384615384,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2337",
       "name": "旺宏",
       "original_score": 53.52991452991453,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 53.176923076923075,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "3563",
+      "name": "牧德",
+      "original_score": 53.521367521367516,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 53.169230769230765,
       "company_evidence": null,
       "events": []
     },
@@ -1327,16 +1327,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 53.03846153846155,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "3044",
-      "name": "健鼎",
-      "original_score": 53.2991452991453,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 52.96923076923077,
       "company_evidence": null,
       "events": []
     },
@@ -1437,6 +1427,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 52.53846153846154,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "original_score": 52.2991452991453,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 52.06923076923077,
       "company_evidence": null,
       "events": []
     },
@@ -1561,16 +1561,6 @@
       "events": []
     },
     {
-      "code": "3711",
-      "name": "日月光投控",
-      "original_score": 50.92307692307693,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 50.830769230769235,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "1590",
       "name": "亞德客-KY",
       "original_score": 50.760683760683754,
@@ -1661,22 +1651,22 @@
       "events": []
     },
     {
-      "code": "2323",
-      "name": "中環",
-      "original_score": 49.982905982905976,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 49.98461538461538,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "7823",
       "name": "奧義賽博-KY創",
       "original_score": 49.957264957264954,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 49.96153846153846,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "original_score": 49.92307692307693,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 49.930769230769236,
       "company_evidence": null,
       "events": []
     },
@@ -1801,6 +1791,16 @@
       "events": []
     },
     {
+      "code": "2323",
+      "name": "中環",
+      "original_score": 48.982905982905976,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 49.08461538461538,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2365",
       "name": "昆盈",
       "original_score": 48.96581196581197,
@@ -1881,16 +1881,6 @@
       "events": []
     },
     {
-      "code": "2327",
-      "name": "國巨*",
-      "original_score": 48.2991452991453,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 48.46923076923077,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2374",
       "name": "佳能",
       "original_score": 48.17948717948718,
@@ -1941,22 +1931,32 @@
       "events": []
     },
     {
+      "code": "3037",
+      "name": "欣興",
+      "original_score": 47.44444444444445,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 47.7,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "original_score": 47.2991452991453,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 47.56923076923077,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2233",
       "name": "宇隆",
       "original_score": 46.982905982905976,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 47.28461538461538,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "1210",
-      "name": "大成",
-      "original_score": 46.94017094017094,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 47.246153846153845,
       "company_evidence": null,
       "events": []
     },
@@ -1997,16 +1997,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 46.84615384615385,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "original_score": 46.44444444444445,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 46.800000000000004,
       "company_evidence": null,
       "events": []
     },
@@ -2057,6 +2047,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 46.42307692307693,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "1210",
+      "name": "大成",
+      "original_score": 45.94017094017094,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 46.34615384615385,
       "company_evidence": null,
       "events": []
     },
@@ -2171,16 +2171,6 @@
       "events": []
     },
     {
-      "code": "2412",
-      "name": "中華電",
-      "original_score": 44.914529914529915,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 45.42307692307693,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "6467",
       "name": "泰合",
       "original_score": 44.88034188034188,
@@ -2281,6 +2271,16 @@
       "events": []
     },
     {
+      "code": "2412",
+      "name": "中華電",
+      "original_score": 43.914529914529915,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 44.52307692307692,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2367",
       "name": "燿華",
       "original_score": 43.888888888888886,
@@ -2311,16 +2311,6 @@
       "events": []
     },
     {
-      "code": "6196",
-      "name": "帆宣",
-      "original_score": 43.6923076923077,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 44.32307692307693,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "1409",
       "name": "新纖",
       "original_score": 43.53846153846154,
@@ -2341,32 +2331,12 @@
       "events": []
     },
     {
-      "code": "9933",
-      "name": "中鼎",
-      "original_score": 43.11111111111111,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 43.8,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "8110",
       "name": "華東",
       "original_score": 43.085470085470085,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 43.776923076923076,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "original_score": 43.06837606837607,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 43.761538461538464,
       "company_evidence": null,
       "events": []
     },
@@ -2381,22 +2351,12 @@
       "events": []
     },
     {
-      "code": "3189",
-      "name": "景碩",
-      "original_score": 42.91452991452991,
+      "code": "6196",
+      "name": "帆宣",
+      "original_score": 42.6923076923077,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 43.623076923076916,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "6282",
-      "name": "康舒",
-      "original_score": 42.666666666666664,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 43.4,
+      "weighted_score": 43.423076923076934,
       "company_evidence": null,
       "events": []
     },
@@ -2501,6 +2461,16 @@
       "events": []
     },
     {
+      "code": "3189",
+      "name": "景碩",
+      "original_score": 41.914529914529915,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 42.723076923076924,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2351",
       "name": "順德",
       "original_score": 41.897435897435905,
@@ -2551,12 +2521,12 @@
       "events": []
     },
     {
-      "code": "2449",
-      "name": "京元電子",
-      "original_score": 40.85470085470085,
+      "code": "9933",
+      "name": "中鼎",
+      "original_score": 41.11111111111111,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 41.76923076923077,
+      "weighted_score": 42.0,
       "company_evidence": null,
       "events": []
     },
@@ -2621,12 +2591,32 @@
       "events": []
     },
     {
+      "code": "2449",
+      "name": "京元電子",
+      "original_score": 39.85470085470085,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 40.86923076923077,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "6890",
       "name": "來億-KY",
       "original_score": 39.70940170940171,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 40.73846153846154,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "6282",
+      "name": "康舒",
+      "original_score": 39.666666666666664,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 40.699999999999996,
       "company_evidence": null,
       "events": []
     },
@@ -2647,16 +2637,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 40.68461538461539,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "original_score": 39.61538461538461,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 40.65384615384615,
       "company_evidence": null,
       "events": []
     },
@@ -2721,16 +2701,6 @@
       "events": []
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "original_score": 38.52136752136752,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 39.66923076923077,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "5203",
       "name": "訊連",
       "original_score": 38.36752136752137,
@@ -2741,12 +2711,12 @@
       "events": []
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "original_score": 37.87179487179487,
+      "code": "2887",
+      "name": "台新新光金",
+      "original_score": 38.06837606837607,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 39.08461538461538,
+      "weighted_score": 39.261538461538464,
       "company_evidence": null,
       "events": []
     },
@@ -2777,6 +2747,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 38.93846153846153,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "original_score": 37.52136752136752,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 38.769230769230774,
       "company_evidence": null,
       "events": []
     },
@@ -2821,6 +2801,16 @@
       "events": []
     },
     {
+      "code": "5871",
+      "name": "中租-KY",
+      "original_score": 36.87179487179487,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 38.184615384615384,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "6456",
       "name": "GIS-KY",
       "original_score": 36.78632478632479,
@@ -2831,22 +2821,12 @@
       "events": []
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "original_score": 36.62393162393162,
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "original_score": 36.61538461538461,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 37.96153846153846,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "8103",
-      "name": "瀚荃",
-      "original_score": 36.547008547008545,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 37.89230769230769,
+      "weighted_score": 37.95384615384615,
       "company_evidence": null,
       "events": []
     },
@@ -2887,16 +2867,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 37.56153846153847,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2912",
-      "name": "統一超",
-      "original_score": 36.008547008547005,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 37.40769230769231,
       "company_evidence": null,
       "events": []
     },
@@ -2951,16 +2921,6 @@
       "events": []
     },
     {
-      "code": "2881",
-      "name": "富邦金",
-      "original_score": 35.63247863247863,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 37.06923076923077,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "1722",
       "name": "台肥",
       "original_score": 35.61538461538462,
@@ -2981,6 +2941,49 @@
       "events": []
     },
     {
+      "code": "8103",
+      "name": "瀚荃",
+      "original_score": 35.547008547008545,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 36.99230769230769,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "original_score": 35.794871794871796,
+      "event_score": 47.643772984955596,
+      "event_adjustment": -0.23562270150444037,
+      "weighted_score": 36.979761913880175,
+      "company_evidence": {
+        "factor": "fuel",
+        "name": "長榮航",
+        "url": "https://www.evaair.com/en-global/images/investor-conference-2024q2-en_tcm33-92897.pdf",
+        "evidence": "公司簡報第 7 頁列示燃油均價、耗用量、燃油成本及避險覆蓋。僅支持成本關聯，不代表目前避險比例。",
+        "risk": "歷史簡報只支持業務關聯；須再核對最新避險、需求與航空燃油價格。"
+      },
+      "events": [
+        {
+          "event_id": "5eadca2dd6ab2f8d61531999",
+          "title": "國際油價持穩　全年漲幅估至少4成",
+          "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
+          "published_at": "2026-12-25T04:29:45+08:00",
+          "points": -11.8220949909554,
+          "inference": "成本提高／運價下降的條件式偏空推論"
+        },
+        {
+          "event_id": "5ea0f3dfecec54e5c6c1e435",
+          "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
+          "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
+          "published_at": "2026-12-24T05:24:25+08:00",
+          "points": 9.465867975910996,
+          "inference": "成本降低／運價上升的條件式偏多推論"
+        }
+      ]
+    },
+    {
       "code": "6257",
       "name": "矽格",
       "original_score": 35.48717948717948,
@@ -2997,49 +3000,6 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 36.846153846153854,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "original_score": 35.794871794871796,
-      "event_score": 45.80392730950419,
-      "event_adjustment": -0.41960726904958146,
-      "weighted_score": 36.795777346335036,
-      "company_evidence": {
-        "factor": "fuel",
-        "name": "長榮航",
-        "url": "https://www.evaair.com/en-global/images/investor-conference-2024q2-en_tcm33-92897.pdf",
-        "evidence": "公司簡報第 7 頁列示燃油均價、耗用量、燃油成本及避險覆蓋。僅支持成本關聯，不代表目前避險比例。",
-        "risk": "歷史簡報只支持業務關聯；須再核對最新避險、需求與航空燃油價格。"
-      },
-      "events": [
-        {
-          "event_id": "5eadca2dd6ab2f8d61531999",
-          "title": "國際油價持穩　全年漲幅估至少4成",
-          "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
-          "published_at": "2026-12-25T04:29:45+08:00",
-          "points": -21.05330667175143,
-          "inference": "成本提高／運價下降的條件式偏空推論"
-        },
-        {
-          "event_id": "5ea0f3dfecec54e5c6c1e435",
-          "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
-          "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
-          "published_at": "2026-12-24T05:24:25+08:00",
-          "points": 16.857233981255614,
-          "inference": "成本降低／運價上升的條件式偏多推論"
-        }
-      ]
-    },
-    {
-      "code": "1560",
-      "name": "中砂",
-      "original_score": 35.21367521367521,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 36.69230769230769,
       "company_evidence": null,
       "events": []
     },
@@ -3064,32 +3024,22 @@
       "events": []
     },
     {
+      "code": "2912",
+      "name": "統一超",
+      "original_score": 35.008547008547005,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 36.50769230769231,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "6805",
       "name": "富世達",
       "original_score": 34.93162393162393,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 36.43846153846154,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "original_score": 34.76923076923077,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 36.29230769230769,
-      "company_evidence": null,
-      "events": []
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "original_score": 34.73504273504273,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 36.261538461538464,
       "company_evidence": null,
       "events": []
     },
@@ -3104,12 +3054,12 @@
       "events": []
     },
     {
-      "code": "1216",
-      "name": "統一",
-      "original_score": 34.598290598290596,
+      "code": "2885",
+      "name": "元大金",
+      "original_score": 34.62393162393162,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 36.13846153846154,
+      "weighted_score": 36.161538461538456,
       "company_evidence": null,
       "events": []
     },
@@ -3120,6 +3070,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 36.13846153846154,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "original_score": 34.21367521367521,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 35.79230769230769,
       "company_evidence": null,
       "events": []
     },
@@ -3160,6 +3120,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 35.446153846153855,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "original_score": 33.76923076923077,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 35.39230769230769,
       "company_evidence": null,
       "events": []
     },
@@ -3244,22 +3214,22 @@
       "events": []
     },
     {
-      "code": "8213",
-      "name": "志超",
-      "original_score": 32.794871794871796,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 34.51538461538462,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "4526",
       "name": "東台",
       "original_score": 32.79487179487179,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 34.51538461538461,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "1216",
+      "name": "統一",
+      "original_score": 32.598290598290596,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 34.33846153846154,
       "company_evidence": null,
       "events": []
     },
@@ -3364,6 +3334,16 @@
       "events": []
     },
     {
+      "code": "2881",
+      "name": "富邦金",
+      "original_score": 30.632478632478634,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 32.56923076923077,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2812",
       "name": "台中銀",
       "original_score": 30.495726495726498,
@@ -3397,9 +3377,9 @@
       "code": "2610",
       "name": "華航",
       "original_score": 30.376068376068375,
-      "event_score": 45.80392730950419,
-      "event_adjustment": -0.41960726904958146,
-      "weighted_score": 31.918854269411955,
+      "event_score": 47.643772984955596,
+      "event_adjustment": -0.23562270150444037,
+      "weighted_score": 32.1028388369571,
       "company_evidence": {
         "factor": "fuel",
         "name": "華航",
@@ -3413,7 +3393,7 @@
           "title": "國際油價持穩　全年漲幅估至少4成",
           "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
           "published_at": "2026-12-25T04:29:45+08:00",
-          "points": -21.05330667175143,
+          "points": -11.8220949909554,
           "inference": "成本提高／運價下降的條件式偏空推論"
         },
         {
@@ -3421,7 +3401,7 @@
           "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
           "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
           "published_at": "2026-12-24T05:24:25+08:00",
-          "points": 16.857233981255614,
+          "points": 9.465867975910996,
           "inference": "成本降低／運價上升的條件式偏多推論"
         }
       ]
@@ -3443,6 +3423,26 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 31.86923076923077,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "8213",
+      "name": "志超",
+      "original_score": 29.794871794871796,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 31.815384615384616,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "original_score": 29.735042735042736,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 31.761538461538464,
       "company_evidence": null,
       "events": []
     },
@@ -3617,22 +3617,22 @@
       "events": []
     },
     {
-      "code": "6116",
-      "name": "彩晶",
-      "original_score": 26.34188034188034,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 28.70769230769231,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2903",
       "name": "遠百",
       "original_score": 25.794871794871796,
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 28.215384615384618,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "6116",
+      "name": "彩晶",
+      "original_score": 25.34188034188034,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 27.807692307692307,
       "company_evidence": null,
       "events": []
     },
@@ -3747,16 +3747,6 @@
       "events": []
     },
     {
-      "code": "2886",
-      "name": "兆豐金",
-      "original_score": 22.84615384615385,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 25.561538461538465,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2413",
       "name": "環科",
       "original_score": 22.709401709401707,
@@ -3847,6 +3837,16 @@
       "events": []
     },
     {
+      "code": "2886",
+      "name": "兆豐金",
+      "original_score": 18.846153846153847,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 21.961538461538463,
+      "company_evidence": null,
+      "events": []
+    },
+    {
       "code": "2633",
       "name": "台灣高鐵",
       "original_score": 18.52991452991453,
@@ -3897,16 +3897,6 @@
       "events": []
     },
     {
-      "code": "2890",
-      "name": "永豐金",
-      "original_score": 16.786324786324787,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 20.10769230769231,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2409",
       "name": "友達",
       "original_score": 16.367521367521366,
@@ -3927,12 +3917,12 @@
       "events": []
     },
     {
-      "code": "2892",
-      "name": "第一金",
-      "original_score": 15.358974358974358,
+      "code": "2890",
+      "name": "永豐金",
+      "original_score": 14.786324786324785,
       "event_score": 50,
       "event_adjustment": 0.0,
-      "weighted_score": 18.823076923076922,
+      "weighted_score": 18.307692307692307,
       "company_evidence": null,
       "events": []
     },
@@ -3953,6 +3943,16 @@
       "event_score": 50,
       "event_adjustment": 0.0,
       "weighted_score": 17.615384615384617,
+      "company_evidence": null,
+      "events": []
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "original_score": 13.358974358974358,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 17.02307692307692,
       "company_evidence": null,
       "events": []
     }

@@ -1,6 +1,6 @@
 {
   "rules_version": "us-overnight-1",
-  "as_of": "2026-12-25T22:20:38.336753+08:00",
+  "as_of": "2026-12-28T10:17:19.470751+08:00",
   "market_date": "2026-12-24",
   "us_market_date": "2026-12-24",
   "source_status": "正常",
@@ -132,12 +132,12 @@
       ]
     },
     {
-      "code": "3702",
-      "name": "大聯大",
-      "original_score": 87.0,
+      "code": "2382",
+      "name": "廣達",
+      "original_score": 86.08547008547009,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 84.58338524210629,
+      "weighted_score": 83.76030831902938,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -146,12 +146,12 @@
       ]
     },
     {
-      "code": "2382",
-      "name": "廣達",
-      "original_score": 86.08547008547009,
+      "code": "3702",
+      "name": "大聯大",
+      "original_score": 86.0,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 83.76030831902938,
+      "weighted_score": 83.6833852421063,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -202,20 +202,6 @@
       ]
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "original_score": 80.66666666666667,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 78.8833852421063,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "3706",
       "name": "神達",
       "original_score": 80.01709401709401,
@@ -230,12 +216,12 @@
       ]
     },
     {
-      "code": "6782",
-      "name": "視陽",
-      "original_score": 79.01709401709402,
+      "code": "2316",
+      "name": "楠梓電",
+      "original_score": 79.66666666666667,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 77.39876985749092,
+      "weighted_score": 77.9833852421063,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -244,12 +230,12 @@
       ]
     },
     {
-      "code": "2609",
-      "name": "陽明",
-      "original_score": 78.76068376068376,
+      "code": "6782",
+      "name": "視陽",
+      "original_score": 79.01709401709402,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 77.16800062672168,
+      "weighted_score": 77.39876985749092,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -300,20 +286,6 @@
       ]
     },
     {
-      "code": "6472",
-      "name": "保瑞",
-      "original_score": 77.65811965811966,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 76.17569293441399,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "5388",
       "name": "中磊",
       "original_score": 77.34188034188034,
@@ -356,6 +328,20 @@
       ]
     },
     {
+      "code": "6472",
+      "name": "保瑞",
+      "original_score": 76.65811965811966,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 75.27569293441398,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "3022",
       "name": "威強電",
       "original_score": 76.52136752136751,
@@ -376,6 +362,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 74.63723139595245,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "original_score": 74.76068376068376,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 73.56800062672168,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -1061,12 +1061,12 @@
       ]
     },
     {
-      "code": "2634",
-      "name": "漢翔",
-      "original_score": 62.478632478632484,
+      "code": "2606",
+      "name": "裕民",
+      "original_score": 61.478632478632484,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 62.514154472875525,
+      "weighted_score": 61.614154472875526,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -1075,8 +1075,8 @@
       ]
     },
     {
-      "code": "2606",
-      "name": "裕民",
+      "code": "2634",
+      "name": "漢翔",
       "original_score": 61.478632478632484,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
@@ -1114,39 +1114,6 @@
         "S&P 500",
         "Nasdaq",
         "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2645",
-      "name": "長榮航太",
-      "original_score": 60.72649572649573,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 60.937231395952445,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2330",
-      "name": "台積電",
-      "original_score": 61.0940170940171,
-      "us_score": 59.35219313571717,
-      "us_adjustment": 0.9352193135717173,
-      "weighted_score": 60.9198346981871,
-      "semiconductor_evidence": {
-        "url": "https://investor.tsmc.com/english",
-        "text": "公司投資人網站與美國存託憑證 TSM 可核對同一公司。",
-        "risk": "產業同向只是待驗證假設；公司基本面、客戶、產品與台股開盤跳空可造成不同走勢。"
-      },
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）",
-        "SOX＋TSM ADR"
       ]
     },
     {
@@ -1262,12 +1229,12 @@
       ]
     },
     {
-      "code": "6944",
-      "name": "兆聯實業",
-      "original_score": 59.93162393162393,
+      "code": "2645",
+      "name": "長榮航太",
+      "original_score": 59.72649572649573,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 60.22184678056783,
+      "weighted_score": 60.037231395952446,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -1287,6 +1254,25 @@
         "S&P 500",
         "Nasdaq",
         "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "original_score": 60.0940170940171,
+      "us_score": 59.35219313571717,
+      "us_adjustment": 0.9352193135717173,
+      "weighted_score": 60.01983469818711,
+      "semiconductor_evidence": {
+        "url": "https://investor.tsmc.com/english",
+        "text": "公司投資人網站與美國存託憑證 TSM 可核對同一公司。",
+        "risk": "產業同向只是待驗證假設；公司基本面、客戶、產品與台股開盤跳空可造成不同走勢。"
+      },
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）",
+        "SOX＋TSM ADR"
       ]
     },
     {
@@ -1598,6 +1584,20 @@
       ]
     },
     {
+      "code": "6944",
+      "name": "兆聯實業",
+      "original_score": 55.93162393162393,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 56.62184678056783,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2454",
       "name": "聯發科",
       "original_score": 56.39316239316239,
@@ -1673,40 +1673,12 @@
       ]
     },
     {
-      "code": "1504",
-      "name": "東元",
-      "original_score": 55.53846153846154,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 56.26800062672168,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "1229",
       "name": "聯華",
       "original_score": 55.21367521367521,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 55.97569293441398,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "6442",
-      "name": "光聖",
-      "original_score": 55.05128205128205,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 55.82953908826014,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -1771,20 +1743,6 @@
       ]
     },
     {
-      "code": "3563",
-      "name": "牧德",
-      "original_score": 54.521367521367516,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 55.352616011337055,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "8454",
       "name": "富邦媒",
       "original_score": 54.38461538461539,
@@ -1841,6 +1799,20 @@
       ]
     },
     {
+      "code": "6442",
+      "name": "光聖",
+      "original_score": 54.05128205128205,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 54.929539088260135,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "6277",
       "name": "宏正",
       "original_score": 53.92307692307691,
@@ -1883,12 +1855,40 @@
       ]
     },
     {
+      "code": "1504",
+      "name": "東元",
+      "original_score": 53.53846153846154,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 54.468000626721675,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2337",
       "name": "旺宏",
       "original_score": 53.52991452991453,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 54.460308319029366,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "3563",
+      "name": "牧德",
+      "original_score": 53.521367521367516,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 54.45261601133706,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -1945,20 +1945,6 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 54.32184678056784,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "3044",
-      "name": "健鼎",
-      "original_score": 53.2991452991453,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 54.25261601133706,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2109,6 +2095,20 @@
         "Nasdaq",
         "VIX（反向）",
         "SOX"
+      ]
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "original_score": 52.2991452991453,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 53.35261601133706,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
       ]
     },
     {
@@ -2322,25 +2322,6 @@
       ]
     },
     {
-      "code": "3711",
-      "name": "日月光投控",
-      "original_score": 50.92307692307693,
-      "us_score": 58.35734351393661,
-      "us_adjustment": 0.8357343513936609,
-      "weighted_score": 51.666503582162896,
-      "semiconductor_evidence": {
-        "url": "https://www.aseglobal.com/about-us/",
-        "text": "公司頁說明半導體封裝、測試及系統服務。",
-        "risk": "產業同向只是待驗證假設；公司基本面、客戶、產品與台股開盤跳空可造成不同走勢。"
-      },
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）",
-        "SOX"
-      ]
-    },
-    {
       "code": "3004",
       "name": "豐達科",
       "original_score": 50.36752136752136,
@@ -2417,20 +2398,6 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 51.32953908826014,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2323",
-      "name": "中環",
-      "original_score": 49.982905982905976,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 51.26800062672167,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2551,6 +2518,25 @@
       ]
     },
     {
+      "code": "3711",
+      "name": "日月光投控",
+      "original_score": 49.92307692307693,
+      "us_score": 58.35734351393661,
+      "us_adjustment": 0.8357343513936609,
+      "weighted_score": 50.7665035821629,
+      "semiconductor_evidence": {
+        "url": "https://www.aseglobal.com/about-us/",
+        "text": "公司頁說明半導體封裝、測試及系統服務。",
+        "risk": "產業同向只是待驗證假設；公司基本面、客戶、產品與台股開盤跳空可造成不同走勢。"
+      },
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）",
+        "SOX"
+      ]
+    },
+    {
       "code": "2363",
       "name": "矽統",
       "original_score": 49.39316239316239,
@@ -2613,6 +2599,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 50.521846780567834,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2323",
+      "name": "中環",
+      "original_score": 48.982905982905976,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 50.368000626721674,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2733,20 +2733,6 @@
       ]
     },
     {
-      "code": "2327",
-      "name": "國巨*",
-      "original_score": 48.2991452991453,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 49.75261601133706,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "2374",
       "name": "佳能",
       "original_score": 48.17948717948718,
@@ -2817,12 +2803,12 @@
       ]
     },
     {
-      "code": "2233",
-      "name": "宇隆",
-      "original_score": 46.982905982905976,
+      "code": "3037",
+      "name": "欣興",
+      "original_score": 47.44444444444445,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 48.56800062672167,
+      "weighted_score": 48.983385242106294,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2831,12 +2817,26 @@
       ]
     },
     {
-      "code": "1210",
-      "name": "大成",
-      "original_score": 46.94017094017094,
+      "code": "2327",
+      "name": "國巨*",
+      "original_score": 47.2991452991453,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 48.52953908826014,
+      "weighted_score": 48.85261601133706,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2233",
+      "name": "宇隆",
+      "original_score": 46.982905982905976,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 48.56800062672167,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2893,20 +2893,6 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 48.12953908826014,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "original_score": 46.44444444444445,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 48.083385242106296,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -2977,6 +2963,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 47.70646216518322,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "1210",
+      "name": "大成",
+      "original_score": 45.94017094017094,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 47.62953908826014,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3139,20 +3139,6 @@
       ]
     },
     {
-      "code": "2412",
-      "name": "中華電",
-      "original_score": 44.914529914529915,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 46.70646216518322,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "6467",
       "name": "泰合",
       "original_score": 44.88034188034188,
@@ -3293,6 +3279,20 @@
       ]
     },
     {
+      "code": "2412",
+      "name": "中華電",
+      "original_score": 43.914529914529915,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 45.80646216518321,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2367",
       "name": "燿華",
       "original_score": 43.888888888888886,
@@ -3335,20 +3335,6 @@
       ]
     },
     {
-      "code": "6196",
-      "name": "帆宣",
-      "original_score": 43.6923076923077,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 45.606462165183224,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "1409",
       "name": "新纖",
       "original_score": 43.53846153846154,
@@ -3377,20 +3363,6 @@
       ]
     },
     {
-      "code": "9933",
-      "name": "中鼎",
-      "original_score": 43.11111111111111,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 45.08338524210629,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "8110",
       "name": "華東",
       "original_score": 43.085470085470085,
@@ -3405,40 +3377,12 @@
       ]
     },
     {
-      "code": "2887",
-      "name": "台新新光金",
-      "original_score": 43.06837606837607,
+      "code": "6196",
+      "name": "帆宣",
+      "original_score": 42.6923076923077,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 45.044923703644756,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "3189",
-      "name": "景碩",
-      "original_score": 42.91452991452991,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 44.90646216518321,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "6282",
-      "name": "康舒",
-      "original_score": 42.666666666666664,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 44.68338524210629,
+      "weighted_score": 44.706462165183225,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3606,6 +3550,20 @@
       ]
     },
     {
+      "code": "3189",
+      "name": "景碩",
+      "original_score": 41.914529914529915,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 44.006462165183216,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2351",
       "name": "順德",
       "original_score": 41.897435897435905,
@@ -3676,12 +3634,12 @@
       ]
     },
     {
-      "code": "2449",
-      "name": "京元電子",
-      "original_score": 40.85470085470085,
+      "code": "9933",
+      "name": "中鼎",
+      "original_score": 41.11111111111111,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 43.05261601133706,
+      "weighted_score": 43.28338524210629,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3774,12 +3732,40 @@
       ]
     },
     {
+      "code": "2449",
+      "name": "京元電子",
+      "original_score": 39.85470085470085,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 42.15261601133706,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "6890",
       "name": "來億-KY",
       "original_score": 39.70940170940171,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 42.021846780567834,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "6282",
+      "name": "康舒",
+      "original_score": 39.666666666666664,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 41.98338524210629,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3808,20 +3794,6 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 41.96800062672168,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "original_score": 39.61538461538461,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 41.937231395952445,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3914,20 +3886,6 @@
       ]
     },
     {
-      "code": "2002",
-      "name": "中鋼",
-      "original_score": 38.52136752136752,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 40.952616011337064,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "5203",
       "name": "訊連",
       "original_score": 38.36752136752137,
@@ -3942,12 +3900,12 @@
       ]
     },
     {
-      "code": "5871",
-      "name": "中租-KY",
-      "original_score": 37.87179487179487,
+      "code": "2887",
+      "name": "台新新光金",
+      "original_score": 38.06837606837607,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 40.368000626721674,
+      "weighted_score": 40.544923703644756,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -3990,6 +3948,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 40.22184678056782,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "original_score": 37.52136752136752,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 40.052616011337065,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4054,6 +4026,20 @@
       ]
     },
     {
+      "code": "5871",
+      "name": "中租-KY",
+      "original_score": 36.87179487179487,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 39.468000626721675,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "6456",
       "name": "GIS-KY",
       "original_score": 36.78632478632479,
@@ -4068,26 +4054,12 @@
       ]
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "original_score": 36.62393162393162,
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "original_score": 36.61538461538461,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 39.24492370364475,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "8103",
-      "name": "瀚荃",
-      "original_score": 36.547008547008545,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 39.17569293441398,
+      "weighted_score": 39.23723139595244,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4144,20 +4116,6 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 38.84492370364476,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2912",
-      "name": "統一超",
-      "original_score": 36.008547008547005,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 38.6910775497986,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4250,20 +4208,6 @@
       ]
     },
     {
-      "code": "2881",
-      "name": "富邦金",
-      "original_score": 35.63247863247863,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 38.35261601133706,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "1722",
       "name": "台肥",
       "original_score": 35.61538461538462,
@@ -4284,6 +4228,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 38.28338524210629,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "8103",
+      "name": "瀚荃",
+      "original_score": 35.547008547008545,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 38.27569293441398,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4320,20 +4278,6 @@
       ]
     },
     {
-      "code": "1560",
-      "name": "中砂",
-      "original_score": 35.21367521367521,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 37.975692934413985,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "3576",
       "name": "聯合再生",
       "original_score": 35.10256410256411,
@@ -4362,40 +4306,26 @@
       ]
     },
     {
+      "code": "2912",
+      "name": "統一超",
+      "original_score": 35.008547008547005,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 37.7910775497986,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "6805",
       "name": "富世達",
       "original_score": 34.93162393162393,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 37.72184678056783,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "original_score": 34.76923076923077,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 37.57569293441398,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
-      "code": "2891",
-      "name": "中信金",
-      "original_score": 34.73504273504273,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 37.544923703644756,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4418,12 +4348,12 @@
       ]
     },
     {
-      "code": "1216",
-      "name": "統一",
-      "original_score": 34.598290598290596,
+      "code": "2885",
+      "name": "元大金",
+      "original_score": 34.62393162393162,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 37.42184678056783,
+      "weighted_score": 37.44492370364475,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4438,6 +4368,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 37.42184678056783,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "original_score": 34.21367521367521,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 37.07569293441398,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4494,6 +4438,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 36.72953908826015,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "original_score": 33.76923076923077,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 36.67569293441398,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4614,12 +4572,12 @@
       ]
     },
     {
-      "code": "8213",
-      "name": "志超",
-      "original_score": 32.794871794871796,
+      "code": "4526",
+      "name": "東台",
+      "original_score": 32.79487179487179,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 35.79876985749091,
+      "weighted_score": 35.7987698574909,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4628,12 +4586,12 @@
       ]
     },
     {
-      "code": "4526",
-      "name": "東台",
-      "original_score": 32.79487179487179,
+      "code": "1216",
+      "name": "統一",
+      "original_score": 32.598290598290596,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 35.7987698574909,
+      "weighted_score": 35.62184678056783,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -4782,6 +4740,20 @@
       ]
     },
     {
+      "code": "2881",
+      "name": "富邦金",
+      "original_score": 30.632478632478634,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 33.85261601133706,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2812",
       "name": "台中銀",
       "original_score": 30.495726495726498,
@@ -4858,6 +4830,34 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 33.15261601133706,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "8213",
+      "name": "志超",
+      "original_score": 29.794871794871796,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 33.09876985749091,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "original_score": 29.735042735042736,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 33.044923703644756,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -5104,12 +5104,12 @@
       ]
     },
     {
-      "code": "6116",
-      "name": "彩晶",
-      "original_score": 26.34188034188034,
+      "code": "2903",
+      "name": "遠百",
+      "original_score": 25.794871794871796,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 29.9910775497986,
+      "weighted_score": 29.49876985749091,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -5118,12 +5118,12 @@
       ]
     },
     {
-      "code": "2903",
-      "name": "遠百",
-      "original_score": 25.794871794871796,
+      "code": "6116",
+      "name": "彩晶",
+      "original_score": 25.34188034188034,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 29.49876985749091,
+      "weighted_score": 29.091077549798598,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -5286,20 +5286,6 @@
       ]
     },
     {
-      "code": "2886",
-      "name": "兆豐金",
-      "original_score": 22.84615384615385,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 26.844923703644756,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "2413",
       "name": "環科",
       "original_score": 22.709401709401707,
@@ -5426,6 +5412,20 @@
       ]
     },
     {
+      "code": "2886",
+      "name": "兆豐金",
+      "original_score": 18.846153846153847,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 23.244923703644755,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
       "code": "2633",
       "name": "台灣高鐵",
       "original_score": 18.52991452991453,
@@ -5496,20 +5496,6 @@
       ]
     },
     {
-      "code": "2890",
-      "name": "永豐金",
-      "original_score": 16.786324786324787,
-      "us_score": 62.833852421062915,
-      "us_adjustment": 1.283385242106292,
-      "weighted_score": 21.391077549798602,
-      "semiconductor_evidence": null,
-      "components": [
-        "S&P 500",
-        "Nasdaq",
-        "VIX（反向）"
-      ]
-    },
-    {
       "code": "2409",
       "name": "友達",
       "original_score": 16.367521367521366,
@@ -5538,12 +5524,12 @@
       ]
     },
     {
-      "code": "2892",
-      "name": "第一金",
-      "original_score": 15.358974358974358,
+      "code": "2890",
+      "name": "永豐金",
+      "original_score": 14.786324786324785,
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
-      "weighted_score": 20.106462165183213,
+      "weighted_score": 19.591077549798598,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",
@@ -5572,6 +5558,20 @@
       "us_score": 62.833852421062915,
       "us_adjustment": 1.283385242106292,
       "weighted_score": 18.898769857490908,
+      "semiconductor_evidence": null,
+      "components": [
+        "S&P 500",
+        "Nasdaq",
+        "VIX（反向）"
+      ]
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "original_score": 13.358974358974358,
+      "us_score": 62.833852421062915,
+      "us_adjustment": 1.283385242106292,
+      "weighted_score": 18.306462165183213,
       "semiconductor_evidence": null,
       "components": [
         "S&P 500",

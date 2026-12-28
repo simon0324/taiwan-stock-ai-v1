@@ -64,36 +64,6 @@
       ]
     },
     {
-      "code": "3702",
-      "name": "大聯大",
-      "industry": "電子通路",
-      "overall": 87.0,
-      "experimental_score": 79.17434017595308,
-      "position_score": 25.0,
-      "position_label": "位置過高",
-      "dist_ma20": 15.171784737002136,
-      "dist_ma60": -0.6869068218761432,
-      "sector_score": 54.48680351906158,
-      "risk_flags": [
-        "位置過高"
-      ]
-    },
-    {
-      "code": "2609",
-      "name": "陽明",
-      "industry": "航運",
-      "overall": 78.76068376068376,
-      "experimental_score": 78.98529087400055,
-      "position_score": 90.0,
-      "position_label": "位置適中",
-      "dist_ma20": 4.643104643104645,
-      "dist_ma60": 1.9552679701786424,
-      "sector_score": 60.774193548387096,
-      "risk_flags": [
-        "一般"
-      ]
-    },
-    {
       "code": "3036",
       "name": "文曄",
       "industry": "電子通路",
@@ -107,6 +77,21 @@
       "risk_flags": [
         "短線漲幅偏大",
         "營收基期異常留意",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "industry": "電子通路",
+      "overall": 86.0,
+      "experimental_score": 78.32434017595307,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 15.171784737002136,
+      "dist_ma60": -0.6869068218761432,
+      "sector_score": 54.48680351906158,
+      "risk_flags": [
         "位置過高"
       ]
     },
@@ -154,6 +139,21 @@
       "sector_score": 72.75142314990512,
       "risk_flags": [
         "波動偏高"
+      ]
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "industry": "航運",
+      "overall": 74.76068376068376,
+      "experimental_score": 75.58529087400055,
+      "position_score": 90.0,
+      "position_label": "位置適中",
+      "dist_ma20": 4.643104643104645,
+      "dist_ma60": 1.9552679701786424,
+      "sector_score": 60.774193548387096,
+      "risk_flags": [
+        "一般"
       ]
     },
     {
@@ -221,23 +221,6 @@
       ]
     },
     {
-      "code": "6472",
-      "name": "保瑞",
-      "industry": "生技醫療",
-      "overall": 77.65811965811966,
-      "experimental_score": 72.58108629721534,
-      "position_score": 25.0,
-      "position_label": "位置過高",
-      "dist_ma20": 22.357102660985607,
-      "dist_ma60": 5.374904802566305,
-      "sector_score": 81.4336917562724,
-      "risk_flags": [
-        "波動偏高",
-        "爆量",
-        "位置過高"
-      ]
-    },
-    {
       "code": "6691",
       "name": "洋基工程",
       "industry": "其他電子",
@@ -299,6 +282,23 @@
       "risk_flags": [
         "短線漲幅偏大",
         "營收基期異常留意",
+        "位置過高"
+      ]
+    },
+    {
+      "code": "6472",
+      "name": "保瑞",
+      "industry": "生技醫療",
+      "overall": 76.65811965811966,
+      "experimental_score": 71.73108629721533,
+      "position_score": 25.0,
+      "position_label": "位置過高",
+      "dist_ma20": 22.357102660985607,
+      "dist_ma60": 5.374904802566305,
+      "sector_score": 81.4336917562724,
+      "risk_flags": [
+        "波動偏高",
+        "爆量",
         "位置過高"
       ]
     },
@@ -474,23 +474,6 @@
       ]
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "industry": "電子零組件",
-      "overall": 80.66666666666667,
-      "experimental_score": 69.71635540464062,
-      "position_score": 5.0,
-      "position_label": "位置過高",
-      "dist_ma20": 21.752617293524622,
-      "dist_ma60": 16.128555050112816,
-      "sector_score": 12.993774759479344,
-      "risk_flags": [
-        "波動偏高",
-        "短線漲幅偏大",
-        "位置過高"
-      ]
-    },
-    {
       "code": "6416",
       "name": "瑞祺電通",
       "industry": "通信網路",
@@ -520,6 +503,23 @@
       "risk_flags": [
         "波動偏高",
         "待止穩"
+      ]
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "industry": "電子零組件",
+      "overall": 79.66666666666667,
+      "experimental_score": 68.86635540464063,
+      "position_score": 5.0,
+      "position_label": "位置過高",
+      "dist_ma20": 21.752617293524622,
+      "dist_ma60": 16.128555050112816,
+      "sector_score": 12.993774759479344,
+      "risk_flags": [
+        "波動偏高",
+        "短線漲幅偏大",
+        "位置過高"
       ]
     },
     {

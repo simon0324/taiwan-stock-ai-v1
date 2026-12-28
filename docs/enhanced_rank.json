@@ -10,7 +10,7 @@
     "us": 0.1
   },
   "market_date": "2026-12-24",
-  "as_of": "2026-12-25T22:20:41.642613+08:00",
+  "as_of": "2026-12-28T10:17:24.170695+08:00",
   "complete": true,
   "problems": [],
   "coverage": {
@@ -7831,6 +7831,34 @@
       "missing": []
     },
     {
+      "code": "2610",
+      "name": "華航",
+      "enhanced_score": 43.94188268652056,
+      "scores": {
+        "technical": 14.535877559133372,
+        "institutional": 44.18604651162791,
+        "fundamental": 39.02565051528782,
+        "risk": 100.0,
+        "domestic": 50.0,
+        "international": 47.643772984955596,
+        "us": 62.833852421062915
+      },
+      "details": {
+        "relative_market_5d": -4.198507316290234,
+        "relative_industry_5d": -4.808157144690051,
+        "volume_breakout_20d": false,
+        "institutional_intensity_5d": -0.023570475165553894,
+        "financial_period": "115Q3",
+        "eps": 1.8,
+        "eps_yoy": null,
+        "operating_margin": 8.48332567960711,
+        "margin_change_1d": 1.1959825558345516,
+        "lending_change_1d": -3.2607892403192396,
+        "daytrade_value_ratio": 15.224061294769406
+      },
+      "missing": []
+    },
+    {
       "code": "4968",
       "name": "立積",
       "enhanced_score": 43.852328699406776,
@@ -7855,34 +7883,6 @@
         "margin_change_1d": -2.609528369643288,
         "lending_change_1d": -0.469768146688887,
         "daytrade_value_ratio": 178.6115848323577
-      },
-      "missing": []
-    },
-    {
-      "code": "2610",
-      "name": "華航",
-      "enhanced_score": 43.84989040274799,
-      "scores": {
-        "technical": 14.535877559133372,
-        "institutional": 44.18604651162791,
-        "fundamental": 39.02565051528782,
-        "risk": 100.0,
-        "domestic": 50.0,
-        "international": 45.80392730950419,
-        "us": 62.833852421062915
-      },
-      "details": {
-        "relative_market_5d": -4.198507316290234,
-        "relative_industry_5d": -4.808157144690051,
-        "volume_breakout_20d": false,
-        "institutional_intensity_5d": -0.023570475165553894,
-        "financial_period": "115Q3",
-        "eps": 1.8,
-        "eps_yoy": null,
-        "operating_margin": 8.48332567960711,
-        "margin_change_1d": 1.1959825558345516,
-        "lending_change_1d": -3.2607892403192396,
-        "daytrade_value_ratio": 15.224061294769406
       },
       "missing": []
     },
@@ -8587,6 +8587,34 @@
       "missing": []
     },
     {
+      "code": "2618",
+      "name": "長榮航",
+      "enhanced_score": 40.62263144834235,
+      "scores": {
+        "technical": 34.31077320612204,
+        "institutional": 4.651162790697675,
+        "fundamental": 47.24565848659113,
+        "risk": 80.0,
+        "domestic": 50.0,
+        "international": 47.643772984955596,
+        "us": 62.833852421062915
+      },
+      "details": {
+        "relative_market_5d": -0.9652509652509744,
+        "relative_industry_5d": -1.5749007936507908,
+        "volume_breakout_20d": false,
+        "institutional_intensity_5d": -1.817398769457754,
+        "financial_period": "115Q3",
+        "eps": 3.5,
+        "eps_yoy": null,
+        "operating_margin": 13.550520877453426,
+        "margin_change_1d": 2.141924249020466,
+        "lending_change_1d": 21.901758585765574,
+        "daytrade_value_ratio": 23.415426549998365
+      },
+      "missing": []
+    },
+    {
       "code": "3037",
       "name": "欣興",
       "enhanced_score": 40.61429807182922,
@@ -8611,34 +8639,6 @@
         "margin_change_1d": 0.7609471073818597,
         "lending_change_1d": 3.640272303833747,
         "daytrade_value_ratio": 60.11906388594671
-      },
-      "missing": []
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "enhanced_score": 40.53063916456978,
-      "scores": {
-        "technical": 34.31077320612204,
-        "institutional": 4.651162790697675,
-        "fundamental": 47.24565848659113,
-        "risk": 80.0,
-        "domestic": 50.0,
-        "international": 45.80392730950419,
-        "us": 62.833852421062915
-      },
-      "details": {
-        "relative_market_5d": -0.9652509652509744,
-        "relative_industry_5d": -1.5749007936507908,
-        "volume_breakout_20d": false,
-        "institutional_intensity_5d": -1.817398769457754,
-        "financial_period": "115Q3",
-        "eps": 3.5,
-        "eps_yoy": null,
-        "operating_margin": 13.550520877453426,
-        "margin_change_1d": 2.141924249020466,
-        "lending_change_1d": 21.901758585765574,
-        "daytrade_value_ratio": 23.415426549998365
       },
       "missing": []
     },
