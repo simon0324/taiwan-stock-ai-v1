@@ -1,7 +1,7 @@
 {
   "rules_version": "events-1",
   "market_date": "2026-12-28",
-  "as_of": "2026-12-29T01:18:09.673343+08:00",
+  "as_of": "2026-12-29T12:19:08.759044+08:00",
   "sources": [
     {
       "source": "證交所・公司重大訊息",
@@ -91,9 +91,9 @@
     {
       "code": "6446",
       "name": "藥華藥",
-      "original_score": 86.51282051282051,
+      "original_score": 87.51282051282051,
       "message_score": 50.0,
-      "score": 82.86153846153846,
+      "score": 83.76153846153846,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -114,6 +114,19 @@
         }
       ],
       "events": [
+        {
+          "id": "be562910c539e7c04ebba8c1",
+          "code": "6446",
+          "title": "本公司向馬來西亞國家藥品管理局（NPRA）申請新藥\r\nBESREMi（Ropeginterferon alfa-2b）新增適應症，新增\r\n適應症為原發性血小板過多症（ET）",
+          "published_at": "2026-12-28T17:29:03+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
         {
           "id": "f69c52988cc3df5747e25749",
           "code": "6446",
@@ -145,9 +158,9 @@
     {
       "code": "3702",
       "name": "大聯大",
-      "original_score": 86.16239316239317,
+      "original_score": 87.16239316239317,
       "message_score": 50.0,
-      "score": 82.54615384615386,
+      "score": 83.44615384615386,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -168,6 +181,19 @@
         }
       ],
       "events": [
+        {
+          "id": "2ec388330108421549cada2c",
+          "code": "3702",
+          "title": "代子公司世平興業(股)公司公告新增資金貸與金額達處理準則\r\n第二十二條第一項第二款及第三款標準",
+          "published_at": "2026-12-28T17:56:34+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
         {
           "id": "000a42b56f1740cb8b8ab80e",
           "code": "3702",
@@ -940,9 +966,9 @@
     {
       "code": "3706",
       "name": "神達",
-      "original_score": 72.75213675213676,
+      "original_score": 73.75213675213676,
       "message_score": 50.0,
-      "score": 70.47692307692309,
+      "score": 71.37692307692309,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -963,6 +989,19 @@
         }
       ],
       "events": [
+        {
+          "id": "c87f9d8c798cee023d0dd8bd",
+          "code": "3706",
+          "title": "代子公司神雲科技(股)公司公告與關係人取得不動產使用權資產(增加租賃範圍)",
+          "published_at": "2026-12-28T17:41:56+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
         {
           "id": "972d1f71590849d6067b22ff",
           "code": "3706",
@@ -1007,9 +1046,9 @@
     {
       "code": "2006",
       "name": "東和鋼鐵",
-      "original_score": 72.15384615384615,
+      "original_score": 73.15384615384615,
       "message_score": 50.0,
-      "score": 69.93846153846154,
+      "score": 70.83846153846153,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -1029,7 +1068,62 @@
           "points": 0.0
         }
       ],
-      "events": []
+      "events": [
+        {
+          "id": "d96e180292b022ddb449fa0e",
+          "code": "2006",
+          "title": "本公司決議出租使用權資產予子公司東鋼鋼結\r\n構(股)公司、東鋼風力發電(股)公司、東鋼營\r\n造工程(股)公司",
+          "published_at": "2026-12-28T16:55:55+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "original_score": 72.2136752136752,
+      "message_score": 50.0,
+      "score": 69.99230769230769,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "757af7e8df53bf8c4dd0cdc9",
+          "code": "3596",
+          "title": "澄清媒體報導",
+          "published_at": "2026-12-28T10:21:43+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
+        }
+      ]
     },
     {
       "code": "7610",
@@ -1234,11 +1328,11 @@
       "events": []
     },
     {
-      "code": "3596",
-      "name": "智易",
-      "original_score": 71.2136752136752,
+      "code": "2607",
+      "name": "榮運",
+      "original_score": 71.01709401709402,
       "message_score": 50.0,
-      "score": 69.09230769230768,
+      "score": 68.91538461538462,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -1258,7 +1352,47 @@
           "points": 0.0
         }
       ],
-      "events": []
+      "events": [
+        {
+          "id": "3f6e4a057c3233ac6227a5a2",
+          "code": "2607",
+          "title": "代本公司之子公司「立盛企業」公告出租貨櫃(融資租賃)\r\n予Evergreen Marine(Asia) Pte. Ltd.",
+          "published_at": "2026-12-28T17:43:39+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "1ee6efd67980c9844374b45d",
+          "code": "2607",
+          "title": "公告本公司董事會通過捐贈事宜",
+          "published_at": "2026-12-28T17:43:09+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "9e7b72d6c9d9612bfd92aea3",
+          "code": "2607",
+          "title": "公告本公司取得不動產使用權資產",
+          "published_at": "2026-12-28T17:42:40+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "3090",
@@ -1313,6 +1447,86 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "original_score": 70.83760683760686,
+      "message_score": 50.0,
+      "score": 68.75384615384617,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "6d7da37f89183851420212c3",
+          "code": "2301",
+          "title": "公告本公司本次買回庫藏股達新台幣三億元以上",
+          "published_at": "2026-12-28T15:35:34+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "4a94d260e079fa805236f2d1",
+          "code": "2301",
+          "title": "本公司董事會決議買回本公司股份",
+          "published_at": "2026-12-23T15:39:40+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "82f4ec598f62dd8e460eff4b",
+          "code": "2301",
+          "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告現金股利除息基準日",
+          "published_at": "2026-12-16T14:47:21+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "ed53b48d202709e778a97ff4",
+          "code": "2301",
+          "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告董事會決議發放股利",
+          "published_at": "2026-12-16T14:44:46+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "2609",
@@ -1420,73 +1634,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
-      "original_score": 69.83760683760686,
-      "message_score": 50.0,
-      "score": 67.85384615384618,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "4a94d260e079fa805236f2d1",
-          "code": "2301",
-          "title": "本公司董事會決議買回本公司股份",
-          "published_at": "2026-12-23T15:39:40+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "82f4ec598f62dd8e460eff4b",
-          "code": "2301",
-          "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告現金股利除息基準日",
-          "published_at": "2026-12-16T14:47:21+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "ed53b48d202709e778a97ff4",
-          "code": "2301",
-          "title": "本公司代子公司LITE-ON SINGAPORE PTE. LTD.\r\n公告董事會決議發放股利",
-          "published_at": "2026-12-16T14:44:46+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
     },
     {
       "code": "2404",
@@ -1651,6 +1798,47 @@
       ]
     },
     {
+      "code": "6191",
+      "name": "精成科",
+      "original_score": 68.38461538461537,
+      "message_score": 50.0,
+      "score": 66.54615384615383,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "3a2bffea0c0b02dc20b57cdd",
+          "code": "6191",
+          "title": "代孫公司怡寬電子(深圳)有限公司公告累計取得及處分有價證券達公告標準",
+          "published_at": "2026-12-28T17:58:15+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "6214",
       "name": "精誠",
       "original_score": 68.1025641025641,
@@ -1690,33 +1878,6 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         }
       ]
-    },
-    {
-      "code": "2607",
-      "name": "榮運",
-      "original_score": 68.01709401709402,
-      "message_score": 50.0,
-      "score": 66.21538461538462,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
     },
     {
       "code": "7750",
@@ -1760,11 +1921,11 @@
       ]
     },
     {
-      "code": "6191",
-      "name": "精成科",
-      "original_score": 67.38461538461537,
+      "code": "2603",
+      "name": "長榮",
+      "original_score": 67.63247863247862,
       "message_score": 50.0,
-      "score": 65.64615384615384,
+      "score": 65.86923076923077,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -1784,7 +1945,166 @@
           "points": 0.0
         }
       ],
-      "events": []
+      "events": [
+        {
+          "id": "7c900369370c456ea8ad1ea8",
+          "code": "2603",
+          "title": "長榮海運總經理吳光輝退休　林文貴明年2月接任",
+          "published_at": "2026-12-28T19:45:29+08:00",
+          "first_seen_at": "2026-12-29T01:18:09.673343+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612280277.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f09b08089229046bf1281e90",
+          "code": "2603",
+          "title": "公告本公司海運大樓機電主幹線系統設備工程案",
+          "published_at": "2026-12-28T17:53:00+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "711d13ed1c073f5ded4522cd",
+          "code": "2603",
+          "title": "代本公司之子公司Evergreen Marine (Asia) Pte. Ltd.\r\n公告購買新造乾櫃及冷凍櫃",
+          "published_at": "2026-12-28T17:47:01+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "d60396a6a9320ebf91797f1b",
+          "code": "2603",
+          "title": "代本公司之子公司Evergreen Marine (Asia) Pte. Ltd.\r\n公告董事會決議貨櫃租賃案",
+          "published_at": "2026-12-28T17:42:52+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "673f6b2a4290ebb6e5f3bb41",
+          "code": "2603",
+          "title": "公告本公司發言人異動",
+          "published_at": "2026-12-28T17:39:30+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3a4c2701871b8a3674c067c0",
+          "code": "2603",
+          "title": "公告本公司總經理異動",
+          "published_at": "2026-12-28T17:37:51+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "original_score": 67.62393162393163,
+      "message_score": 50.0,
+      "score": 65.86153846153846,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "e9a931b3cf64a6d0d5be3cfb",
+          "code": "2059",
+          "title": "公告本公司審計委員會、薪資報酬委員會及提名委員會之\r\n委員逝世解任",
+          "published_at": "2026-12-28T14:38:22+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "448467319a271ca6025e43b0",
+          "code": "2059",
+          "title": "公告本公司申請展延國內第四次無擔保轉換公司債募集期間",
+          "published_at": "2026-12-28T14:32:30+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e436229fd1f9a3f0211ceb44",
+          "code": "2059",
+          "title": "公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+          "published_at": "2026-12-28T14:32:12+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "713636199182cae9db6cd693",
+          "code": "2059",
+          "title": "公告本公司獨立董事逝世解任",
+          "published_at": "2026-12-21T14:32:12+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "7765",
@@ -2054,6 +2374,60 @@
       "events": []
     },
     {
+      "code": "3673",
+      "name": "TPK-KY",
+      "original_score": 66.01709401709401,
+      "message_score": 50.0,
+      "score": 64.41538461538461,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "3bea66fa756a353a572eac2d",
+          "code": "3673",
+          "title": "代重要子公司公告董事會決議盈餘分派",
+          "published_at": "2026-12-28T16:46:27+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "cfc62c384425a63d7b9cd37c",
+          "code": "3673",
+          "title": "子公司Optera TPK Holding Pte. Ltd.對\r\n子公司TPK Universal Solutions Limited\r\n美元4200萬之資金貸與案(符合第&#12752;項第二、三款)",
+          "published_at": "2026-12-28T16:44:52+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "3209",
       "name": "全科",
       "original_score": 66.0,
@@ -2299,47 +2673,6 @@
       ]
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "original_score": 64.62393162393163,
-      "message_score": 50.0,
-      "score": 63.16153846153846,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "713636199182cae9db6cd693",
-          "code": "2059",
-          "title": "公告本公司獨立董事逝世解任",
-          "published_at": "2026-12-21T14:32:12+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "6491",
       "name": "晶碩",
       "original_score": 64.58119658119658,
@@ -2453,33 +2786,6 @@
       "original_score": 64.34188034188035,
       "message_score": 50.0,
       "score": 62.90769230769232,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
-    },
-    {
-      "code": "3673",
-      "name": "TPK-KY",
-      "original_score": 64.01709401709401,
-      "message_score": 50.0,
-      "score": 62.61538461538461,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -2785,6 +3091,19 @@
       ],
       "events": [
         {
+          "id": "93fe0f37a16fafdffb0315be",
+          "code": "2330",
+          "title": "傳明年先進製程漲價　台積電：與客戶合作提供價值",
+          "published_at": "2026-12-29T10:24:58+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
           "id": "f349d7650443b8ee636a92d7",
           "code": "2330",
           "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
@@ -3026,60 +3345,6 @@
           "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
           "source": "中央通訊社・產經",
           "url": "https://www.cna.com.tw/news/afe/202612150167.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "b175ab27dd6cbc4894d67cab",
-          "code": "2330",
-          "title": "費半跌逾3%台積電ADR下挫　台股關注G20峰會觸及議題",
-          "published_at": "2026-12-15T08:02:59+08:00",
-          "first_seen_at": "2026-12-15T10:48:54.099048+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612150016.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "original_score": 62.63247863247863,
-      "message_score": 50.0,
-      "score": 61.36923076923077,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "7c900369370c456ea8ad1ea8",
-          "code": "2603",
-          "title": "長榮海運總經理吳光輝退休　林文貴明年2月接任",
-          "published_at": "2026-12-28T19:45:29+08:00",
-          "first_seen_at": "2026-12-29T01:18:09.673343+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612280277.aspx",
           "official": false,
           "category": "待查證",
           "direction": 0,
@@ -3491,6 +3756,138 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "original_score": 60.666666666666664,
+      "message_score": 50.0,
+      "score": 59.6,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "ca0bc686afda29e64a85dd9c",
+          "code": "2308",
+          "title": "本公司代子公司Delta Electronics (Thailand) Public Company Limited公告向非關係\r\n人取得供營業使用之設備",
+          "published_at": "2026-12-28T17:44:04+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "4fc7d0cb372176c952339a38",
+          "code": "2308",
+          "title": "本公司代子公司Delta International Holding Limited B.V.\r\n公告現金股利除息基準日",
+          "published_at": "2026-12-28T17:03:03+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "c8e99d534cfac1eebd3805d9",
+          "code": "2308",
+          "title": "本公司代子公司Delta International Holding Limited B.V.公告\r\n董事會決議發放股利",
+          "published_at": "2026-12-28T17:02:47+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "950064cca4423d6499a51b94",
+          "code": "2308",
+          "title": "本公司代子公司Delta International Holding Limited\r\nB.V.公告115年股東臨時會重要決議事項",
+          "published_at": "2026-12-28T17:02:31+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "5b6d74397a261a842fdaa9da",
+          "code": "2308",
+          "title": "本公司代子公司Delta International Holding Limited\r\nB.V.公告決議召集115年股東臨時會",
+          "published_at": "2026-12-28T17:02:13+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "a44ceaae4d4301c65a76645d",
+          "code": "2308",
+          "title": "本公司受邀參加法人說明會之相關資訊",
+          "published_at": "2026-12-22T16:37:58+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "19dda018527fff66577e0a9b",
+          "code": "2308",
+          "title": "本公司公告擬取得不動產使用權資產",
+          "published_at": "2026-12-16T16:07:54+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
+        },
+        {
+          "id": "65b30547e97e71a992e326ca",
+          "code": "2308",
+          "title": "本公司代子公司Delta America Ltd.公告擬取得土地及建物",
+          "published_at": "2026-12-15T18:40:06+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
+        }
+      ]
     },
     {
       "code": "3017",
@@ -4082,6 +4479,47 @@
       ]
     },
     {
+      "code": "6781",
+      "name": "AES-KY",
+      "original_score": 59.41880341880343,
+      "message_score": 50.0,
+      "score": 58.476923076923086,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "240bcc3a8f4ffa842461cb0a",
+          "code": "6781",
+          "title": "代重要子公司Trend Power Technology (Samoa) Co.,Ltd.\r\n公告董事會決議發放現金股利",
+          "published_at": "2026-12-28T18:21:58+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "2597",
       "name": "潤弘",
       "original_score": 59.358974358974365,
@@ -4194,6 +4632,88 @@
           "title": "本公司董事會通過對子公司\r\nWorld Gate Holdings Ltd.\r\n背書保證案",
           "published_at": "2026-12-23T16:06:50+08:00",
           "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "original_score": 58.98290598290598,
+      "message_score": 50.0,
+      "score": 58.08461538461538,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "ac3d69b8c6e8806aedfe6831",
+          "code": "3006",
+          "title": "代子公司晶湛投資（股）公司公告取得有價證券",
+          "published_at": "2026-12-28T16:47:57+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2606",
+      "name": "裕民",
+      "original_score": 58.78632478632479,
+      "message_score": 50.0,
+      "score": 57.907692307692315,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "71a4d8989d78d5af2c42192d",
+          "code": "2606",
+          "title": "代重要子公司裕民航運(新加坡)私人有限公司公告\r\n發放現金股利事宜",
+          "published_at": "2026-12-28T14:36:05+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -4340,11 +4860,11 @@
       ]
     },
     {
-      "code": "6781",
-      "name": "AES-KY",
-      "original_score": 58.41880341880343,
+      "code": "1229",
+      "name": "聯華",
+      "original_score": 58.24786324786326,
       "message_score": 50.0,
-      "score": 57.57692307692309,
+      "score": 57.423076923076934,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -4364,61 +4884,73 @@
           "points": 0.0
         }
       ],
-      "events": []
-    },
-    {
-      "code": "3006",
-      "name": "晶豪科",
-      "original_score": 57.98290598290598,
-      "message_score": 50.0,
-      "score": 57.184615384615384,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
+      "events": [
         {
-          "category": "訂單",
-          "points": 0.0
+          "id": "9770409d1a6cd10914f4584c",
+          "code": "1229",
+          "title": "代重要子公司神通電腦(股)公司公告決議參與神達控股股份有限公司現金增資案\r\n【補充公告】",
+          "published_at": "2026-12-28T17:29:22+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "category": "新聞話題",
-          "points": 0.0
+          "id": "c54bcd8a8be34eabcb748fc6",
+          "code": "1229",
+          "title": "本公司董事會決議參與神達控股股份有限公司現金增資案【補充公告】",
+          "published_at": "2026-12-28T17:29:01+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "category": "龍頭地位",
-          "points": 0.0
+          "id": "2f56a31a7c9b8283217ab1d6",
+          "code": "1229",
+          "title": "代重要子公司聯華置產(股)公司公告董事會決議\r\n不分派115年第3季股利",
+          "published_at": "2026-12-23T16:00:56+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "category": "專利技術",
-          "points": 0.0
+          "id": "e1b391dbd9c836809d3a23fb",
+          "code": "1229",
+          "title": "更正本公司115年11月資金貸與資訊",
+          "published_at": "2026-12-17T16:05:58+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "36108c91d65080f628019507",
+          "code": "1229",
+          "title": "本公司受邀參加國票證券舉辦之線上法人說明會",
+          "published_at": "2026-12-17T16:05:04+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         }
-      ],
-      "events": []
-    },
-    {
-      "code": "2606",
-      "name": "裕民",
-      "original_score": 57.78632478632479,
-      "message_score": 50.0,
-      "score": 57.00769230769231,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
+      ]
     },
     {
       "code": "3008",
@@ -4638,11 +5170,11 @@
       ]
     },
     {
-      "code": "1229",
-      "name": "聯華",
-      "original_score": 56.24786324786326,
+      "code": "2408",
+      "name": "南亞科",
+      "original_score": 56.43589743589744,
       "message_score": 50.0,
-      "score": 55.62307692307693,
+      "score": 55.792307692307695,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -4664,11 +5196,11 @@
       ],
       "events": [
         {
-          "id": "2f56a31a7c9b8283217ab1d6",
-          "code": "1229",
-          "title": "代重要子公司聯華置產(股)公司公告董事會決議\r\n不分派115年第3季股利",
-          "published_at": "2026-12-23T16:00:56+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "id": "95bfe758a10341d2de871fec",
+          "code": "2408",
+          "title": "公告本公司取得機器設備",
+          "published_at": "2026-12-22T17:23:29+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -4677,23 +5209,10 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "id": "e1b391dbd9c836809d3a23fb",
-          "code": "1229",
-          "title": "更正本公司115年11月資金貸與資訊",
-          "published_at": "2026-12-17T16:05:58+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "36108c91d65080f628019507",
-          "code": "1229",
-          "title": "本公司受邀參加國票證券舉辦之線上法人說明會",
-          "published_at": "2026-12-17T16:05:04+08:00",
+          "id": "6cba80a297d59ab9b982c37d",
+          "code": "2408",
+          "title": "公告本公司取得廠務設備",
+          "published_at": "2026-12-17T17:23:50+08:00",
           "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -4736,6 +5255,86 @@
           "title": "本公司與國防部簽訂飛機暨發動機之零附件購修合約",
           "published_at": "2026-12-24T15:28:56+08:00",
           "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "original_score": 55.88888888888889,
+      "message_score": 50.0,
+      "score": 55.300000000000004,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "9304bf4c9f331fb226e05efa",
+          "code": "2344",
+          "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
+          "published_at": "2026-12-28T08:23:01+08:00",
+          "first_seen_at": "2026-12-28T10:17:12.879935+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612280015.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "b5b72da920eefd206c47a87a",
+          "code": "2344",
+          "title": "本公司資通安全事故之說明",
+          "published_at": "2026-12-28T00:57:05+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "b72cfd424e17237b479f61e2",
+          "code": "2344",
+          "title": "本公司訂購機器設備公告。",
+          "published_at": "2026-12-22T15:48:40+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e64aaf926244837af2b6bdf6",
+          "code": "2344",
+          "title": "本公司取得有價證券",
+          "published_at": "2026-12-15T17:50:53+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -4894,127 +5493,6 @@
       "events": []
     },
     {
-      "code": "2308",
-      "name": "台達電",
-      "original_score": 55.666666666666664,
-      "message_score": 50.0,
-      "score": 55.1,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "a44ceaae4d4301c65a76645d",
-          "code": "2308",
-          "title": "本公司受邀參加法人說明會之相關資訊",
-          "published_at": "2026-12-22T16:37:58+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "19dda018527fff66577e0a9b",
-          "code": "2308",
-          "title": "本公司公告擬取得不動產使用權資產",
-          "published_at": "2026-12-16T16:07:54+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "含推測、否認或澄清語句，僅列入觀察"
-        },
-        {
-          "id": "65b30547e97e71a992e326ca",
-          "code": "2308",
-          "title": "本公司代子公司Delta America Ltd.公告擬取得土地及建物",
-          "published_at": "2026-12-15T18:40:06+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "含推測、否認或澄清語句，僅列入觀察"
-        }
-      ]
-    },
-    {
-      "code": "2408",
-      "name": "南亞科",
-      "original_score": 55.43589743589744,
-      "message_score": 50.0,
-      "score": 54.892307692307696,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "95bfe758a10341d2de871fec",
-          "code": "2408",
-          "title": "公告本公司取得機器設備",
-          "published_at": "2026-12-22T17:23:29+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "6cba80a297d59ab9b982c37d",
-          "code": "2408",
-          "title": "公告本公司取得廠務設備",
-          "published_at": "2026-12-17T17:23:50+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "8016",
       "name": "矽創",
       "original_score": 55.34188034188034,
@@ -5069,6 +5547,73 @@
       "events": []
     },
     {
+      "code": "4977",
+      "name": "眾達-KY",
+      "original_score": 55.008547008547005,
+      "message_score": 50.0,
+      "score": 54.5076923076923,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "cfeaac47f82315879582b860",
+          "code": "4977",
+          "title": "本公司受邀參加凱基證券舉辦之法人說明會。",
+          "published_at": "2026-12-28T13:32:56+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "fc2f81d366ab9eec51a629e2",
+          "code": "4977",
+          "title": "代子公司PCL (BVI), INC.公告新增資金貸與金額達\r\n「公開發行公司資金貸與及背書保證處理準則」第二\r\n十二條第一項第三款之公告標準。",
+          "published_at": "2026-12-22T17:49:23+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "01d7590a0ba6086c30e7fd77",
+          "code": "4977",
+          "title": "代重要孫公司眾達光通科技(蘇州)有限公司公告\r\n董事會決議發放114年現金股利。",
+          "published_at": "2026-12-16T10:32:22+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "6770",
       "name": "力積電",
       "original_score": 54.94017094017094,
@@ -5112,73 +5657,6 @@
           "code": "6770",
           "title": "公告本公司董事會決議通過參與投標事宜",
           "published_at": "2026-12-15T19:40:09+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "original_score": 54.88888888888889,
-      "message_score": 50.0,
-      "score": 54.400000000000006,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "9304bf4c9f331fb226e05efa",
-          "code": "2344",
-          "title": "華邦電資訊系統遭駭　資料是否外洩在調查評估中",
-          "published_at": "2026-12-28T08:23:01+08:00",
-          "first_seen_at": "2026-12-28T10:17:12.879935+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612280015.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "b72cfd424e17237b479f61e2",
-          "code": "2344",
-          "title": "本公司訂購機器設備公告。",
-          "published_at": "2026-12-22T15:48:40+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "e64aaf926244837af2b6bdf6",
-          "code": "2344",
-          "title": "本公司取得有價證券",
-          "published_at": "2026-12-15T17:50:53+08:00",
           "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -5325,60 +5803,6 @@
       "events": []
     },
     {
-      "code": "4977",
-      "name": "眾達-KY",
-      "original_score": 54.008547008547005,
-      "message_score": 50.0,
-      "score": 53.607692307692304,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "fc2f81d366ab9eec51a629e2",
-          "code": "4977",
-          "title": "代子公司PCL (BVI), INC.公告新增資金貸與金額達\r\n「公開發行公司資金貸與及背書保證處理準則」第二\r\n十二條第一項第三款之公告標準。",
-          "published_at": "2026-12-22T17:49:23+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "01d7590a0ba6086c30e7fd77",
-          "code": "4977",
-          "title": "代重要孫公司眾達光通科技(蘇州)有限公司公告\r\n董事會決議發放114年現金股利。",
-          "published_at": "2026-12-16T10:32:22+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2345",
       "name": "智邦",
       "original_score": 53.957264957264954,
@@ -5431,6 +5855,99 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "8422",
+      "name": "可寧衛*",
+      "original_score": 53.8034188034188,
+      "message_score": 50.0,
+      "score": 53.42307692307692,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "0f8291677beaf7b1e52643fb",
+          "code": "8422",
+          "title": "本公司受邀參加德信證券法&#12040;說明會",
+          "published_at": "2026-12-28T15:31:41+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "1f7fd8244391d51ecd4adddc",
+          "code": "8422",
+          "title": "代重要子公司大藤循環股份有限公司公告董事會決議通過\r\n營運轉型再生能源事業規劃案",
+          "published_at": "2026-12-17T16:16:56+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f8d997deac744736063a3930",
+          "code": "8422",
+          "title": "代重要子公司大寧股份有限公司公告解除\r\n新任董事競業禁止之限制",
+          "published_at": "2026-12-17T14:43:12+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "7f3e3ba5e2b3a62e721212b6",
+          "code": "8422",
+          "title": "代重要子公司大創綠能股份有限公司\r\n公告法人監察人改派代表人",
+          "published_at": "2026-12-17T14:30:08+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3e03fe28ca3703ef69d18598",
+          "code": "8422",
+          "title": "代重要子公司大寧股份有限公司\r\n公告董事會推選董事長",
+          "published_at": "2026-12-17T14:24:02+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "1215",
@@ -5568,6 +6085,60 @@
       "events": []
     },
     {
+      "code": "2368",
+      "name": "金像電",
+      "original_score": 53.17094017094018,
+      "message_score": 50.0,
+      "score": 52.85384615384616,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "88c02e888539b0466a0a5882",
+          "code": "2368",
+          "title": "代重要子公司Goldex Holding Limited公告\r\n董事會決議發放股利事宜",
+          "published_at": "2026-12-28T16:35:49+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "a782e2cf354814f8873e9dd4",
+          "code": "2368",
+          "title": "(更正資金來源)本公司董事會核准土地及資本支出預算案",
+          "published_at": "2026-12-15T17:38:59+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "7711",
       "name": "永擎",
       "original_score": 52.94871794871795,
@@ -5663,11 +6234,11 @@
       ]
     },
     {
-      "code": "8422",
-      "name": "可寧衛*",
-      "original_score": 52.8034188034188,
+      "code": "4919",
+      "name": "新唐",
+      "original_score": 52.82905982905982,
       "message_score": 50.0,
-      "score": 52.52307692307692,
+      "score": 52.54615384615384,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -5689,50 +6260,11 @@
       ],
       "events": [
         {
-          "id": "1f7fd8244391d51ecd4adddc",
-          "code": "8422",
-          "title": "代重要子公司大藤循環股份有限公司公告董事會決議通過\r\n營運轉型再生能源事業規劃案",
-          "published_at": "2026-12-17T16:16:56+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "f8d997deac744736063a3930",
-          "code": "8422",
-          "title": "代重要子公司大寧股份有限公司公告解除\r\n新任董事競業禁止之限制",
-          "published_at": "2026-12-17T14:43:12+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "7f3e3ba5e2b3a62e721212b6",
-          "code": "8422",
-          "title": "代重要子公司大創綠能股份有限公司\r\n公告法人監察人改派代表人",
-          "published_at": "2026-12-17T14:30:08+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "3e03fe28ca3703ef69d18598",
-          "code": "8422",
-          "title": "代重要子公司大寧股份有限公司\r\n公告董事會推選董事長",
-          "published_at": "2026-12-17T14:24:02+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "id": "3c891e54f95da1baef64ba5e",
+          "code": "4919",
+          "title": "(補充公告)本公司115年現金增資之每股發行價格、\r\n委託代收股款銀行及存儲專戶銀行。",
+          "published_at": "2026-12-28T15:17:16+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -5971,47 +6503,6 @@
       ]
     },
     {
-      "code": "2368",
-      "name": "金像電",
-      "original_score": 52.17094017094018,
-      "message_score": 50.0,
-      "score": 51.95384615384616,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "a782e2cf354814f8873e9dd4",
-          "code": "2368",
-          "title": "(更正資金來源)本公司董事會核准土地及資本支出預算案",
-          "published_at": "2026-12-15T17:38:59+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2383",
       "name": "台光電",
       "original_score": 52.085470085470085,
@@ -6118,33 +6609,6 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         }
       ]
-    },
-    {
-      "code": "4919",
-      "name": "新唐",
-      "original_score": 51.82905982905982,
-      "message_score": 50.0,
-      "score": 51.646153846153844,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
     },
     {
       "code": "9945",
@@ -6434,6 +6898,73 @@
           "title": "本公司受邀參加群益金鼎證券舉辦之法人說明會",
           "published_at": "2026-12-24T13:44:00+08:00",
           "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "original_score": 50.760683760683754,
+      "message_score": 50.0,
+      "score": 50.68461538461538,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "dc3a815ea5455b910b3deb79",
+          "code": "3711",
+          "title": "代子公司日月光半導體製造(股)公司公告\r\n向拓和工程股份有限公司取得供營業用之廠務工程",
+          "published_at": "2026-12-23T17:46:45+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "5c07ae83e474fcd0a29272b7",
+          "code": "3711",
+          "title": "代子公司Siliconware Precision Malaysia Sdn. Bhd.\r\n公告取得廠務工程",
+          "published_at": "2026-12-15T17:36:50+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "b39c6b0e1e5f17dde71c81f1",
+          "code": "3711",
+          "title": "代子公司矽品精密工業(股)公司公告取得廠務工程",
+          "published_at": "2026-12-15T17:36:31+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -6984,73 +7515,6 @@
       "events": []
     },
     {
-      "code": "3711",
-      "name": "日月光投控",
-      "original_score": 49.760683760683754,
-      "message_score": 50.0,
-      "score": 49.78461538461538,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "dc3a815ea5455b910b3deb79",
-          "code": "3711",
-          "title": "代子公司日月光半導體製造(股)公司公告\r\n向拓和工程股份有限公司取得供營業用之廠務工程",
-          "published_at": "2026-12-23T17:46:45+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "5c07ae83e474fcd0a29272b7",
-          "code": "3711",
-          "title": "代子公司Siliconware Precision Malaysia Sdn. Bhd.\r\n公告取得廠務工程",
-          "published_at": "2026-12-15T17:36:50+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "b39c6b0e1e5f17dde71c81f1",
-          "code": "3711",
-          "title": "代子公司矽品精密工業(股)公司公告取得廠務工程",
-          "published_at": "2026-12-15T17:36:31+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "3665",
       "name": "貿聯-KY",
       "original_score": 49.547008547008545,
@@ -7430,6 +7894,86 @@
       "events": []
     },
     {
+      "code": "3045",
+      "name": "台灣大",
+      "original_score": 48.572649572649574,
+      "message_score": 50.0,
+      "score": 48.715384615384615,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "f45dd94e8b8d21cc732818f7",
+          "code": "3045",
+          "title": "代子公司台信電訊(股)公司公告處分台灣大哥大股份有限公司股份\r\n(補充115/3/13公告)",
+          "published_at": "2026-12-28T17:49:21+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "fb53b42630d8fe825d6fca9c",
+          "code": "3045",
+          "title": "代子公司台灣固網(股)公司公告董事決議處分台灣大哥大股份有限公司股份案",
+          "published_at": "2026-12-28T17:48:55+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "c81568ecef6ee4d6b9763886",
+          "code": "3045",
+          "title": "本公司董事會決議參與富邦智能運算股份有限公司現金增資",
+          "published_at": "2026-12-28T17:48:23+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e1d8914c23972d1a2b38a340",
+          "code": "3045",
+          "title": "說明經濟日報相關報導",
+          "published_at": "2026-12-28T11:29:08+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "2337",
       "name": "旺宏",
       "original_score": 48.41025641025641,
@@ -7509,6 +8053,86 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "7788",
+      "name": "松川精密",
+      "original_score": 48.22222222222223,
+      "message_score": 50.0,
+      "score": 48.400000000000006,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "39296675da69f7893a8d771b",
+          "code": "7788",
+          "title": "代重要子公司頤盛投資股份有限公司公告會計主管異動",
+          "published_at": "2026-12-28T16:54:15+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "8af5bdfe5df763b8d233997c",
+          "code": "7788",
+          "title": "代重要子公司台興電子企業股份有限公司公告\r\n副總經理異動",
+          "published_at": "2026-12-28T16:48:49+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "2e76eaf134c1ae5bb5aed312",
+          "code": "7788",
+          "title": "公告本公司董事會通過副總經理任命案",
+          "published_at": "2026-12-21T16:01:25+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "5d9cfcb20f2da17aa4bebde6",
+          "code": "7788",
+          "title": "代重要子公司台興電子企業股份有限公司公告\r\n董事會(代行股東會職權)重要決議事項",
+          "published_at": "2026-12-17T17:10:45+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "1536",
@@ -7687,6 +8311,47 @@
       ]
     },
     {
+      "code": "2233",
+      "name": "宇隆",
+      "original_score": 47.36752136752136,
+      "message_score": 50.0,
+      "score": 47.630769230769225,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "0499a0d6e9303fe0a675aa5c",
+          "code": "2233",
+          "title": "公告本公司法人董事改派代表人",
+          "published_at": "2026-12-28T16:50:41+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "8046",
       "name": "南電",
       "original_score": 47.162393162393165,
@@ -7714,11 +8379,11 @@
       "events": []
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "original_score": 46.96581196581197,
+      "code": "5284",
+      "name": "jpp-KY",
+      "original_score": 47.15384615384615,
       "message_score": 50.0,
-      "score": 47.269230769230774,
+      "score": 47.43846153846154,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -7740,11 +8405,11 @@
       ],
       "events": [
         {
-          "id": "e0ee54196c1dc1d524b24125",
-          "code": "3037",
-          "title": "(補充115/10/13公告)本公司收到桃園市政府勞動檢查處\r\n准予復工通知函",
-          "published_at": "2026-12-27T21:13:44+08:00",
-          "first_seen_at": "2026-12-28T10:17:12.879935+08:00",
+          "id": "61364f5e978cb00b8a3268af",
+          "code": "5284",
+          "title": "代重要子公司泰國經寶精密股份有限公司公告\r\n董事會決議期中股利分派之除息基準日",
+          "published_at": "2026-12-28T17:39:59+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -7753,76 +8418,65 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "id": "a48406ef0a83312f0eb1fd59",
-          "code": "3037",
-          "title": "更正本公司115/12/22庫藏股買回達一定標準申報",
-          "published_at": "2026-12-22T17:38:22+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "id": "7d990fb25cc0e546848dfc74",
+          "code": "5284",
+          "title": "代重要子公司泰國經寶精密股份有限公司公告\r\n董事會決議期中股利分派案",
+          "published_at": "2026-12-28T17:38:38+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
           "category": "待查證",
           "direction": 0,
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "6515",
+      "name": "穎崴",
+      "original_score": 47.02564102564102,
+      "message_score": 50.0,
+      "score": 47.32307692307692,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
         },
         {
-          "id": "3c6a12aedcbf5cddf42ebaba",
-          "code": "3037",
-          "title": "更正本公司115/12/16庫藏股買回達一定標準申報",
-          "published_at": "2026-12-22T17:38:05+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "35cf8dd1db5cd941ef528a9d",
+          "code": "6515",
+          "title": "澄清媒體報導",
+          "published_at": "2026-12-28T11:02:55+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
           "category": "待查證",
           "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
         },
         {
-          "id": "2f1a0b3296e77588deef427c",
-          "code": "3037",
-          "title": "更正本公司115/12/11庫藏股買回達一定標準申報",
-          "published_at": "2026-12-22T17:37:48+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "29a1fb0d40dc101c656664e6",
-          "code": "3037",
-          "title": "公告本公司第九次買回公司股份期間屆滿及執行情形",
-          "published_at": "2026-12-22T16:06:43+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "08dff04a78c0a1deeee5ebdd",
-          "code": "3037",
-          "title": "本公司取得廠務工程之相關資料",
-          "published_at": "2026-12-17T15:21:52+08:00",
+          "id": "64e660544019f398b5d8cd78",
+          "code": "6515",
+          "title": "公告本公司受高雄市政府工務局裁罰事宜",
+          "published_at": "2026-12-17T18:06:04+08:00",
           "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "f170c9689903825e1a1ca276",
-          "code": "3037",
-          "title": "本公司取得機器設備之相關資料",
-          "published_at": "2026-12-15T17:01:40+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -8036,60 +8690,6 @@
       "events": []
     },
     {
-      "code": "7788",
-      "name": "松川精密",
-      "original_score": 46.22222222222223,
-      "message_score": 50.0,
-      "score": 46.60000000000001,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "2e76eaf134c1ae5bb5aed312",
-          "code": "7788",
-          "title": "公告本公司董事會通過副總經理任命案",
-          "published_at": "2026-12-21T16:01:25+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "5d9cfcb20f2da17aa4bebde6",
-          "code": "7788",
-          "title": "代重要子公司台興電子企業股份有限公司公告\r\n董事會(代行股東會職權)重要決議事項",
-          "published_at": "2026-12-17T17:10:45+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2449",
       "name": "京元電子",
       "original_score": 46.1965811965812,
@@ -8196,6 +8796,73 @@
       ]
     },
     {
+      "code": "2327",
+      "name": "國巨*",
+      "original_score": 46.17948717948718,
+      "message_score": 50.0,
+      "score": 46.56153846153847,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "16ec80b22b86ad0815a4471c",
+          "code": "2327",
+          "title": "代子公司國益控股(蓋曼)有限公司公告\r\n董事會決議盈餘分配",
+          "published_at": "2026-12-28T14:11:59+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3df67eac5f98f9a5ee18862f",
+          "code": "2327",
+          "title": "代子公司PULSE ELECTRONICS (SINGAPORE) PTE LTD\r\n依資金貸與及背書保證處理準則第22條第1項第3款公告",
+          "published_at": "2026-12-24T15:49:09+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3454fe1ca0c1131441920a0f",
+          "code": "2327",
+          "title": "本公司網路資安事件說明",
+          "published_at": "2026-12-22T06:20:14+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "2492",
       "name": "華新科",
       "original_score": 46.15384615384615,
@@ -8264,11 +8931,11 @@
       "events": []
     },
     {
-      "code": "6515",
-      "name": "穎崴",
-      "original_score": 46.02564102564102,
+      "code": "3037",
+      "name": "欣興",
+      "original_score": 45.96581196581197,
       "message_score": 50.0,
-      "score": 46.42307692307692,
+      "score": 46.369230769230775,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -8290,11 +8957,89 @@
       ],
       "events": [
         {
-          "id": "64e660544019f398b5d8cd78",
-          "code": "6515",
-          "title": "公告本公司受高雄市政府工務局裁罰事宜",
-          "published_at": "2026-12-17T18:06:04+08:00",
+          "id": "e0ee54196c1dc1d524b24125",
+          "code": "3037",
+          "title": "(補充115/10/13公告)本公司收到桃園市政府勞動檢查處\r\n准予復工通知函",
+          "published_at": "2026-12-27T21:13:44+08:00",
+          "first_seen_at": "2026-12-28T10:17:12.879935+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "a48406ef0a83312f0eb1fd59",
+          "code": "3037",
+          "title": "更正本公司115/12/22庫藏股買回達一定標準申報",
+          "published_at": "2026-12-22T17:38:22+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3c6a12aedcbf5cddf42ebaba",
+          "code": "3037",
+          "title": "更正本公司115/12/16庫藏股買回達一定標準申報",
+          "published_at": "2026-12-22T17:38:05+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "2f1a0b3296e77588deef427c",
+          "code": "3037",
+          "title": "更正本公司115/12/11庫藏股買回達一定標準申報",
+          "published_at": "2026-12-22T17:37:48+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "29a1fb0d40dc101c656664e6",
+          "code": "3037",
+          "title": "公告本公司第九次買回公司股份期間屆滿及執行情形",
+          "published_at": "2026-12-22T16:06:43+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "08dff04a78c0a1deeee5ebdd",
+          "code": "3037",
+          "title": "本公司取得廠務工程之相關資料",
+          "published_at": "2026-12-17T15:21:52+08:00",
           "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f170c9689903825e1a1ca276",
+          "code": "3037",
+          "title": "本公司取得機器設備之相關資料",
+          "published_at": "2026-12-15T17:01:40+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -8481,11 +9226,11 @@
       "events": []
     },
     {
-      "code": "2327",
-      "name": "國巨*",
-      "original_score": 45.17948717948718,
+      "code": "2412",
+      "name": "中華電",
+      "original_score": 45.22222222222223,
       "message_score": 50.0,
-      "score": 45.66153846153846,
+      "score": 45.70000000000001,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -8507,10 +9252,49 @@
       ],
       "events": [
         {
-          "id": "3df67eac5f98f9a5ee18862f",
-          "code": "2327",
-          "title": "代子公司PULSE ELECTRONICS (SINGAPORE) PTE LTD\r\n依資金貸與及背書保證處理準則第22條第1項第3款公告",
-          "published_at": "2026-12-24T15:49:09+08:00",
+          "id": "39edf555a1021c7454dec879",
+          "code": "2412",
+          "title": "更正115年11月資金貸與資訊揭露明細表",
+          "published_at": "2026-12-28T15:58:05+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e2d88c999094c7cbe39daa92",
+          "code": "2412",
+          "title": "代子公司中華系統整合(股)公司公告向中華電信(股)公司取得使用權資產",
+          "published_at": "2026-12-28T15:57:20+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "04d033e86f6ab6fab68352fd",
+          "code": "2412",
+          "title": "本公司將召開線上法說會說明115年第4季營運成果",
+          "published_at": "2026-12-28T15:02:14+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "67f22b078060c94949b5a7af",
+          "code": "2412",
+          "title": "代子公司中華投資(股)公司公告向中華電信(股)公司取得使用權資產",
+          "published_at": "2026-12-24T17:15:57+08:00",
           "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -8520,11 +9304,76 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "id": "3454fe1ca0c1131441920a0f",
-          "code": "2327",
-          "title": "本公司網路資安事件說明",
-          "published_at": "2026-12-22T06:20:14+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "id": "7fd9b62a4f15dedab8f8d764",
+          "code": "2412",
+          "title": "中華電每名員工將發3萬元激勵金　歷年新高",
+          "published_at": "2026-12-23T22:46:38+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612230363.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "87547a817514624560ca4ee1",
+          "code": "2412",
+          "title": "董事會通過重要人事案",
+          "published_at": "2026-12-23T15:45:57+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "acb8a858961b5ed386efdf24",
+          "code": "2412",
+          "title": "代子公司智趣王數位科技(股)公司公告向中華電信(股)公司\r\n取得使用權資產",
+          "published_at": "2026-12-23T15:18:42+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "4a891c4f7a032c2474860e76",
+          "code": "2412",
+          "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司處分使用權資產",
+          "published_at": "2026-12-16T13:51:46+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "700c03dda81c52fa353c5fc2",
+          "code": "2412",
+          "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司取得使用權資產",
+          "published_at": "2026-12-16T13:50:48+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "d9c40cb63454be8c01acb4a9",
+          "code": "2412",
+          "title": "代子公司光世代建設開發(股)公司公告向中華電信(股)\r\n公司取得使用權資產",
+          "published_at": "2026-12-16T13:49:12+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -8533,33 +9382,6 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         }
       ]
-    },
-    {
-      "code": "5284",
-      "name": "jpp-KY",
-      "original_score": 45.15384615384615,
-      "message_score": 50.0,
-      "score": 45.63846153846154,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
     },
     {
       "code": "6834",
@@ -8752,33 +9574,6 @@
       ]
     },
     {
-      "code": "3045",
-      "name": "台灣大",
-      "original_score": 44.572649572649574,
-      "message_score": 50.0,
-      "score": 45.11538461538462,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
-    },
-    {
       "code": "6957",
       "name": "裕慶-KY",
       "original_score": 44.52991452991453,
@@ -8870,33 +9665,6 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         }
       ]
-    },
-    {
-      "code": "2233",
-      "name": "宇隆",
-      "original_score": 44.36752136752136,
-      "message_score": 50.0,
-      "score": 44.93076923076923,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
     },
     {
       "code": "4566",
@@ -9383,6 +10151,86 @@
       "events": []
     },
     {
+      "code": "2305",
+      "name": "全友",
+      "original_score": 42.794871794871796,
+      "message_score": 50.0,
+      "score": 43.51538461538462,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "cb70e5d7c08fbe8bfd2d75c2",
+          "code": "2305",
+          "title": "代重要子公司上海中晶科技有限公司公告改派監事",
+          "published_at": "2026-12-28T13:59:45+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "ff1d862efddcab9a4cf77ac8",
+          "code": "2305",
+          "title": "代重要子公司上海嘉慧光電子技術有限公司公告法人股東\r\n改派董事案",
+          "published_at": "2026-12-28T13:59:07+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "06af5beff1924f35134fb065",
+          "code": "2305",
+          "title": "代重要子公司全友電腦科技(吳江)有限公司公告董事會\r\n通過總經理委任案",
+          "published_at": "2026-12-28T13:58:12+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "c53d2da4f7c0560325b254e9",
+          "code": "2305",
+          "title": "公告本公司召開法人說明會相關資訊",
+          "published_at": "2026-12-22T14:39:30+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "4585",
       "name": "達明",
       "original_score": 42.7008547008547,
@@ -9517,11 +10365,11 @@
       "events": []
     },
     {
-      "code": "2412",
-      "name": "中華電",
-      "original_score": 42.22222222222222,
+      "code": "2351",
+      "name": "順德",
+      "original_score": 42.26495726495727,
       "message_score": 50.0,
-      "score": 43.0,
+      "score": 43.03846153846154,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -9543,95 +10391,17 @@
       ],
       "events": [
         {
-          "id": "67f22b078060c94949b5a7af",
-          "code": "2412",
-          "title": "代子公司中華投資(股)公司公告向中華電信(股)公司取得使用權資產",
-          "published_at": "2026-12-24T17:15:57+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "id": "81216f6f56bf967c6e3d148c",
+          "code": "2351",
+          "title": "澄清12/25經濟日報對本公司之新聞報導",
+          "published_at": "2026-12-28T11:04:53+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
           "category": "待查證",
           "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "7fd9b62a4f15dedab8f8d764",
-          "code": "2412",
-          "title": "中華電每名員工將發3萬元激勵金　歷年新高",
-          "published_at": "2026-12-23T22:46:38+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612230363.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "87547a817514624560ca4ee1",
-          "code": "2412",
-          "title": "董事會通過重要人事案",
-          "published_at": "2026-12-23T15:45:57+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "acb8a858961b5ed386efdf24",
-          "code": "2412",
-          "title": "代子公司智趣王數位科技(股)公司公告向中華電信(股)公司\r\n取得使用權資產",
-          "published_at": "2026-12-23T15:18:42+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "4a891c4f7a032c2474860e76",
-          "code": "2412",
-          "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司處分使用權資產",
-          "published_at": "2026-12-16T13:51:46+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "700c03dda81c52fa353c5fc2",
-          "code": "2412",
-          "title": "代子公司宏華國際(股)公司公告向中華電信(股)公司取得使用權資產",
-          "published_at": "2026-12-16T13:50:48+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "d9c40cb63454be8c01acb4a9",
-          "code": "2412",
-          "title": "代子公司光世代建設開發(股)公司公告向中華電信(股)\r\n公司取得使用權資產",
-          "published_at": "2026-12-16T13:49:12+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
         }
       ]
     },
@@ -9663,6 +10433,73 @@
       "events": []
     },
     {
+      "code": "2474",
+      "name": "可成",
+      "original_score": 42.05982905982906,
+      "message_score": 50.0,
+      "score": 42.853846153846156,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "b54097393a3903bcabe3e6f0",
+          "code": "2474",
+          "title": "公告本公司買回股份金額達新台幣三億元以上",
+          "published_at": "2026-12-28T17:11:01+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "7e68e232b55671dd68ed0cc8",
+          "code": "2474",
+          "title": "本公司董事會通過自集中交易市場買回公司股份",
+          "published_at": "2026-12-23T18:35:36+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "2a1bf4abb26b4209e1240f76",
+          "code": "2474",
+          "title": "本公司董事會決議註銷買回股份辦理減資事宜",
+          "published_at": "2026-12-23T18:16:29+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "9105",
       "name": "泰金寶-DR",
       "original_score": 41.94017094017094,
@@ -9688,6 +10525,138 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "original_score": 41.90598290598291,
+      "message_score": 50.0,
+      "score": 42.71538461538462,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "bba82bce390b76185b5e5c0e",
+          "code": "2882",
+          "title": "代子公司國泰世華銀行公告向霖園公寓大廈管理維護股份有限公司取得使用權資產1筆",
+          "published_at": "2026-12-28T17:08:01+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "87581baa5b99fae1407c41db",
+          "code": "2882",
+          "title": "從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐",
+          "published_at": "2026-12-25T08:37:07+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "db12069a68eb6f48d5c7c54b",
+          "code": "2882",
+          "title": "視AI算力為新能源　國泰金聯手OpenAI搶攻法金商機",
+          "published_at": "2026-12-25T08:37:05+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612250015.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "06f9808e9423990cec7c8105",
+          "code": "2882",
+          "title": "代子公司國泰投信公告取得非簽證會計師出具\r\n內部控制制度專案審查報告",
+          "published_at": "2026-12-23T17:58:21+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "760f2fe42f7d6f670290832e",
+          "code": "2882",
+          "title": "代子公司國泰綜合證券公告向國泰世華商業銀行(股)公司\r\n變更使用權資產(提前終止停車位租約)",
+          "published_at": "2026-12-22T17:02:52+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e7ff8f0a093ecae4d6e4baf2",
+          "code": "2882",
+          "title": "代子公司國泰世華銀行公告網路服務疑似遭受駭客攻擊",
+          "published_at": "2026-12-21T06:50:08+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "4375a2a9ca43a7293e5dcf8d",
+          "code": "2882",
+          "title": "代子公司國泰世華商業銀行公告授信資產之轉讓",
+          "published_at": "2026-12-15T17:29:42+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "da9aefd20b1d2689259996cc",
+          "code": "2882",
+          "title": "國泰金上修台灣經濟成長率預測值至13.1%　估央行17日可能升息半碼",
+          "published_at": "2026-12-15T16:35:00+08:00",
+          "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "2377",
@@ -9749,33 +10718,6 @@
       "original_score": 41.38461538461539,
       "message_score": 50.0,
       "score": 42.24615384615385,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
-    },
-    {
-      "code": "2351",
-      "name": "順德",
-      "original_score": 41.26495726495727,
-      "message_score": 50.0,
-      "score": 42.13846153846154,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -9906,60 +10848,6 @@
       ]
     },
     {
-      "code": "2474",
-      "name": "可成",
-      "original_score": 41.05982905982906,
-      "message_score": 50.0,
-      "score": 41.95384615384616,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "7e68e232b55671dd68ed0cc8",
-          "code": "2474",
-          "title": "本公司董事會通過自集中交易市場買回公司股份",
-          "published_at": "2026-12-23T18:35:36+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "2a1bf4abb26b4209e1240f76",
-          "code": "2474",
-          "title": "本公司董事會決議註銷買回股份辦理減資事宜",
-          "published_at": "2026-12-23T18:16:29+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2542",
       "name": "興富發",
       "original_score": 40.92307692307693,
@@ -9994,125 +10882,6 @@
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2882",
-      "name": "國泰金",
-      "original_score": 40.90598290598291,
-      "message_score": 50.0,
-      "score": 41.81538461538462,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "87581baa5b99fae1407c41db",
-          "code": "2882",
-          "title": "從工作痛點找解方　國泰金辦集團首屆AI黑客松吸185隊競逐",
-          "published_at": "2026-12-25T08:37:07+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612250016.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "db12069a68eb6f48d5c7c54b",
-          "code": "2882",
-          "title": "視AI算力為新能源　國泰金聯手OpenAI搶攻法金商機",
-          "published_at": "2026-12-25T08:37:05+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612250015.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "06f9808e9423990cec7c8105",
-          "code": "2882",
-          "title": "代子公司國泰投信公告取得非簽證會計師出具\r\n內部控制制度專案審查報告",
-          "published_at": "2026-12-23T17:58:21+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "760f2fe42f7d6f670290832e",
-          "code": "2882",
-          "title": "代子公司國泰綜合證券公告向國泰世華商業銀行(股)公司\r\n變更使用權資產(提前終止停車位租約)",
-          "published_at": "2026-12-22T17:02:52+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "e7ff8f0a093ecae4d6e4baf2",
-          "code": "2882",
-          "title": "代子公司國泰世華銀行公告網路服務疑似遭受駭客攻擊",
-          "published_at": "2026-12-21T06:50:08+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "4375a2a9ca43a7293e5dcf8d",
-          "code": "2882",
-          "title": "代子公司國泰世華商業銀行公告授信資產之轉讓",
-          "published_at": "2026-12-15T17:29:42+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "da9aefd20b1d2689259996cc",
-          "code": "2882",
-          "title": "國泰金上修台灣經濟成長率預測值至13.1%　估央行17日可能升息半碼",
-          "published_at": "2026-12-15T16:35:00+08:00",
-          "first_seen_at": "2026-12-16T00:07:21.830487+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612150210.aspx",
-          "official": false,
           "category": "待查證",
           "direction": 0,
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
@@ -10215,6 +10984,138 @@
       "events": []
     },
     {
+      "code": "2439",
+      "name": "美律",
+      "original_score": 40.666666666666664,
+      "message_score": 50.0,
+      "score": 41.6,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "68760a8155608cfc7ad52b62",
+          "code": "2439",
+          "title": "代重要子公司DANNY DYNAMICS LIMITED\r\n公告股東臨時會重要決議事項",
+          "published_at": "2026-12-28T15:56:55+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "db4964463f9f718a5e3b5bf9",
+          "code": "2439",
+          "title": "代重要子公司DANNY DYNAMICS LIMITED公告\r\n召開股東臨時會事宜",
+          "published_at": "2026-12-28T15:56:27+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "152516c3607733edf3bd7444",
+          "code": "2439",
+          "title": "代重要子公司DANNY DYNAMICS LIMITED公告董事會決議盈\r\n餘分配案",
+          "published_at": "2026-12-28T15:55:54+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "a33890d1d549bd52a6441e1e",
+          "code": "2439",
+          "title": "代重要子公司美特科技(香港)有限公司公告董事會決議盈\r\n餘分配案",
+          "published_at": "2026-12-23T18:19:47+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "46ae11b06102246d8508b9a8",
+          "code": "2439",
+          "title": "本公司董事會決議通過與致伸科技股份有限公司進行股份交換案",
+          "published_at": "2026-12-15T19:53:23+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "aecb895af199f8c9b26c7b9e",
+          "code": "2439",
+          "title": "公告本公司董事會決議與致伸科技股份有限公司進行股份\r\n交換案之重大訊息說明記者會",
+          "published_at": "2026-12-15T19:52:36+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "4e933e07741f21289bdfa0d0",
+          "code": "2439",
+          "title": "本公司董事會決議通過辦理增資發行新股作為受讓\r\n致伸科技股份有限公司增資發行新股之對價",
+          "published_at": "2026-12-15T19:51:43+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "22ea99573f4456d330029922",
+          "code": "2439",
+          "title": "公告本公司董事會通過116年度對財團法人台灣閱讀文化\r\n基金會捐贈",
+          "published_at": "2026-12-15T19:50:44+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "3406",
       "name": "玉晶光",
       "original_score": 40.324786324786324,
@@ -10267,6 +11168,112 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂",
+      "original_score": 40.145299145299155,
+      "message_score": 50.0,
+      "score": 41.13076923076924,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "b88932b4be1bbf1abdcc4045",
+          "code": "3026",
+          "title": "禾伸堂現增訂價每股235元折價24.5%　擬籌資16.45億",
+          "published_at": "2026-12-28T20:27:56+08:00",
+          "first_seen_at": "2026-12-29T01:18:09.673343+08:00",
+          "source": "中央通訊社・產經",
+          "url": "https://www.cna.com.tw/news/afe/202612280290.aspx",
+          "official": false,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "含推測、否認或澄清語句，僅列入觀察"
+        },
+        {
+          "id": "cc46285772b7ce2898875d88",
+          "code": "3026",
+          "title": "本公司訂定115年現金增資認股基準日等相關事宜(補充公告\r\n每股發行價格)",
+          "published_at": "2026-12-28T14:30:55+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "055f9926a5afe102cee00d95",
+          "code": "3026",
+          "title": "更正本公司訂定115年現金增資認股基準日等相關事宜",
+          "published_at": "2026-12-17T15:42:54+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "8ec2d44316179f36494ff5e6",
+          "code": "3026",
+          "title": "本公司訂定115年現金增資認股基準日等相關事宜",
+          "published_at": "2026-12-17T14:33:28+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "9356342cbfcbd3e468c0eb36",
+          "code": "3026",
+          "title": "本公司董事會決議設置永續長",
+          "published_at": "2026-12-16T16:32:29+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "d7aa463a7ad2784e9db8b3a6",
+          "code": "3026",
+          "title": "本公司董事會決議設置永續發展委員會暨委任第一屆永續發展\r\n委員會委員",
+          "published_at": "2026-12-16T16:31:56+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "1514",
@@ -10377,47 +11384,6 @@
       "events": []
     },
     {
-      "code": "2305",
-      "name": "全友",
-      "original_score": 39.794871794871796,
-      "message_score": 50.0,
-      "score": 40.815384615384616,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "c53d2da4f7c0560325b254e9",
-          "code": "2305",
-          "title": "公告本公司召開法人說明會相關資訊",
-          "published_at": "2026-12-22T14:39:30+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "6412",
       "name": "群電",
       "original_score": 39.623931623931625,
@@ -10524,99 +11490,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "code": "3026",
-      "name": "禾伸堂",
-      "original_score": 39.145299145299155,
-      "message_score": 50.0,
-      "score": 40.23076923076924,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "b88932b4be1bbf1abdcc4045",
-          "code": "3026",
-          "title": "禾伸堂現增訂價每股235元折價24.5%　擬籌資16.45億",
-          "published_at": "2026-12-28T20:27:56+08:00",
-          "first_seen_at": "2026-12-29T01:18:09.673343+08:00",
-          "source": "中央通訊社・產經",
-          "url": "https://www.cna.com.tw/news/afe/202612280290.aspx",
-          "official": false,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "含推測、否認或澄清語句，僅列入觀察"
-        },
-        {
-          "id": "055f9926a5afe102cee00d95",
-          "code": "3026",
-          "title": "更正本公司訂定115年現金增資認股基準日等相關事宜",
-          "published_at": "2026-12-17T15:42:54+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "8ec2d44316179f36494ff5e6",
-          "code": "3026",
-          "title": "本公司訂定115年現金增資認股基準日等相關事宜",
-          "published_at": "2026-12-17T14:33:28+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "9356342cbfcbd3e468c0eb36",
-          "code": "3026",
-          "title": "本公司董事會決議設置永續長",
-          "published_at": "2026-12-16T16:32:29+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "d7aa463a7ad2784e9db8b3a6",
-          "code": "3026",
-          "title": "本公司董事會決議設置永續發展委員會暨委任第一屆永續發展\r\n委員會委員",
-          "published_at": "2026-12-16T16:31:56+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
     },
     {
       "code": "6282",
@@ -10808,6 +11681,86 @@
       "events": []
     },
     {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "original_score": 38.41025641025641,
+      "message_score": 50.0,
+      "score": 39.56923076923077,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "d7f482492db20bb734b5ca3f",
+          "code": "4958",
+          "title": "代子公司禮鼎半導體科技(深圳)股份有限公司公告取得機器設備",
+          "published_at": "2026-12-28T18:38:50+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "0bc09605089bd0ef1e8a5251",
+          "code": "4958",
+          "title": "代子公司禮鼎半導體科技秦皇島有限公司公告資金貸與額度案",
+          "published_at": "2026-12-24T18:21:48+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f5302c8a06cc76a3fc6e5b35",
+          "code": "4958",
+          "title": "代子公司慶鼎精密電子(淮安)有限公司公告取得機器設備",
+          "published_at": "2026-12-21T17:59:16+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "57918e23b96bfb9f99f1baaa",
+          "code": "4958",
+          "title": "係因本公司有價證券於集中交易市場達公布注意交易資訊標準，\r\n故公布相關財務業務等重大訊息，以利投資人區別瞭解",
+          "published_at": "2026-12-16T15:35:16+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "1605",
       "name": "華新",
       "original_score": 38.34188034188035,
@@ -10997,99 +11950,6 @@
       ]
     },
     {
-      "code": "2439",
-      "name": "美律",
-      "original_score": 37.666666666666664,
-      "message_score": 50.0,
-      "score": 38.9,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "a33890d1d549bd52a6441e1e",
-          "code": "2439",
-          "title": "代重要子公司美特科技(香港)有限公司公告董事會決議盈\r\n餘分配案",
-          "published_at": "2026-12-23T18:19:47+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "46ae11b06102246d8508b9a8",
-          "code": "2439",
-          "title": "本公司董事會決議通過與致伸科技股份有限公司進行股份交換案",
-          "published_at": "2026-12-15T19:53:23+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "aecb895af199f8c9b26c7b9e",
-          "code": "2439",
-          "title": "公告本公司董事會決議與致伸科技股份有限公司進行股份\r\n交換案之重大訊息說明記者會",
-          "published_at": "2026-12-15T19:52:36+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "4e933e07741f21289bdfa0d0",
-          "code": "2439",
-          "title": "本公司董事會決議通過辦理增資發行新股作為受讓\r\n致伸科技股份有限公司增資發行新股之對價",
-          "published_at": "2026-12-15T19:51:43+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "22ea99573f4456d330029922",
-          "code": "2439",
-          "title": "公告本公司董事會通過116年度對財團法人台灣閱讀文化\r\n基金會捐贈",
-          "published_at": "2026-12-15T19:50:44+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2388",
       "name": "威盛",
       "original_score": 37.547008547008545,
@@ -11252,73 +12112,6 @@
       ]
     },
     {
-      "code": "4958",
-      "name": "臻鼎-KY",
-      "original_score": 37.41025641025641,
-      "message_score": 50.0,
-      "score": 38.66923076923077,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "0bc09605089bd0ef1e8a5251",
-          "code": "4958",
-          "title": "代子公司禮鼎半導體科技秦皇島有限公司公告資金貸與額度案",
-          "published_at": "2026-12-24T18:21:48+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "f5302c8a06cc76a3fc6e5b35",
-          "code": "4958",
-          "title": "代子公司慶鼎精密電子(淮安)有限公司公告取得機器設備",
-          "published_at": "2026-12-21T17:59:16+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "57918e23b96bfb9f99f1baaa",
-          "code": "4958",
-          "title": "係因本公司有價證券於集中交易市場達公布注意交易資訊標準，\r\n故公布相關財務業務等重大訊息，以利投資人區別瞭解",
-          "published_at": "2026-12-16T15:35:16+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "6757",
       "name": "台灣虎航",
       "original_score": 37.23076923076923,
@@ -11415,6 +12208,60 @@
           "code": "1301",
           "title": "公告本公司董事會決議發行無擔保普通公司債",
           "published_at": "2026-12-15T16:46:56+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2323",
+      "name": "中環",
+      "original_score": 37.10256410256411,
+      "message_score": 50.0,
+      "score": 38.392307692307696,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "235a6aaa27f7ccfc7b2de695",
+          "code": "2323",
+          "title": "公告本公司取得有價證券",
+          "published_at": "2026-12-28T18:33:03+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "0905bb9c2fb9c41597b5e3ae",
+          "code": "2323",
+          "title": "公告本公司處分有價證券",
+          "published_at": "2026-12-15T18:08:52+08:00",
           "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -11683,6 +12530,86 @@
       ]
     },
     {
+      "code": "2610",
+      "name": "華航",
+      "original_score": 36.64102564102564,
+      "message_score": 50.0,
+      "score": 37.97692307692308,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "81542f30fa323e315b7b2792",
+          "code": "2610",
+          "title": "與華儲股份有限公司土地租賃合約續約",
+          "published_at": "2026-12-28T17:18:40+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "485e252d70fd51c8fa620ac8",
+          "code": "2610",
+          "title": "(補充公告114/12/31重大訊息)與華儲公司土地租賃合約續約",
+          "published_at": "2026-12-28T17:16:25+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "1a9f0de1efe1fc4938f0fea9",
+          "code": "2610",
+          "title": "公告本公司審計委員會成員辭任",
+          "published_at": "2026-12-17T20:11:19+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "9cf9d1592007439236f233f6",
+          "code": "2610",
+          "title": "公告本公司獨立董事辭任",
+          "published_at": "2026-12-17T20:10:52+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "6456",
       "name": "GIS-KY",
       "original_score": 36.36752136752137,
@@ -11764,364 +12691,11 @@
       ]
     },
     {
-      "code": "1560",
-      "name": "中砂",
-      "original_score": 36.17948717948718,
-      "message_score": 50.0,
-      "score": 37.56153846153847,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "3fe47d46859e8de770e4f585",
-          "code": "1560",
-          "title": "本公司受邀參加富邦證券舉辦之法人說明會",
-          "published_at": "2026-12-24T15:25:08+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "936c380650521b649a4728fc",
-          "code": "1560",
-          "title": "公告本公司董事會決議授權董事長辦理土地及廠房購置評\r\n估及洽談相關事宜",
-          "published_at": "2026-12-22T17:31:34+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2323",
-      "name": "中環",
-      "original_score": 36.10256410256411,
-      "message_score": 50.0,
-      "score": 37.4923076923077,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "0905bb9c2fb9c41597b5e3ae",
-          "code": "2323",
-          "title": "公告本公司處分有價證券",
-          "published_at": "2026-12-15T18:08:52+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "6805",
-      "name": "富世達",
-      "original_score": 35.888888888888886,
-      "message_score": 50.0,
-      "score": 37.3,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "91f7b5ad8fe66bb0414d82fe",
-          "code": "6805",
-          "title": "富世達提醒投資人慎防投資詐騙",
-          "published_at": "2026-12-17T14:35:33+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "1709",
-      "name": "和益",
-      "original_score": 35.81196581196581,
-      "message_score": 50.0,
-      "score": 37.23076923076923,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "e5910d596fd1e94fb8f6e94a",
-          "code": "1709",
-          "title": "本公司受邀參加台新證券所舉辦之法人說明會",
-          "published_at": "2026-12-21T17:09:48+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2354",
-      "name": "鴻準",
-      "original_score": 35.666666666666664,
-      "message_score": 50.0,
-      "score": 37.1,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": []
-    },
-    {
-      "code": "5871",
-      "name": "中租-KY",
-      "original_score": 35.64102564102564,
-      "message_score": 50.0,
-      "score": 37.07692307692308,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "3624923676e7825383c17ddb",
-          "code": "5871",
-          "title": "代子公司仲利國際貿易（上海）有限公司公告其依公開發行公司\r\n資金貸與及背書保證處理準則第二十二條第一項第三款規定之\r\n資金貸與事項",
-          "published_at": "2026-12-24T16:04:48+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "6278",
-      "name": "台表科",
-      "original_score": 35.63247863247864,
-      "message_score": 50.0,
-      "score": 37.06923076923078,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "16e277a760b8914d9f382433",
-          "code": "6278",
-          "title": "本公司受邀參加國票綜合證券舉辦之線上法人說明會",
-          "published_at": "2026-12-17T09:02:48+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2371",
-      "name": "大同",
-      "original_score": 35.4957264957265,
-      "message_score": 50.0,
-      "score": 36.94615384615385,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "ef74818944738879b3a3dd92",
-          "code": "2371",
-          "title": "本公司董事會通過解除經理人競業禁止之限制",
-          "published_at": "2026-12-22T19:11:14+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "36f849d1fc7e242983785500",
-          "code": "2371",
-          "title": "公告本公司經理人異動",
-          "published_at": "2026-12-22T19:10:59+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "6683b83f5f2fe210c0549571",
-          "code": "2371",
-          "title": "代子公司群曜數位科技股份有限公司公告發生資訊安全事件",
-          "published_at": "2026-12-17T17:33:18+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2891",
       "name": "中信金",
-      "original_score": 35.1965811965812,
+      "original_score": 36.1965811965812,
       "message_score": 50.0,
-      "score": 36.67692307692308,
+      "score": 37.57692307692308,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -12142,6 +12716,19 @@
         }
       ],
       "events": [
+        {
+          "id": "84ff53c22ae38855607df66f",
+          "code": "2891",
+          "title": "代子公司中國信託育樂股份有限公司公告向關係人取得使用權資產",
+          "published_at": "2026-12-28T16:48:32+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
         {
           "id": "cadf0cdd70c7a99f20172948",
           "code": "2891",
@@ -12431,6 +13018,450 @@
       ]
     },
     {
+      "code": "1560",
+      "name": "中砂",
+      "original_score": 36.17948717948718,
+      "message_score": 50.0,
+      "score": 37.56153846153847,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "3fe47d46859e8de770e4f585",
+          "code": "1560",
+          "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+          "published_at": "2026-12-24T15:25:08+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "936c380650521b649a4728fc",
+          "code": "1560",
+          "title": "公告本公司董事會決議授權董事長辦理土地及廠房購置評\r\n估及洽談相關事宜",
+          "published_at": "2026-12-22T17:31:34+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "original_score": 36.034188034188034,
+      "message_score": 50.0,
+      "score": 37.43076923076923,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "43091d450f39029e21884490",
+          "code": "2885",
+          "title": "元大金控代子公司元大證券公告取得\r\n兆豐國際商業銀行116年度第1期無擔保無到期日非累積次順位金融債券",
+          "published_at": "2026-12-28T17:55:27+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "7c83da3ffbb4976036d87177",
+          "code": "2885",
+          "title": "元大金控代子公司元大證券公告向元大銀行原取得使用權資產\r\n租賃範圍調整",
+          "published_at": "2026-12-28T15:04:02+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "0b45bd9c757a35be6fdc3bb6",
+          "code": "2885",
+          "title": "元大金控代子公司元大投資(韓國)公告取得私募基金\r\n「Yuanta Deep Tech Scale-up Fund」",
+          "published_at": "2026-12-24T16:44:53+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f06820f4f02bb3420c438909",
+          "code": "2885",
+          "title": "元大金控代子公司元大證券(韓國)公告取得私募基金\r\n「Yuanta Deep Tech Scale-up Fund」",
+          "published_at": "2026-12-24T16:43:14+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "07686f229b43f199825d68d6",
+          "code": "2885",
+          "title": "元大金控代子公司元大證券(韓國)補充公告\r\n轉投資設立百分之百持股之韓國資產管理子公司事\r\n(補充115年07月30日之公告)",
+          "published_at": "2026-12-23T16:11:30+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "eeb6eefd0eeff50784d11c15",
+          "code": "2885",
+          "title": "元大金控代子公司元大期貨(香港)\r\n公告總經理異動案",
+          "published_at": "2026-12-23T15:57:31+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "f1e76a24ba9e00469c923148",
+          "code": "2885",
+          "title": "元大金控代子公司元大證券公告取得\r\n遠東國際商業銀行股份有限公司115年度第1期次順位金融債券",
+          "published_at": "2026-12-22T16:06:26+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "6c06a148908bff39ba92361a",
+          "code": "2885",
+          "title": "元大金控代子公司元大銀行公告將委由台灣國際商業機器股份有限公司（IBM）\r\n建置「新外幣存匯核心系統」。",
+          "published_at": "2026-12-17T18:51:25+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "original_score": 35.888888888888886,
+      "message_score": 50.0,
+      "score": 37.3,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "91f7b5ad8fe66bb0414d82fe",
+          "code": "6805",
+          "title": "富世達提醒投資人慎防投資詐騙",
+          "published_at": "2026-12-17T14:35:33+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "1709",
+      "name": "和益",
+      "original_score": 35.81196581196581,
+      "message_score": 50.0,
+      "score": 37.23076923076923,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "e5910d596fd1e94fb8f6e94a",
+          "code": "1709",
+          "title": "本公司受邀參加台新證券所舉辦之法人說明會",
+          "published_at": "2026-12-21T17:09:48+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2354",
+      "name": "鴻準",
+      "original_score": 35.666666666666664,
+      "message_score": 50.0,
+      "score": 37.1,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": []
+    },
+    {
+      "code": "5871",
+      "name": "中租-KY",
+      "original_score": 35.64102564102564,
+      "message_score": 50.0,
+      "score": 37.07692307692308,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "3624923676e7825383c17ddb",
+          "code": "5871",
+          "title": "代子公司仲利國際貿易（上海）有限公司公告其依公開發行公司\r\n資金貸與及背書保證處理準則第二十二條第一項第三款規定之\r\n資金貸與事項",
+          "published_at": "2026-12-24T16:04:48+08:00",
+          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "6278",
+      "name": "台表科",
+      "original_score": 35.63247863247864,
+      "message_score": 50.0,
+      "score": 37.06923076923078,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "16e277a760b8914d9f382433",
+          "code": "6278",
+          "title": "本公司受邀參加國票綜合證券舉辦之線上法人說明會",
+          "published_at": "2026-12-17T09:02:48+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "2371",
+      "name": "大同",
+      "original_score": 35.4957264957265,
+      "message_score": 50.0,
+      "score": 36.94615384615385,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "ef74818944738879b3a3dd92",
+          "code": "2371",
+          "title": "本公司董事會通過解除經理人競業禁止之限制",
+          "published_at": "2026-12-22T19:11:14+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "36f849d1fc7e242983785500",
+          "code": "2371",
+          "title": "公告本公司經理人異動",
+          "published_at": "2026-12-22T19:10:59+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "6683b83f5f2fe210c0549571",
+          "code": "2371",
+          "title": "代子公司群曜數位科技股份有限公司公告發生資訊安全事件",
+          "published_at": "2026-12-17T17:33:18+08:00",
+          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "6449",
       "name": "鈺邦",
       "original_score": 35.162393162393165,
@@ -12672,11 +13703,11 @@
       ]
     },
     {
-      "code": "2610",
-      "name": "華航",
-      "original_score": 34.64102564102564,
+      "code": "2498",
+      "name": "宏達電",
+      "original_score": 34.581196581196586,
       "message_score": 50.0,
-      "score": 36.176923076923075,
+      "score": 36.12307692307693,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -12698,11 +13729,11 @@
       ],
       "events": [
         {
-          "id": "1a9f0de1efe1fc4938f0fea9",
-          "code": "2610",
-          "title": "公告本公司審計委員會成員辭任",
-          "published_at": "2026-12-17T20:11:19+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+          "id": "64cc1e59435670c282742284",
+          "code": "2498",
+          "title": "代子公司宏達通訊有限公司公告向關係人取得使用權資產",
+          "published_at": "2026-12-28T15:33:44+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -12711,10 +13742,10 @@
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
         },
         {
-          "id": "9cf9d1592007439236f233f6",
-          "code": "2610",
-          "title": "公告本公司獨立董事辭任",
-          "published_at": "2026-12-17T20:10:52+08:00",
+          "id": "6da455bc3e597b6b0e8b8d9b",
+          "code": "2498",
+          "title": "更正本公司115年11月資金貸與明細表資訊",
+          "published_at": "2026-12-17T15:35:47+08:00",
           "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
@@ -13073,112 +14104,6 @@
       ]
     },
     {
-      "code": "2885",
-      "name": "元大金",
-      "original_score": 34.034188034188034,
-      "message_score": 50.0,
-      "score": 35.63076923076923,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "0b45bd9c757a35be6fdc3bb6",
-          "code": "2885",
-          "title": "元大金控代子公司元大投資(韓國)公告取得私募基金\r\n「Yuanta Deep Tech Scale-up Fund」",
-          "published_at": "2026-12-24T16:44:53+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "f06820f4f02bb3420c438909",
-          "code": "2885",
-          "title": "元大金控代子公司元大證券(韓國)公告取得私募基金\r\n「Yuanta Deep Tech Scale-up Fund」",
-          "published_at": "2026-12-24T16:43:14+08:00",
-          "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "07686f229b43f199825d68d6",
-          "code": "2885",
-          "title": "元大金控代子公司元大證券(韓國)補充公告\r\n轉投資設立百分之百持股之韓國資產管理子公司事\r\n(補充115年07月30日之公告)",
-          "published_at": "2026-12-23T16:11:30+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "eeb6eefd0eeff50784d11c15",
-          "code": "2885",
-          "title": "元大金控代子公司元大期貨(香港)\r\n公告總經理異動案",
-          "published_at": "2026-12-23T15:57:31+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "f1e76a24ba9e00469c923148",
-          "code": "2885",
-          "title": "元大金控代子公司元大證券公告取得\r\n遠東國際商業銀行股份有限公司115年度第1期次順位金融債券",
-          "published_at": "2026-12-22T16:06:26+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "6c06a148908bff39ba92361a",
-          "code": "2885",
-          "title": "元大金控代子公司元大銀行公告將委由台灣國際商業機器股份有限公司（IBM）\r\n建置「新外幣存匯核心系統」。",
-          "published_at": "2026-12-17T18:51:25+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2312",
       "name": "金寶",
       "original_score": 33.65811965811966,
@@ -13204,47 +14129,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "code": "2498",
-      "name": "宏達電",
-      "original_score": 33.581196581196586,
-      "message_score": 50.0,
-      "score": 35.22307692307693,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "6da455bc3e597b6b0e8b8d9b",
-          "code": "2498",
-          "title": "更正本公司115年11月資金貸與明細表資訊",
-          "published_at": "2026-12-17T15:35:47+08:00",
-          "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
     },
     {
       "code": "1216",
@@ -14025,6 +14909,60 @@
       ]
     },
     {
+      "code": "2646",
+      "name": "星宇航空",
+      "original_score": 31.37606837606838,
+      "message_score": 50.0,
+      "score": 33.238461538461536,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "fefb45411f061d44deb77749",
+          "code": "2646",
+          "title": "公告本公司115年現金增資催繳股款相關事宜",
+          "published_at": "2026-12-28T16:07:32+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3895f9ff70feba7699230ca9",
+          "code": "2646",
+          "title": "公告更正115年度現金增資公開說明書",
+          "published_at": "2026-12-21T14:00:16+08:00",
+          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "2478",
       "name": "大毅",
       "original_score": 31.25641025641026,
@@ -14487,47 +15425,6 @@
         }
       ],
       "events": []
-    },
-    {
-      "code": "2646",
-      "name": "星宇航空",
-      "original_score": 30.37606837606838,
-      "message_score": 50.0,
-      "score": 32.338461538461544,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "3895f9ff70feba7699230ca9",
-          "code": "2646",
-          "title": "公告更正115年度現金增資公開說明書",
-          "published_at": "2026-12-21T14:00:16+08:00",
-          "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
     },
     {
       "code": "2436",
@@ -15121,21 +16018,7 @@
           "points": 0.0
         }
       ],
-      "events": [
-        {
-          "id": "a575ea56a7eaa6ffd3c60187",
-          "code": "3149",
-          "title": "澄清115年12月15日媒體報導",
-          "published_at": "2026-12-15T11:04:01+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "含推測、否認或澄清語句，僅列入觀察"
-        }
-      ]
+      "events": []
     },
     {
       "code": "1528",
@@ -15407,6 +16290,86 @@
       "events": []
     },
     {
+      "code": "2880",
+      "name": "華南金",
+      "original_score": 27.290598290598293,
+      "message_score": 50.0,
+      "score": 29.561538461538465,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "19906d7e687468c8ff97f1b4",
+          "code": "2880",
+          "title": "代子公司華南銀行公告董事會決議解散其子公司華南國際\r\n租賃股份有限公司",
+          "published_at": "2026-12-28T15:08:06+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "b92cd00d24774059f86d5e9f",
+          "code": "2880",
+          "title": "代子公司華南永昌證券公告私募普通股定價及現金增資基準日",
+          "published_at": "2026-12-23T18:15:04+08:00",
+          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "55409d0ace0684735ee7af94",
+          "code": "2880",
+          "title": "代子公司華南國際租賃股份有限公司公告董事會決議辦理解散案",
+          "published_at": "2026-12-22T16:10:01+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "2cfb626d022be1c2c2cecac1",
+          "code": "2880",
+          "title": "公告本公司代理發言人異動",
+          "published_at": "2026-12-16T15:09:24+08:00",
+          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "7799",
       "name": "禾榮科",
       "original_score": 26.81196581196581,
@@ -15465,73 +16428,6 @@
           "title": "本公司受邀參加兆豐證券所舉辦之法人說明會",
           "published_at": "2026-12-22T15:21:37+08:00",
           "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2880",
-      "name": "華南金",
-      "original_score": 26.290598290598293,
-      "message_score": 50.0,
-      "score": 28.661538461538463,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "b92cd00d24774059f86d5e9f",
-          "code": "2880",
-          "title": "代子公司華南永昌證券公告私募普通股定價及現金增資基準日",
-          "published_at": "2026-12-23T18:15:04+08:00",
-          "first_seen_at": "2026-12-24T10:51:17.641883+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "55409d0ace0684735ee7af94",
-          "code": "2880",
-          "title": "代子公司華南國際租賃股份有限公司公告董事會決議辦理解散案",
-          "published_at": "2026-12-22T16:10:01+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        },
-        {
-          "id": "2cfb626d022be1c2c2cecac1",
-          "code": "2880",
-          "title": "公告本公司代理發言人異動",
-          "published_at": "2026-12-16T15:09:24+08:00",
-          "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -16377,6 +17273,60 @@
       "events": []
     },
     {
+      "code": "1727",
+      "name": "中華化",
+      "original_score": 22.538461538461537,
+      "message_score": 50.0,
+      "score": 25.284615384615382,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "15f48ab9a2d456cc4a24c809",
+          "code": "1727",
+          "title": "公告本公司國內第二次無擔保轉換公司債轉換價格調整",
+          "published_at": "2026-12-28T16:52:52+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "00dc3cb01233f96dfcd239db",
+          "code": "1727",
+          "title": "公告本公司調整115年現金增資認股基準日等相關事宜\r\n(補充公告發行價格暨代收股款及存儲價款機構)",
+          "published_at": "2026-12-15T14:09:26+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
       "code": "2413",
       "name": "環科",
       "original_score": 22.393162393162395,
@@ -16404,47 +17354,6 @@
       "events": []
     },
     {
-      "code": "1727",
-      "name": "中華化",
-      "original_score": 21.538461538461537,
-      "message_score": 50.0,
-      "score": 24.384615384615383,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "00dc3cb01233f96dfcd239db",
-          "code": "1727",
-          "title": "公告本公司調整115年現金增資認股基準日等相關事宜\r\n(補充公告發行價格暨代收股款及存儲價款機構)",
-          "published_at": "2026-12-15T14:09:26+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
       "code": "2630",
       "name": "亞航",
       "original_score": 21.521367521367523,
@@ -16470,6 +17379,179 @@
         }
       ],
       "events": []
+    },
+    {
+      "code": "2801",
+      "name": "彰銀",
+      "original_score": 21.435897435897434,
+      "message_score": 50.0,
+      "score": 24.29230769230769,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "a254db552dcd0989b0c943a3",
+          "code": "2801",
+          "title": "公告本公司財務主管(財務處處長)異動",
+          "published_at": "2026-12-28T19:00:22+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "252a995d30396bb7d741dc66",
+          "code": "2801",
+          "title": "代大陸地區子銀行公告戰略及消費者權益保護委員會\r\n成員異動",
+          "published_at": "2026-12-22T17:02:20+08:00",
+          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
+    },
+    {
+      "code": "5880",
+      "name": "合庫金",
+      "original_score": 21.384615384615387,
+      "message_score": 50.0,
+      "score": 24.24615384615385,
+      "evidence_status": "未知／未達門檻",
+      "contributions": [
+        {
+          "category": "訂單",
+          "points": 0.0
+        },
+        {
+          "category": "新聞話題",
+          "points": 0.0
+        },
+        {
+          "category": "龍頭地位",
+          "points": 0.0
+        },
+        {
+          "category": "專利技術",
+          "points": 0.0
+        }
+      ],
+      "events": [
+        {
+          "id": "aabe60dac1ac57b0eb493f09",
+          "code": "5880",
+          "title": "代子公司合作金庫資產管理股份有限公司公告\r\n董事異動(董事異動達三分之一以上)",
+          "published_at": "2026-12-28T19:25:00+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "723198fcbf813ef0c927dba2",
+          "code": "5880",
+          "title": "代子公司合作金庫創業投資股份有限公司公告監察人異動",
+          "published_at": "2026-12-28T19:24:33+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "e473c973f5851ff00fd03b16",
+          "code": "5880",
+          "title": "代子公司合作金庫商業銀行公告董事會決議通過\r\n增加「寶通大樓都市更新案」營造工程預算",
+          "published_at": "2026-12-28T19:23:48+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "cc998534051b5b8b85398718",
+          "code": "5880",
+          "title": "公告本公司公司治理主管異動",
+          "published_at": "2026-12-28T19:23:18+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "b5da6af466081dd6377d8161",
+          "code": "5880",
+          "title": "公告本公司代理發言人異動",
+          "published_at": "2026-12-28T19:22:31+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "cc6f04b143dc526aca84a899",
+          "code": "5880",
+          "title": "公告本公司發言人異動",
+          "published_at": "2026-12-28T19:22:03+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        },
+        {
+          "id": "3e31c74c65466dd2085ba2db",
+          "code": "5880",
+          "title": "代子公司合作金庫證券股份有限公司公告取得合庫銀行\r\n115年度第5期無擔保一般順位金融債券",
+          "published_at": "2026-12-15T18:04:09+08:00",
+          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "source": "證交所・公司重大訊息",
+          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "official": true,
+          "category": "待查證",
+          "direction": 0,
+          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+        }
+      ]
     },
     {
       "code": "5876",
@@ -16530,47 +17612,6 @@
           "title": "代重要子公司華經科技股份有限公司公告除息基準日",
           "published_at": "2026-12-17T13:49:40+08:00",
           "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
-          "source": "證交所・公司重大訊息",
-          "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-          "official": true,
-          "category": "待查證",
-          "direction": 0,
-          "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2801",
-      "name": "彰銀",
-      "original_score": 20.435897435897434,
-      "message_score": 50.0,
-      "score": 23.392307692307693,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
-        },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
-        {
-          "id": "252a995d30396bb7d741dc66",
-          "code": "2801",
-          "title": "代大陸地區子銀行公告戰略及消費者權益保護委員會\r\n成員異動",
-          "published_at": "2026-12-22T17:02:20+08:00",
-          "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
@@ -16826,11 +17867,11 @@
       "events": []
     },
     {
-      "code": "5880",
-      "name": "合庫金",
-      "original_score": 16.384615384615383,
+      "code": "2886",
+      "name": "兆豐金",
+      "original_score": 16.846153846153843,
       "message_score": 50.0,
-      "score": 19.746153846153845,
+      "score": 20.16153846153846,
       "evidence_status": "未知／未達門檻",
       "contributions": [
         {
@@ -16852,46 +17893,18 @@
       ],
       "events": [
         {
-          "id": "3e31c74c65466dd2085ba2db",
-          "code": "5880",
-          "title": "代子公司合作金庫證券股份有限公司公告取得合庫銀行\r\n115年度第5期無擔保一般順位金融債券",
-          "published_at": "2026-12-15T18:04:09+08:00",
-          "first_seen_at": "2026-12-16T10:41:25.443665+08:00",
+          "id": "8c69c8d7d395bcc4a54c8379",
+          "code": "2886",
+          "title": "代本公司之子公司兆豐國際商業銀行補充公告發行\r\n116年度第1期無擔保無到期日非累積次順位金融債券，\r\n發行金額新臺幣壹拾參億柒仟萬元整。",
+          "published_at": "2026-12-28T17:28:26+08:00",
+          "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
           "source": "證交所・公司重大訊息",
           "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "official": true,
           "category": "待查證",
           "direction": 0,
           "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-        }
-      ]
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
-      "original_score": 15.846153846153845,
-      "message_score": 50.0,
-      "score": 19.26153846153846,
-      "evidence_status": "未知／未達門檻",
-      "contributions": [
-        {
-          "category": "訂單",
-          "points": 0.0
         },
-        {
-          "category": "新聞話題",
-          "points": 0.0
-        },
-        {
-          "category": "龍頭地位",
-          "points": 0.0
-        },
-        {
-          "category": "專利技術",
-          "points": 0.0
-        }
-      ],
-      "events": [
         {
           "id": "01dfd41ec0be5a5e39c9197c",
           "code": "2886",
@@ -17496,16 +18509,16 @@
       "dist_ma60": 16.862110796603314,
       "daily_change": 0.3472222222222321,
       "atr_pct": 5.709342560553633,
-      "news": 0,
+      "news": 1,
       "institutional_intensity": 0.3271703363501327,
       "trust_volume_ratio": 0.14453092941830795,
       "revenue_clipped": 100.0,
       "revenue_score": 90.0,
       "institutional_score": 93.84615384615384,
-      "stable": 85.98717948717947,
-      "growth": 87.23076923076923,
-      "strong": 86.32051282051282,
-      "overall": 86.51282051282051,
+      "stable": 86.98717948717947,
+      "growth": 88.23076923076923,
+      "strong": 87.32051282051282,
+      "overall": 87.51282051282051,
       "entry_low": 1437.775,
       "entry_high": 1452.225,
       "fixed_stop": 1372.75,
@@ -17520,7 +18533,7 @@
       "position_score": 40.0,
       "position_label": "位置偏高",
       "sector_score": 39.06810035842294,
-      "experimental_score": 79.48930245381858
+      "experimental_score": 80.33930245381858
     },
     {
       "code": "3702",
@@ -17549,16 +18562,16 @@
       "dist_ma60": 0.2524721228697624,
       "daily_change": 0.6335797254487741,
       "atr_pct": 3.9574276720131905,
-      "news": 0,
+      "news": 1,
       "institutional_intensity": 0.5962084422372871,
       "trust_volume_ratio": 0.8997072224743917,
       "revenue_clipped": 86.96874895215487,
       "revenue_score": 83.84615384615384,
       "institutional_score": 96.66666666666667,
-      "stable": 85.52564102564102,
-      "growth": 84.61538461538461,
-      "strong": 88.34615384615385,
-      "overall": 86.16239316239317,
+      "stable": 86.52564102564102,
+      "growth": 85.61538461538461,
+      "strong": 89.34615384615385,
+      "overall": 87.16239316239317,
       "entry_low": 94.8235,
       "entry_high": 95.77649999999998,
       "fixed_stop": 90.535,
@@ -17571,7 +18584,7 @@
       "position_score": 60.0,
       "position_label": "位置偏高",
       "sector_score": 75.5425219941349,
-      "experimental_score": 83.01516028774094
+      "experimental_score": 83.86516028774095
     },
     {
       "code": "2382",
