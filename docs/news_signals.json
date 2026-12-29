@@ -12366,5 +12366,575 @@
         ]
       }
     ]
+  },
+  {
+    "market_date": "2026-12-29",
+    "observed_at": "2026-12-29T23:29:24.765248+08:00",
+    "rules_version": "events-1",
+    "sources": [
+      {
+        "source": "證交所・公司重大訊息",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・產經",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・科技",
+        "status": "ok",
+        "invalid_rows": 0
+      }
+    ],
+    "original": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "price": 301.5,
+        "avg_value": 1372350132.2,
+        "revenue": 93.36232875628816,
+        "eps": 62.74,
+        "foreign": 548021.0,
+        "trust": 1682900.0,
+        "foreign_5d": -3957713.0,
+        "trust_5d": 24800500.0,
+        "dealer_5d": 67121.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 7.4866310160427885,
+        "volume_ratio": 1.2104285757870386,
+        "trend": 100.0,
+        "atr": 15.035714285714286,
+        "industry": "半導體",
+        "ma20": 252.975,
+        "ma60": 256.9,
+        "dist_ma20": 19.181737325822713,
+        "dist_ma60": 17.36084079408331,
+        "daily_change": 1.1744966442952975,
+        "atr_pct": 4.986969912343047,
+        "news": 0,
+        "institutional_intensity": 1.3229830139123822,
+        "trust_volume_ratio": 0.985997448703523,
+        "revenue_clipped": 93.36232875628816,
+        "revenue_score": 85.5297157622739,
+        "institutional_score": 100.0,
+        "stable": 88.43669250645995,
+        "growth": 88.95348837209302,
+        "strong": 86.7829457364341,
+        "overall": 88.05770887166234,
+        "entry_low": 299.9925,
+        "entry_high": 303.0075,
+        "fixed_stop": 286.425,
+        "fixed_target": 325.62,
+        "dynamic_stop": 278.94642857142856,
+        "dynamic_target": 346.6071428571429,
+        "risk_flags": [
+          "波動偏高",
+          "位置過高"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置過高",
+        "sector_score": 16.820276497695854,
+        "experimental_score": 78.19006636579779
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "price": 217.5,
+        "avg_value": 2591713436.55,
+        "revenue": 101.39901047374691,
+        "eps": 20.99,
+        "foreign": -1085942.0,
+        "trust": 4015000.0,
+        "foreign_5d": -24498055.0,
+        "trust_5d": 51165722.0,
+        "dealer_5d": -3565280.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 15.384615384615374,
+        "volume_ratio": 1.2414262563236622,
+        "trend": 100.0,
+        "atr": 10.428571428571429,
+        "industry": "電子通路",
+        "ma20": 181.175,
+        "ma60": 190.69166666666666,
+        "dist_ma20": 20.049675727887383,
+        "dist_ma60": 14.058471354280467,
+        "daily_change": -2.9017857142857095,
+        "atr_pct": 4.794745484400656,
+        "news": 0,
+        "institutional_intensity": 0.7407074765719442,
+        "trust_volume_ratio": 0.7509494518494931,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 98.70801033591731,
+        "stable": 87.42248062015503,
+        "growth": 88.52454780361757,
+        "strong": 87.60852713178295,
+        "overall": 87.85185185185185,
+        "entry_low": 216.4125,
+        "entry_high": 218.58749999999998,
+        "fixed_stop": 206.625,
+        "fixed_target": 234.9,
+        "dynamic_stop": 201.85714285714286,
+        "dynamic_target": 248.78571428571428,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "營收基期異常留意",
+          "位置過高"
+        ],
+        "position_score": 5.0,
+        "position_label": "位置過高",
+        "sector_score": 60.76246334310851,
+        "experimental_score": 78.21219724122949
+      },
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "price": 1460.0,
+        "avg_value": 4013252021.75,
+        "revenue": 101.96478691901635,
+        "eps": 18.43,
+        "foreign": 195406.0,
+        "trust": 82825.0,
+        "foreign_5d": 1229473.0,
+        "trust_5d": 2212536.0,
+        "dealer_5d": 96600.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 13.178294573643413,
+        "volume_ratio": 0.7145039769392848,
+        "trend": 100.0,
+        "atr": 79.28571428571429,
+        "industry": "生技醫療",
+        "ma20": 1300.5,
+        "ma60": 1241.25,
+        "dist_ma20": 12.264513648596687,
+        "dist_ma60": 17.623363544813685,
+        "daily_change": 1.038062283737018,
+        "atr_pct": 5.430528375733855,
+        "news": 1,
+        "institutional_intensity": 0.3048463102765823,
+        "trust_volume_ratio": 0.14673602464488428,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 92.76485788113695,
+        "stable": 83.99095607235141,
+        "growth": 87.88372093023254,
+        "strong": 81.16666666666667,
+        "overall": 84.34711455641688,
+        "entry_low": 1452.7,
+        "entry_high": 1467.3,
+        "fixed_stop": 1387.0,
+        "fixed_target": 1576.8000000000002,
+        "dynamic_stop": 1341.0714285714284,
+        "dynamic_target": 1697.8571428571431,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 31.32616487455197,
+        "experimental_score": 79.26135561668195
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "price": 91.7,
+        "avg_value": 1787719384.95,
+        "revenue": 86.96874895215487,
+        "eps": 14.42,
+        "foreign": -4435575.0,
+        "trust": 2261869.0,
+        "foreign_5d": -61451373.0,
+        "trust_5d": 77304187.0,
+        "dealer_5d": -3127690.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 6.50406504065042,
+        "volume_ratio": 0.9530627269266049,
+        "trend": 100.0,
+        "atr": 3.8214285714285694,
+        "industry": "電子通路",
+        "ma20": 83.625,
+        "ma60": 94.68833333333333,
+        "dist_ma20": 9.656203288490284,
+        "dist_ma60": -3.155967824265571,
+        "daily_change": -3.777544596012583,
+        "atr_pct": 4.16731578127434,
+        "news": 1,
+        "institutional_intensity": 0.5144676184882958,
+        "trust_volume_ratio": 0.7512221913767575,
+        "revenue_clipped": 86.96874895215487,
+        "revenue_score": 83.72093023255815,
+        "institutional_score": 96.89922480620154,
+        "stable": 83.75193798449612,
+        "growth": 85.00516795865633,
+        "strong": 82.7312661498708,
+        "overall": 83.82945736434108,
+        "entry_low": 91.2415,
+        "entry_high": 92.15849999999999,
+        "fixed_stop": 87.115,
+        "fixed_target": 99.03600000000002,
+        "dynamic_stop": 85.96785714285716,
+        "dynamic_target": 103.1642857142857,
+        "risk_flags": [
+          "一般"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 60.76246334310851,
+        "experimental_score": 80.29316192684534
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "price": 910.0,
+        "avg_value": 5065203745.35,
+        "revenue": 55.147332828515154,
+        "eps": 23.91,
+        "foreign": 377475.0,
+        "trust": 49000.0,
+        "foreign_5d": 9750847.0,
+        "trust_5d": -3400622.0,
+        "dealer_5d": 223514.0,
+        "trust_streak": 1,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 17.723156532988348,
+        "volume_ratio": 1.6383758842116563,
+        "trend": 100.0,
+        "atr": 53.214285714285715,
+        "industry": "半導體",
+        "ma20": 738.75,
+        "ma60": 743.8666666666667,
+        "dist_ma20": 23.181049069373948,
+        "dist_ma60": 22.333751568381423,
+        "daily_change": 2.2471910112359605,
+        "atr_pct": 5.847723704866562,
+        "news": 0,
+        "institutional_intensity": 0.14536467578094722,
+        "trust_volume_ratio": -0.10381446229350082,
+        "revenue_clipped": 55.147332828515154,
+        "revenue_score": 72.86821705426357,
+        "institutional_score": 87.59689922480621,
+        "stable": 82.19638242894057,
+        "growth": 81.9767441860465,
+        "strong": 84.31524547803618,
+        "overall": 82.82945736434108,
+        "entry_low": 905.45,
+        "entry_high": 914.55,
+        "fixed_stop": 864.5,
+        "fixed_target": 982.8000000000001,
+        "dynamic_stop": 830.1785714285714,
+        "dynamic_target": 1069.642857142857,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "位置過高"
+        ],
+        "position_score": 5.0,
+        "position_label": "位置過高",
+        "sector_score": 16.820276497695854,
+        "experimental_score": 71.74605258457471
+      }
+    ],
+    "message": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "original_score": 88.05770887166234,
+        "message_score": 50.0,
+        "score": 84.25193798449611,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "4ff244cbde8cbc970a40f319",
+            "code": "2451",
+            "title": "公告本公司辦理發行國內第二次無擔保轉換公司債，向金管會\r\n申請撤銷發行。",
+            "published_at": "2026-12-22T16:36:52+08:00",
+            "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "original_score": 87.85185185185185,
+        "message_score": 50.0,
+        "score": 84.06666666666666,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "original_score": 84.34711455641688,
+        "message_score": 50.0,
+        "score": 80.9124031007752,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "be562910c539e7c04ebba8c1",
+            "code": "6446",
+            "title": "本公司向馬來西亞國家藥品管理局（NPRA）申請新藥\r\nBESREMi（Ropeginterferon alfa-2b）新增適應症，新增\r\n適應症為原發性血小板過多症（ET）",
+            "published_at": "2026-12-28T17:29:03+08:00",
+            "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "f69c52988cc3df5747e25749",
+            "code": "6446",
+            "title": "藥華藥取得抗體全球授權　拓展實體腫瘤研發",
+            "published_at": "2026-12-21T19:28:44+08:00",
+            "first_seen_at": "2026-12-22T00:18:17.655206+08:00",
+            "source": "中央通訊社・產經",
+            "url": "https://www.cna.com.tw/news/afe/202612210268.aspx",
+            "official": false,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "24bbbfac274a7d03bb295d18",
+            "code": "6446",
+            "title": "本公司與百奧賽圖（北京）醫藥科技股份有限公司簽訂\r\n某全人源奈米抗體分子之全球專屬授權合約",
+            "published_at": "2026-12-21T17:00:19+08:00",
+            "first_seen_at": "2026-12-22T11:25:11.208351+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "original_score": 83.82945736434108,
+        "message_score": 50.0,
+        "score": 80.44651162790697,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "2ec388330108421549cada2c",
+            "code": "3702",
+            "title": "代子公司世平興業(股)公司公告新增資金貸與金額達處理準則\r\n第二十二條第一項第二款及第三款標準",
+            "published_at": "2026-12-28T17:56:34+08:00",
+            "first_seen_at": "2026-12-29T12:19:08.759044+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "000a42b56f1740cb8b8ab80e",
+            "code": "3702",
+            "title": "代子公司-世友投資(股)公司公告從事衍生性商品交易達所\r\n訂個別契約損失金額上限",
+            "published_at": "2026-12-24T17:21:59+08:00",
+            "first_seen_at": "2026-12-25T10:41:56.051820+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "ebaee54961bc9dca4f0d4867",
+            "code": "3702",
+            "title": "公告本公司及子公司-世平興業(股)公司、詮鼎科技\r\n(股)公司執行長及重要營運主管委任案",
+            "published_at": "2026-12-22T18:20:42+08:00",
+            "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "c9b6a7abfc27cda584580bb1",
+            "code": "3702",
+            "title": "代子公司-詮鼎科技(股)公司公告重要營運主管異動",
+            "published_at": "2026-12-17T17:13:47+08:00",
+            "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "144b0c2495aa7b3ef702f2bb",
+            "code": "3702",
+            "title": "代子公司-友尚(股)公司公告董事派任事宜",
+            "published_at": "2026-12-17T17:12:54+08:00",
+            "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          },
+          {
+            "id": "abe72eaadd446a8b77d5c620",
+            "code": "3702",
+            "title": "代子公司-友尚(股)公司、詮鼎科技(股)公司公告\r\n董事會決議115年第三季股利分派情形",
+            "published_at": "2026-12-17T17:04:24+08:00",
+            "first_seen_at": "2026-12-18T09:37:17.146992+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "original_score": 82.82945736434108,
+        "message_score": 50.0,
+        "score": 79.54651162790698,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "cec6ee7bad80ae9a2e67cef4",
+            "code": "2379",
+            "title": "本公司董事長決定限制員工權利新股之增資基準日",
+            "published_at": "2026-12-16T17:01:17+08:00",
+            "first_seen_at": "2026-12-17T10:38:04.048394+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      }
+    ]
   }
 ]

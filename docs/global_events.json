@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-29T12:19:11.712719+08:00",
+  "as_of": "2026-12-29T23:29:27.661523+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,153 @@
     }
   ],
   "events": [
+    {
+      "id": "ca3610d4931196b1275a5e0b",
+      "title": "美軍空中加油機仍在古巴附近　空襲後軍事威脅未歇",
+      "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T22:19:31+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "af7bb3736d634997c276763e",
+      "title": "美軍空襲後　古巴知名異議人士遭拘留",
+      "url": "https://www.cna.com.tw/news/aopl/202612290320.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T21:08:59+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "3c721f7857d2ad58d7f4f050",
+      "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+      "url": "https://www.cna.com.tw/news/aopl/202612290316.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T20:59:50+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "e13131cdd432190d9ca10488",
+      "title": "美軍空襲古巴哈瓦那　新加坡深表關切籲和平對話",
+      "url": "https://www.cna.com.tw/news/aopl/202612290310.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T20:40:37+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "bfa3f82a610069fa14069983",
+      "title": "韓國會通過擴大海外反海盜任務範圍　更靠近荷莫茲海峽",
+      "url": "https://www.cna.com.tw/news/aopl/202612290298.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T19:35:11+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "d11f29c4a4b15d02429f9fb7",
+      "title": "從下令到轟炸　美軍空襲古巴關鍵32分鐘",
+      "url": "https://www.cna.com.tw/news/aopl/202612290286.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T18:54:45+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "9577b2c5de46c4a79d6c8b12",
+      "title": "美軍空襲古巴　北韓前外交官：恐加深平壤對華府不信任",
+      "url": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-29T17:08:54+08:00",
+      "first_seen_at": "2026-12-29T23:29:27.661523+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "d05da21b7fc4c6f217de72b3",
       "title": "美軍空襲古巴　菲律賓表關切籲遵守國際法",
@@ -708,111 +855,6 @@
           "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
           "possible_risk": "受限客戶或產品可能減少需求。",
           "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "4fac38d31d89720d68b12f09",
-      "title": "晶片出口管制法案衝擊AI類股　美股開低",
-      "url": "https://www.cna.com.tw/news/afe/202612220316.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-22T22:49:05+08:00",
-      "first_seen_at": "2026-12-23T10:41:56.530158+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "709a80555dd6a744771b51c8",
-      "title": "美國會通過晶片出口管制法案　標普那指期貨走跌",
-      "url": "https://www.cna.com.tw/news/afe/202612220264.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-22T19:02:07+08:00",
-      "first_seen_at": "2026-12-22T22:40:42.028929+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "1939e235eee54c19b92a7681",
-      "title": "ASML示警美出口管制法案恐擾亂供應鏈　明年仍擬擴產",
-      "url": "https://www.cna.com.tw/news/aopl/202612220240.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-22T18:01:16+08:00",
-      "first_seen_at": "2026-12-22T22:40:42.028929+08:00",
-      "certainty": "推測／待確認",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "1831bbe928f772205bd8bbec",
-      "title": "美晶片出口管制延伸海外　中企衝擊一次看",
-      "url": "https://www.cna.com.tw/news/aopl/202612220198.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-22T17:04:45+08:00",
-      "first_seen_at": "2026-12-22T22:40:42.028929+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "d0e65cff99ddd52790ef6bae",
-      "title": "美進口無煙煤100%關稅明年1月生效　台灣等國上限15%",
-      "url": "https://www.cna.com.tw/news/aopl/202612220113.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-22T13:37:43+08:00",
-      "first_seen_at": "2026-12-22T22:40:42.028929+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "關稅／貿易",
-          "industry": "出口製造、電子、機械",
-          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
-          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
-          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
         }
       ],
       "beneficiary_stocks": [],

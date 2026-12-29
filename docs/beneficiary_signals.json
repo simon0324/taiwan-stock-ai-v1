@@ -4578,7 +4578,12 @@
             "net_return_pct": -9.668524905751182
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-29",
+            "entry_price": 548.0,
+            "exit_price": 520.0,
+            "net_return_pct": -5.67197401139007
           }
         }
       },
@@ -4603,7 +4608,12 @@
             "net_return_pct": -9.35295414462081
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-29",
+            "entry_price": 176.0,
+            "exit_price": 171.0,
+            "net_return_pct": -3.41309924643258
           }
         }
       },
@@ -4628,7 +4638,12 @@
             "net_return_pct": -15.017036654620547
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-29",
+            "entry_price": 3725.0,
+            "exit_price": 3465.0,
+            "net_return_pct": -7.533298915849251
           }
         }
       },
@@ -4653,7 +4668,12 @@
             "net_return_pct": -8.033130026339773
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-29",
+            "entry_price": 200.5,
+            "exit_price": 197.0,
+            "net_return_pct": -2.3225069855481775
           }
         }
       },
@@ -4678,7 +4698,12 @@
             "net_return_pct": -15.572824111723543
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-21",
+            "exit_date": "2026-12-29",
+            "entry_price": 651.0,
+            "exit_price": 608.0,
+            "net_return_pct": -7.161430880595966
           }
         }
       }
@@ -4694,7 +4719,12 @@
         "name": "日月光投控",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-29",
+            "entry_price": 496.5,
+            "exit_price": 520.0,
+            "net_return_pct": 4.126898237914156
           },
           "4": {
             "status": "waiting"
@@ -4709,7 +4739,12 @@
         "name": "力成",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-29",
+            "entry_price": 186.5,
+            "exit_price": 197.0,
+            "net_return_pct": 5.020670992959334
           },
           "4": {
             "status": "waiting"
@@ -4724,7 +4759,12 @@
         "name": "京元電子",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-29",
+            "entry_price": 162.5,
+            "exit_price": 171.0,
+            "net_return_pct": 4.62240040090203
           },
           "4": {
             "status": "waiting"
@@ -4739,7 +4779,12 @@
         "name": "台光電",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-29",
+            "entry_price": 3090.0,
+            "exit_price": 3465.0,
+            "net_return_pct": 11.496763754045308
           },
           "4": {
             "status": "waiting"
@@ -4754,7 +4799,12 @@
         "name": "欣興",
         "outcomes": {
           "3": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-29",
+            "entry_price": 532.0,
+            "exit_price": 608.0,
+            "net_return_pct": 13.63736882312734
           },
           "4": {
             "status": "waiting"
@@ -4845,6 +4895,33 @@
             "status": "waiting"
           }
         }
+      }
+    ]
+  },
+  {
+    "rules_version": "beneficiary-1",
+    "market_date": "2026-12-29",
+    "observed_at": "2026-12-29T23:29:58.464581+08:00",
+    "picks": [
+      {
+        "code": "3711",
+        "name": "日月光投控"
+      },
+      {
+        "code": "6239",
+        "name": "力成"
+      },
+      {
+        "code": "2449",
+        "name": "京元電子"
+      },
+      {
+        "code": "3037",
+        "name": "欣興"
+      },
+      {
+        "code": "2383",
+        "name": "台光電"
       }
     ]
   }
