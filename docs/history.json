@@ -2106,7 +2106,7 @@
     "name": "創見",
     "entry_price": 301.5,
     "latest_price": 301.5,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-29"
@@ -2117,7 +2117,7 @@
     "name": "文曄",
     "entry_price": 217.5,
     "latest_price": 217.5,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-29"
@@ -2128,7 +2128,7 @@
     "name": "藥華藥",
     "entry_price": 1460.0,
     "latest_price": 1460.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-29"
@@ -2139,7 +2139,7 @@
     "name": "大聯大",
     "entry_price": 91.7,
     "latest_price": 91.7,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-29"
@@ -2150,7 +2150,7 @@
     "name": "瑞昱",
     "entry_price": 910.0,
     "latest_price": 910.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-29"

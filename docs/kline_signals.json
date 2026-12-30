@@ -5066,27 +5066,82 @@
       {
         "code": "3665",
         "name": "貿聯-KY",
-        "predicted_up_probability": 66.0
+        "predicted_up_probability": 66.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "7711",
         "name": "永擎",
-        "predicted_up_probability": 59.5
+        "predicted_up_probability": 59.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "3706",
         "name": "神達",
-        "predicted_up_probability": 56.0
+        "predicted_up_probability": 56.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "5388",
         "name": "中磊",
-        "predicted_up_probability": 54.5
+        "predicted_up_probability": 54.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2476",
         "name": "鉅祥",
-        "predicted_up_probability": 53.0
+        "predicted_up_probability": 53.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }
