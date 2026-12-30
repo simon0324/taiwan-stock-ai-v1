@@ -12936,5 +12936,441 @@
         ]
       }
     ]
+  },
+  {
+    "market_date": "2026-12-30",
+    "observed_at": "2026-12-30T22:44:57.694290+08:00",
+    "rules_version": "events-1",
+    "sources": [
+      {
+        "source": "證交所・公司重大訊息",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・產經",
+        "status": "ok",
+        "invalid_rows": 0
+      },
+      {
+        "source": "中央通訊社・科技",
+        "status": "ok",
+        "invalid_rows": 0
+      }
+    ],
+    "original": [
+      {
+        "code": "8271",
+        "name": "宇瞻",
+        "price": 151.0,
+        "avg_value": 128139824.45,
+        "revenue": 193.65931507858522,
+        "eps": 50.83,
+        "foreign": 161619.0,
+        "trust": -7000.0,
+        "foreign_5d": 482920.0,
+        "trust_5d": -11000.0,
+        "dealer_5d": 9018.0,
+        "trust_streak": 0,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 4.498269896193774,
+        "volume_ratio": 1.0686982566722254,
+        "trend": 100.0,
+        "atr": 6.928571428571429,
+        "industry": "半導體",
+        "ma20": 144.275,
+        "ma60": 163.025,
+        "dist_ma20": 4.66123722058569,
+        "dist_ma60": -7.376169299187241,
+        "daily_change": 2.7210884353741527,
+        "atr_pct": 4.588457899716178,
+        "news": 0,
+        "institutional_intensity": 0.1060213443462067,
+        "trust_volume_ratio": -0.0024764556606373224,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 84.11458333333333,
+        "stable": 86.43229166666666,
+        "growth": 86.97395833333333,
+        "strong": 82.11979166666666,
+        "overall": 85.17534722222221,
+        "entry_low": 150.245,
+        "entry_high": 151.755,
+        "fixed_stop": 143.45,
+        "fixed_target": 163.08,
+        "dynamic_stop": 140.60714285714286,
+        "dynamic_target": 171.78571428571428,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意"
+        ],
+        "position_score": 90.0,
+        "position_label": "位置適中",
+        "sector_score": 15.625,
+        "experimental_score": 82.18029513888888
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "price": 301.0,
+        "avg_value": 1372226237.35,
+        "revenue": 93.36232875628816,
+        "eps": 62.74,
+        "foreign": -623562.0,
+        "trust": 1659200.0,
+        "foreign_5d": -2617016.0,
+        "trust_5d": 21301200.0,
+        "dealer_5d": 85294.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 4.695652173913034,
+        "volume_ratio": 0.6906532743683952,
+        "trend": 100.0,
+        "atr": 15.357142857142858,
+        "industry": "半導體",
+        "ma20": 255.45,
+        "ma60": 257.175,
+        "dist_ma20": 17.831278136621663,
+        "dist_ma60": 17.040925439875565,
+        "daily_change": -0.16583747927031434,
+        "atr_pct": 5.1020408163265305,
+        "news": 0,
+        "institutional_intensity": 1.174925207451125,
+        "trust_volume_ratio": 0.8519232613960663,
+        "revenue_clipped": 93.36232875628816,
+        "revenue_score": 85.41666666666667,
+        "institutional_score": 100.0,
+        "stable": 85.96354166666667,
+        "growth": 88.359375,
+        "strong": 80.78125000000001,
+        "overall": 85.03472222222223,
+        "entry_low": 299.495,
+        "entry_high": 302.505,
+        "fixed_stop": 285.95,
+        "fixed_target": 325.08000000000004,
+        "dynamic_stop": 277.9642857142857,
+        "dynamic_target": 347.07142857142856,
+        "risk_flags": [
+          "波動偏高",
+          "位置過高"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置過高",
+        "sector_score": 15.625,
+        "experimental_score": 75.56076388888889
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "price": 259.0,
+        "avg_value": 2501910411.2,
+        "revenue": 104.85882604699525,
+        "eps": 30.52,
+        "foreign": -1036262.0,
+        "trust": 1520000.0,
+        "foreign_5d": -8117590.0,
+        "trust_5d": 14963692.0,
+        "dealer_5d": -335412.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 5.284552845528445,
+        "volume_ratio": 0.6566964143260288,
+        "trend": 100.0,
+        "atr": 13.464285714285714,
+        "industry": "電腦及週邊設備",
+        "ma20": 241.625,
+        "ma60": 293.65,
+        "dist_ma20": 7.190894981893425,
+        "dist_ma60": -11.799761620977344,
+        "daily_change": -0.38461538461538325,
+        "atr_pct": 5.1985659128516275,
+        "news": 0,
+        "institutional_intensity": 0.2700355118757696,
+        "trust_volume_ratio": 0.28535728617995076,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 93.48958333333333,
+        "stable": 84.50520833333334,
+        "growth": 87.52083333333334,
+        "strong": 79.359375,
+        "overall": 83.7951388888889,
+        "entry_low": 257.705,
+        "entry_high": 260.29499999999996,
+        "fixed_stop": 246.04999999999998,
+        "fixed_target": 279.72,
+        "dynamic_stop": 238.80357142857144,
+        "dynamic_target": 299.3928571428571,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意",
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 63.38235294117647,
+        "experimental_score": 78.89498570261439
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "price": 207.0,
+        "avg_value": 2688928194.65,
+        "revenue": 101.39901047374691,
+        "eps": 20.99,
+        "foreign": 487484.0,
+        "trust": -624000.0,
+        "foreign_5d": -18706106.0,
+        "trust_5d": 41701722.0,
+        "dealer_5d": -3800201.0,
+        "trust_streak": 0,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 8.093994778067891,
+        "volume_ratio": 1.0259950144779146,
+        "trend": 66.66666666666666,
+        "atr": 10.964285714285714,
+        "industry": "電子通路",
+        "ma20": 182.8,
+        "ma60": 190.69166666666666,
+        "dist_ma20": 13.238512035010942,
+        "dist_ma60": 8.552200323384174,
+        "daily_change": -4.82758620689655,
+        "atr_pct": 5.296756383712905,
+        "news": 0,
+        "institutional_intensity": 0.5972546693562772,
+        "trust_volume_ratio": 0.5937711493315135,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 98.17708333333333,
+        "stable": 79.98697916666666,
+        "growth": 83.18489583333333,
+        "strong": 82.35416666666667,
+        "overall": 81.8420138888889,
+        "entry_low": 205.965,
+        "entry_high": 208.03499999999997,
+        "fixed_stop": 196.64999999999998,
+        "fixed_target": 223.56,
+        "dynamic_stop": 190.55357142857144,
+        "dynamic_target": 239.8928571428571,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意"
+        ],
+        "position_score": 60.0,
+        "position_label": "位置偏高",
+        "sector_score": 33.18181818181819,
+        "experimental_score": 77.22480271464647
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "price": 917.0,
+        "avg_value": 5307445594.5,
+        "revenue": 55.147332828515154,
+        "eps": 23.91,
+        "foreign": 822586.0,
+        "trust": -468000.0,
+        "foreign_5d": 6363673.0,
+        "trust_5d": -3056622.0,
+        "dealer_5d": 334021.0,
+        "trust_streak": 0,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 7.882352941176474,
+        "volume_ratio": 1.5218600091483236,
+        "trend": 100.0,
+        "atr": 54.642857142857146,
+        "industry": "半導體",
+        "ma20": 748.1,
+        "ma60": 746.6666666666666,
+        "dist_ma20": 22.577195562090637,
+        "dist_ma60": 22.812500000000014,
+        "daily_change": 0.7692307692307665,
+        "atr_pct": 5.958872098457705,
+        "news": 0,
+        "institutional_intensity": 0.05748367199723263,
+        "trust_volume_ratio": -0.09030235709435779,
+        "revenue_clipped": 55.147332828515154,
+        "revenue_score": 72.39583333333333,
+        "institutional_score": 76.82291666666667,
+        "stable": 80.1953125,
+        "growth": 79.77864583333333,
+        "strong": 80.75520833333334,
+        "overall": 80.24305555555556,
+        "entry_low": 912.415,
+        "entry_high": 921.5849999999999,
+        "fixed_stop": 871.15,
+        "fixed_target": 990.36,
+        "dynamic_stop": 835.0357142857142,
+        "dynamic_target": 1080.9285714285716,
+        "risk_flags": [
+          "波動偏高",
+          "位置過高"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置過高",
+        "sector_score": 15.625,
+        "experimental_score": 71.48784722222223
+      }
+    ],
+    "message": [
+      {
+        "code": "8271",
+        "name": "宇瞻",
+        "original_score": 85.17534722222221,
+        "message_score": 50.0,
+        "score": 81.65781249999999,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "2451",
+        "name": "創見",
+        "original_score": 85.03472222222223,
+        "message_score": 50.0,
+        "score": 81.53125000000001,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": [
+          {
+            "id": "4ff244cbde8cbc970a40f319",
+            "code": "2451",
+            "title": "公告本公司辦理發行國內第二次無擔保轉換公司債，向金管會\r\n申請撤銷發行。",
+            "published_at": "2026-12-22T16:36:52+08:00",
+            "first_seen_at": "2026-12-23T10:41:53.050448+08:00",
+            "source": "證交所・公司重大訊息",
+            "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+            "official": true,
+            "category": "待查證",
+            "direction": 0,
+            "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+          }
+        ]
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "original_score": 83.7951388888889,
+        "message_score": 50.0,
+        "score": 80.415625,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "original_score": 81.8420138888889,
+        "message_score": 50.0,
+        "score": 78.6578125,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "original_score": 80.24305555555556,
+        "message_score": 50.0,
+        "score": 77.21875,
+        "evidence_status": "未知／未達門檻",
+        "contributions": [
+          {
+            "category": "訂單",
+            "points": 0.0
+          },
+          {
+            "category": "新聞話題",
+            "points": 0.0
+          },
+          {
+            "category": "龍頭地位",
+            "points": 0.0
+          },
+          {
+            "category": "專利技術",
+            "points": 0.0
+          }
+        ],
+        "events": []
+      }
+    ]
   }
 ]

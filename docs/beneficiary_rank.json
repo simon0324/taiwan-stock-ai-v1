@@ -1,12 +1,12 @@
 {
   "rules_version": "beneficiary-1",
-  "market_date": "2026-12-29",
-  "as_of": "2026-12-30T10:53:43.027337+08:00",
+  "market_date": "2026-12-30",
+  "as_of": "2026-12-30T22:45:36.079462+08:00",
   "ranking": [
     {
       "code": "3711",
       "name": "日月光投控",
-      "price": 520.0,
+      "price": 514.0,
       "themes": [
         "台積電先進封裝",
         "聯發科AI／ASIC"
@@ -15,43 +15,66 @@
       "source": "https://ase.aseglobal.com/VIPack/",
       "components": {
         "evidence": 85,
-        "quality": 77.99479166666666,
+        "quality": 77.86458333333334,
         "pullback": 100.0,
         "reversal": 33.33333333333333,
-        "foreign": 88.80208333333333
+        "foreign": 27.34375
       },
-      "drawdown_20d_pct": -11.564625850340137,
+      "drawdown_20d_pct": -12.585034013605444,
       "revenue_yoy_pct": 61.56137554458053,
       "eps": 14.17,
-      "observation_score": 75.54557291666666,
+      "observation_score": 69.3671875,
       "foreign_data_available": true
     },
     {
-      "code": "6239",
-      "name": "力成",
-      "price": 197.0,
+      "code": "3037",
+      "name": "欣興",
+      "price": 631.0,
+      "themes": [
+        "台積電先進封裝",
+        "聯發科AI／ASIC"
+      ],
+      "relationship": "AI晶片與高階封裝所需ABF載板",
+      "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
+      "components": {
+        "evidence": 80,
+        "quality": 81.90104166666666,
+        "pullback": 65.0,
+        "reversal": 33.33333333333333,
+        "foreign": 2.0833333333333335
+      },
+      "drawdown_20d_pct": -23.60774818401937,
+      "revenue_yoy_pct": 71.13513627790559,
+      "eps": 17.85,
+      "observation_score": 61.100260416666664,
+      "foreign_data_available": true
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "price": 3415.0,
       "themes": [
         "AI/HPC需求擴散"
       ],
-      "relationship": "記憶體與邏輯晶片封裝測試",
-      "source": "https://www.pti.com.tw/",
+      "relationship": "高速運算用高階銅箔基板",
+      "source": "https://www.emctw.com/",
       "components": {
-        "evidence": 60,
-        "quality": 60.546875,
-        "pullback": 100.0,
-        "reversal": 66.66666666666666,
-        "foreign": 86.19791666666667
+        "evidence": 65,
+        "quality": 97.91666666666667,
+        "pullback": 25.0,
+        "reversal": 33.33333333333333,
+        "foreign": 35.677083333333336
       },
-      "drawdown_20d_pct": -12.638580931263855,
-      "revenue_yoy_pct": 28.82267977042696,
-      "eps": 9.05,
-      "observation_score": 70.08984375,
+      "drawdown_20d_pct": -25.680087051142543,
+      "revenue_yoy_pct": 226.1370469255743,
+      "eps": 82.92,
+      "observation_score": 57.96354166666667,
       "foreign_data_available": true
     },
     {
       "code": "2449",
       "name": "京元電子",
-      "price": 171.0,
+      "price": 168.0,
       "themes": [
         "台積電先進製程",
         "聯發科AI／ASIC"
@@ -63,63 +86,40 @@
         "quality": 56.77083333333333,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 93.48958333333333
+        "foreign": 2.34375
       },
-      "drawdown_20d_pct": -18.181818181818176,
+      "drawdown_20d_pct": -19.61722488038278,
       "revenue_yoy_pct": 35.76509499432813,
       "eps": 5.78,
-      "observation_score": 66.95833333333333,
+      "observation_score": 57.84374999999999,
       "foreign_data_available": true
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "price": 608.0,
-      "themes": [
-        "台積電先進封裝",
-        "聯發科AI／ASIC"
-      ],
-      "relationship": "AI晶片與高階封裝所需ABF載板",
-      "source": "https://investoredu.twse.com.tw/FileSystem/FileUpload/101afb1f-e736-40f2-a62a-95864b34b35f.pdf",
-      "components": {
-        "evidence": 80,
-        "quality": 82.03125,
-        "pullback": 25.0,
-        "reversal": 33.33333333333333,
-        "foreign": 95.05208333333333
-      },
-      "drawdown_20d_pct": -26.39225181598063,
-      "revenue_yoy_pct": 71.13513627790559,
-      "eps": 17.85,
-      "observation_score": 64.4296875,
-      "foreign_data_available": true
-    },
-    {
-      "code": "2383",
-      "name": "台光電",
-      "price": 3465.0,
+      "code": "6239",
+      "name": "力成",
+      "price": 195.0,
       "themes": [
         "AI/HPC需求擴散"
       ],
-      "relationship": "高速運算用高階銅箔基板",
-      "source": "https://www.emctw.com/",
+      "relationship": "記憶體與邏輯晶片封裝測試",
+      "source": "https://www.pti.com.tw/",
       "components": {
-        "evidence": 65,
-        "quality": 97.91666666666667,
-        "pullback": 65.0,
+        "evidence": 60,
+        "quality": 60.41666666666667,
+        "pullback": 100.0,
         "reversal": 33.33333333333333,
-        "foreign": 12.760416666666666
+        "foreign": 28.125
       },
-      "drawdown_20d_pct": -24.59194776931447,
-      "revenue_yoy_pct": 226.1370469255743,
-      "eps": 82.92,
-      "observation_score": 61.671875,
+      "drawdown_20d_pct": -13.52549889135255,
+      "revenue_yoy_pct": 28.82267977042696,
+      "eps": 9.05,
+      "observation_score": 57.583333333333336,
       "foreign_data_available": true
     },
     {
       "code": "1560",
       "name": "中砂",
-      "price": 595.0,
+      "price": 587.0,
       "themes": [
         "台積電先進製程"
       ],
@@ -127,21 +127,21 @@
       "source": "https://www.kinik.com.tw/",
       "components": {
         "evidence": 65,
-        "quality": 63.54166666666667,
+        "quality": 63.41145833333333,
         "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 76.30208333333333
+        "foreign": 58.072916666666664
       },
-      "drawdown_20d_pct": -21.916010498687665,
+      "drawdown_20d_pct": -22.96587926509186,
       "revenue_yoy_pct": 30.688947345249627,
       "eps": 10.35,
-      "observation_score": 59.43229166666667,
+      "observation_score": 57.57682291666666,
       "foreign_data_available": true
     },
     {
       "code": "3583",
       "name": "辛耘",
-      "price": 356.0,
+      "price": 360.5,
       "themes": [
         "台積電擴產"
       ],
@@ -150,14 +150,14 @@
       "components": {
         "evidence": 75,
         "quality": 55.078125,
-        "pullback": 25.0,
+        "pullback": 65.0,
         "reversal": 33.33333333333333,
-        "foreign": 40.885416666666664
+        "foreign": 45.833333333333336
       },
-      "drawdown_20d_pct": -25.83333333333333,
+      "drawdown_20d_pct": -24.89583333333333,
       "revenue_yoy_pct": 13.16825770673081,
       "eps": 14.42,
-      "observation_score": 50.77473958333333,
+      "observation_score": 57.26953125,
       "foreign_data_available": true
     }
   ],
