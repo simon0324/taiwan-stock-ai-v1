@@ -14401,7 +14401,12 @@
             "net_return_pct": 2.659163632351319
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 291.5,
+            "exit_price": 309.0,
+            "net_return_pct": 5.391552064839056
           }
         }
       },
@@ -14474,7 +14479,12 @@
             "net_return_pct": 3.9401956068622734
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 198.0,
+            "exit_price": 200.5,
+            "net_return_pct": 0.6723985890652557
           }
         }
       },
@@ -14549,7 +14559,12 @@
             "net_return_pct": -4.29138117562207
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 282.0,
+            "exit_price": 288.0,
+            "net_return_pct": 1.5336378571142366
           }
         }
       },
@@ -14623,7 +14638,12 @@
             "net_return_pct": -1.5647369588449984
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 813.0,
+            "exit_price": 801.0,
+            "net_return_pct": -2.05371725848406
           }
         }
       },
@@ -14698,7 +14718,12 @@
             "net_return_pct": -1.3565969428801288
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 904.0,
+            "exit_price": 896.0,
+            "net_return_pct": -1.4662107803700724
           }
         }
       }
@@ -14731,7 +14756,12 @@
             "net_return_pct": 2.659163632351319
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 291.5,
+            "exit_price": 309.0,
+            "net_return_pct": 5.391552064839056
           }
         }
       },
@@ -14762,7 +14792,12 @@
             "net_return_pct": 3.9401956068622734
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 198.0,
+            "exit_price": 200.5,
+            "net_return_pct": 0.6723985890652557
           }
         }
       },
@@ -14793,7 +14828,12 @@
             "net_return_pct": -4.29138117562207
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 282.0,
+            "exit_price": 288.0,
+            "net_return_pct": 1.5336378571142366
           }
         }
       },
@@ -14824,7 +14864,12 @@
             "net_return_pct": -1.5647369588449984
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 813.0,
+            "exit_price": 801.0,
+            "net_return_pct": -2.05371725848406
           }
         }
       },
@@ -14855,7 +14900,12 @@
             "net_return_pct": -1.3565969428801288
           },
           "5": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-23",
+            "exit_date": "2026-12-31",
+            "entry_price": 904.0,
+            "exit_price": 896.0,
+            "net_return_pct": -1.4662107803700724
           }
         }
       }
@@ -14929,7 +14979,12 @@
             "net_return_pct": 0.585475981437351
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 297.5,
+            "exit_price": 309.0,
+            "net_return_pct": 3.2625109745390692
           },
           "5": {
             "status": "waiting"
@@ -14999,7 +15054,12 @@
             "net_return_pct": -1.6223832528180355
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 1440.0,
+            "exit_price": 1445.0,
+            "net_return_pct": -0.23953301127214172
           },
           "5": {
             "status": "waiting"
@@ -15066,7 +15126,12 @@
             "net_return_pct": -4.065969872421485
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 214.5,
+            "exit_price": 200.5,
+            "net_return_pct": -7.083239341303857
           },
           "5": {
             "status": "waiting"
@@ -15135,7 +15200,12 @@
             "net_return_pct": -3.088171870455252
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 278.5,
+            "exit_price": 288.0,
+            "net_return_pct": 2.811349708634645
           },
           "5": {
             "status": "waiting"
@@ -15202,7 +15272,12 @@
             "net_return_pct": -6.997429213194978
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 94.7,
+            "exit_price": 89.1,
+            "net_return_pct": -6.4724517050748585
           },
           "5": {
             "status": "waiting"
@@ -15230,7 +15305,12 @@
             "net_return_pct": 0.585475981437351
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 297.5,
+            "exit_price": 309.0,
+            "net_return_pct": 3.2625109745390692
           },
           "5": {
             "status": "waiting"
@@ -15256,7 +15336,12 @@
             "net_return_pct": -1.6223832528180355
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 1440.0,
+            "exit_price": 1445.0,
+            "net_return_pct": -0.23953301127214172
           },
           "5": {
             "status": "waiting"
@@ -15282,7 +15367,12 @@
             "net_return_pct": -4.065969872421485
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 214.5,
+            "exit_price": 200.5,
+            "net_return_pct": -7.083239341303857
           },
           "5": {
             "status": "waiting"
@@ -15308,7 +15398,12 @@
             "net_return_pct": -3.088171870455252
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 278.5,
+            "exit_price": 288.0,
+            "net_return_pct": 2.811349708634645
           },
           "5": {
             "status": "waiting"
@@ -15334,7 +15429,12 @@
             "net_return_pct": -6.997429213194978
           },
           "4": {
-            "status": "waiting"
+            "status": "complete",
+            "entry_date": "2026-12-24",
+            "exit_date": "2026-12-31",
+            "entry_price": 94.7,
+            "exit_price": 89.1,
+            "net_return_pct": -6.4724517050748585
           },
           "5": {
             "status": "waiting"
@@ -16206,5 +16306,324 @@
       }
     ],
     "tracking_status": "tracking"
+  },
+  {
+    "rules_version": "international-1",
+    "market_date": "2026-12-31",
+    "observed_at": "2026-12-31T22:56:26.485330+08:00",
+    "original": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "price": 309.0,
+        "avg_value": 1543655090.5,
+        "revenue": 93.36232875628816,
+        "eps": 62.74,
+        "foreign": -1081236.0,
+        "trust": 7640000.0,
+        "foreign_5d": -2386380.0,
+        "trust_5d": 22336200.0,
+        "dealer_5d": 103394.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 6.003430531732423,
+        "volume_ratio": 2.5934445807471653,
+        "trend": 100.0,
+        "atr": 16.0,
+        "industry": "半導體",
+        "ma20": 258.975,
+        "ma60": 257.55833333333334,
+        "dist_ma20": 19.316536345207048,
+        "dist_ma60": 19.972821690879083,
+        "daily_change": 2.657807308970095,
+        "atr_pct": 5.177993527508091,
+        "news": 1,
+        "institutional_intensity": 1.1279092997074482,
+        "trust_volume_ratio": 0.8082617024176302,
+        "revenue_clipped": 93.36232875628816,
+        "revenue_score": 84.81675392670157,
+        "institutional_score": 100.0,
+        "stable": 90.42408376963351,
+        "growth": 87.9109947643979,
+        "strong": 86.39267015706807,
+        "overall": 88.24258289703316,
+        "entry_low": 307.455,
+        "entry_high": 310.54499999999996,
+        "fixed_stop": 293.55,
+        "fixed_target": 333.72,
+        "dynamic_stop": 285.0,
+        "dynamic_target": 357.0,
+        "risk_flags": [
+          "波動偏高",
+          "位置過高"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置過高",
+        "sector_score": 57.142857142857146,
+        "experimental_score": 80.36333831962105
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "price": 5460.0,
+        "avg_value": 6787716105.75,
+        "revenue": 103.92656325212158,
+        "eps": 45.03,
+        "foreign": -103123.0,
+        "trust": 114955.0,
+        "foreign_5d": -391711.0,
+        "trust_5d": 663934.0,
+        "dealer_5d": -70556.0,
+        "trust_streak": 4,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 21.875,
+        "volume_ratio": 0.7139383600464454,
+        "trend": 100.0,
+        "atr": 455.0,
+        "industry": "電子零組件",
+        "ma20": 5072.0,
+        "ma60": 5572.833333333333,
+        "dist_ma20": 7.649842271293372,
+        "dist_ma60": -2.024703173131559,
+        "daily_change": -1.9748653500897717,
+        "atr_pct": 8.333333333333332,
+        "news": 0,
+        "institutional_intensity": 0.08478748730599067,
+        "trust_volume_ratio": 0.09894903886192524,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 79.05759162303664,
+        "stable": 82.77486910994763,
+        "growth": 87.065445026178,
+        "strong": 77.97643979057592,
+        "overall": 82.60558464223385,
+        "entry_low": 5432.7,
+        "entry_high": 5487.299999999999,
+        "fixed_stop": 5187.0,
+        "fixed_target": 5896.8,
+        "dynamic_stop": 4914.0,
+        "dynamic_target": 6552.0,
+        "risk_flags": [
+          "波動偏高",
+          "短線漲幅偏大",
+          "營收基期異常留意"
+        ],
+        "position_score": 70.0,
+        "position_label": "位置適中",
+        "sector_score": 79.18181818181819,
+        "experimental_score": 81.17383785498967
+      },
+      {
+        "code": "5288",
+        "name": "豐祥-KY",
+        "price": 209.5,
+        "avg_value": 53300423.45,
+        "revenue": 66.26625186242974,
+        "eps": 12.29,
+        "foreign": 89845.0,
+        "trust": 0.0,
+        "foreign_5d": 423472.0,
+        "trust_5d": 0.0,
+        "dealer_5d": 77389.0,
+        "trust_streak": 0,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 13.858695652173903,
+        "volume_ratio": 2.317306148906402,
+        "trend": 100.0,
+        "atr": 8.321428571428571,
+        "industry": "電機機械",
+        "ma20": 174.625,
+        "ma60": 172.65,
+        "dist_ma20": 19.97136721546171,
+        "dist_ma60": 21.34375905010135,
+        "daily_change": -1.87353629976581,
+        "atr_pct": 3.9720422775315374,
+        "news": 0,
+        "institutional_intensity": 0.3150883156620198,
+        "trust_volume_ratio": 0.0,
+        "revenue_clipped": 66.26625186242974,
+        "revenue_score": 76.17801047120419,
+        "institutional_score": 95.28795811518324,
+        "stable": 81.8848167539267,
+        "growth": 80.92931937172776,
+        "strong": 84.69895287958116,
+        "overall": 82.5043630017452,
+        "entry_low": 208.4525,
+        "entry_high": 210.54749999999999,
+        "fixed_stop": 199.02499999999998,
+        "fixed_target": 226.26000000000002,
+        "dynamic_stop": 197.01785714285714,
+        "dynamic_target": 234.46428571428572,
+        "risk_flags": [
+          "位置過高"
+        ],
+        "position_score": 25.0,
+        "position_label": "位置過高",
+        "sector_score": 92.4404761904762,
+        "experimental_score": 77.25073236100724
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "price": 271.0,
+        "avg_value": 2431042227.6,
+        "revenue": 83.56642387402218,
+        "eps": 32.77,
+        "foreign": 10901426.0,
+        "trust": -10742567.0,
+        "foreign_5d": 12605897.0,
+        "trust_5d": -6274036.0,
+        "dealer_5d": 1669105.0,
+        "trust_streak": 0,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 5.653021442495132,
+        "volume_ratio": 2.6015843201719298,
+        "trend": 100.0,
+        "atr": 8.107142857142858,
+        "industry": "航運",
+        "ma20": 258.3,
+        "ma60": 254.675,
+        "dist_ma20": 4.916763453348816,
+        "dist_ma60": 6.410130558555016,
+        "daily_change": 0.5565862708719838,
+        "atr_pct": 2.991565629942014,
+        "news": 0,
+        "institutional_intensity": 0.0856904712175718,
+        "trust_volume_ratio": -0.13342574618848144,
+        "revenue_clipped": 83.56642387402218,
+        "revenue_score": 81.15183246073299,
+        "institutional_score": 79.58115183246073,
+        "stable": 84.29319371727749,
+        "growth": 81.20418848167539,
+        "strong": 79.60732984293193,
+        "overall": 81.70157068062828,
+        "entry_low": 269.645,
+        "entry_high": 272.35499999999996,
+        "fixed_stop": 257.45,
+        "fixed_target": 292.68,
+        "dynamic_stop": 258.8392857142857,
+        "dynamic_target": 295.32142857142856,
+        "risk_flags": [
+          "一般"
+        ],
+        "position_score": 90.0,
+        "position_label": "位置適中",
+        "sector_score": 77.79166666666667,
+        "experimental_score": 82.33591841186737
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "price": 255.0,
+        "avg_value": 2468647662.4,
+        "revenue": 104.85882604699525,
+        "eps": 30.52,
+        "foreign": -1619187.0,
+        "trust": 1679000.0,
+        "foreign_5d": -7192251.0,
+        "trust_5d": 13817692.0,
+        "dealer_5d": 2079.0,
+        "trust_streak": 5,
+        "revenue_streak": 1,
+        "revenue_10m_high": false,
+        "split_adjusted": false,
+        "momentum": 7.822410147991543,
+        "volume_ratio": 0.561027706826957,
+        "trend": 100.0,
+        "atr": 12.5,
+        "industry": "電腦及週邊設備",
+        "ma20": 241.1,
+        "ma60": 291.8666666666667,
+        "dist_ma20": 5.7652426379095845,
+        "dist_ma60": -12.631338510735501,
+        "daily_change": -1.5444015444015413,
+        "atr_pct": 4.901960784313726,
+        "news": 0,
+        "institutional_intensity": 0.26095822038691496,
+        "trust_volume_ratio": 0.266402167260207,
+        "revenue_clipped": 100.0,
+        "revenue_score": 90.0,
+        "institutional_score": 93.19371727748691,
+        "stable": 82.67015706806282,
+        "growth": 86.82984293193716,
+        "strong": 74.46858638743456,
+        "overall": 81.32286212914485,
+        "entry_low": 253.725,
+        "entry_high": 256.275,
+        "fixed_stop": 242.25,
+        "fixed_target": 275.40000000000003,
+        "dynamic_stop": 236.25,
+        "dynamic_target": 292.5,
+        "risk_flags": [
+          "波動偏高",
+          "營收基期異常留意",
+          "待止穩"
+        ],
+        "position_score": 45.0,
+        "position_label": "待止穩",
+        "sector_score": 72.36111111111111,
+        "experimental_score": 77.24248836532868
+      }
+    ],
+    "weighted": [
+      {
+        "code": "2451",
+        "name": "創見",
+        "original_score": 88.24258289703316,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 84.41832460732985,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "original_score": 82.60558464223385,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 79.34502617801047,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "5288",
+        "name": "豐祥-KY",
+        "original_score": 82.5043630017452,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 79.25392670157069,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "original_score": 81.70157068062828,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 78.53141361256546,
+        "company_evidence": null,
+        "events": []
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "original_score": 81.32286212914485,
+        "event_score": 50,
+        "event_adjustment": 0.0,
+        "weighted_score": 78.19057591623037,
+        "company_evidence": null,
+        "events": []
+      }
+    ]
   }
 ]

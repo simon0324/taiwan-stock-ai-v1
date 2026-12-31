@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-31T10:53:36.994054+08:00",
+  "as_of": "2026-12-31T22:56:26.050576+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,90 @@
     }
   ],
   "events": [
+    {
+      "id": "9570c1733573027561e97314",
+      "title": "智邦獲確認不適用美出口管制　感謝台美協助釐清",
+      "url": "https://www.cna.com.tw/news/afe/202612310287.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-31T19:34:46+08:00",
+      "first_seen_at": "2026-12-31T22:56:26.050576+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "出口管制",
+          "industry": "半導體、設備與電子供應鏈",
+          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
+          "possible_risk": "受限客戶或產品可能減少需求。",
+          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "c8f8a35f201b43b0769cb446",
+      "title": "傳美國擬再對伊朗動武　國際油價聞訊飆漲逾5%",
+      "url": "https://www.cna.com.tw/news/aopl/202612310264.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-31T18:28:56+08:00",
+      "first_seen_at": "2026-12-31T22:56:26.050576+08:00",
+      "certainty": "推測／待確認",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "8fbcc41141457c1a62747fc5",
+      "title": "中油1月民生與工業天然氣價凍漲　電業調降11.38%",
+      "url": "https://www.cna.com.tw/news/ahel/202612310250.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-31T17:45:25+08:00",
+      "first_seen_at": "2026-12-31T22:56:26.050576+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "d2741fe7ef6369ac016fad1f",
+      "title": "印尼能源補貼支出暴增　政府檢討燃油價格",
+      "url": "https://www.cna.com.tw/news/aopl/202612310146.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-31T14:08:40+08:00",
+      "first_seen_at": "2026-12-31T22:56:26.050576+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "ff6498103cbce427d55854a0",
       "title": "聯準會官員憂通膨壓力持續　2027年可能再升息兩次",
@@ -825,27 +909,6 @@
       "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
       "source": "中央通訊社・國際",
       "published_at": "2026-12-25T02:38:34+08:00",
-      "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "出口管制",
-          "industry": "半導體、設備與電子供應鏈",
-          "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
-          "possible_risk": "受限客戶或產品可能減少需求。",
-          "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "c33cdb4d92f5c17cc9572db9",
-      "title": "美國擴大晶片出口管制　輝達中國業務添變數",
-      "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-24T18:06:18+08:00",
       "first_seen_at": "2026-12-25T10:41:58.891406+08:00",
       "certainty": "媒體標題報導；未獨立查證",
       "channels": [
