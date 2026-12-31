@@ -5203,27 +5203,82 @@
       {
         "code": "3034",
         "name": "聯詠",
-        "predicted_up_probability": 55.5
+        "predicted_up_probability": 55.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "4961",
         "name": "天鈺",
-        "predicted_up_probability": 54.5
+        "predicted_up_probability": 54.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2337",
         "name": "旺宏",
-        "predicted_up_probability": 54.5
+        "predicted_up_probability": 54.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2603",
         "name": "長榮",
-        "predicted_up_probability": 53.5
+        "predicted_up_probability": 53.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2360",
         "name": "致茂",
-        "predicted_up_probability": 53.5
+        "predicted_up_probability": 53.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }

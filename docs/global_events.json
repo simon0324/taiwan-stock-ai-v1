@@ -1,6 +1,6 @@
 {
   "rules_version": "global-rules-1",
-  "as_of": "2026-12-30T22:45:00.948758+08:00",
+  "as_of": "2026-12-31T10:53:36.994054+08:00",
   "sources": [
     {
       "source": "中央通訊社・國際",
@@ -14,6 +14,132 @@
     }
   ],
   "events": [
+    {
+      "id": "ff6498103cbce427d55854a0",
+      "title": "聯準會官員憂通膨壓力持續　2027年可能再升息兩次",
+      "url": "https://www.cna.com.tw/news/aopl/202612310022.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-31T08:13:13+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "推測／待確認",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "0bf73b498272300412dd28f1",
+      "title": "美原油庫存大增　國際油價續跌",
+      "url": "https://www.cna.com.tw/news/afe/202612310012.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-31T05:05:47+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "能源供應",
+          "industry": "能源、石化、航空與運輸",
+          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
+          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
+          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "837b67e4994ac3e81beb3e20",
+      "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
+      "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-31T04:42:42+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "41116e34da0c35c5e4bab0ed",
+      "title": "市場關注美國利率走向　歐股收高",
+      "url": "https://www.cna.com.tw/news/afe/202612310006.aspx",
+      "source": "中央通訊社・產經",
+      "published_at": "2026-12-31T01:42:31+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "利率政策",
+          "industry": "金融、負債敏感與出口產業",
+          "possible_benefit": "若融資成本下降，負債敏感企業可能改善。",
+          "possible_risk": "若利差收窄或匯率不利，部分企業可能承壓。",
+          "verify_next": "核對實際決議與預期、幣別及企業負債結構。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "a62a2dde6b3fa3dd61125f06",
+      "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+      "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-31T00:22:23+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
+    {
+      "id": "1dda99850242e5ca987d2929",
+      "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
+      "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+      "source": "中央通訊社・國際",
+      "published_at": "2026-12-30T22:29:58+08:00",
+      "first_seen_at": "2026-12-31T10:53:36.994054+08:00",
+      "certainty": "媒體標題報導；未獨立查證",
+      "channels": [
+        {
+          "category": "衝突／航運",
+          "industry": "航運、物流、能源與出口產業",
+          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
+          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
+          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
+        }
+      ],
+      "beneficiary_stocks": [],
+      "adversely_affected_stocks": [],
+      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
+    },
     {
       "id": "f78bcd6458fa47c1df515e40",
       "title": "歐盟停購俄羅斯天然氣考驗適應韌性　俄轉向亞洲市場",
@@ -729,69 +855,6 @@
           "possible_benefit": "若替代採購發生，合規替代供應商可能受益。",
           "possible_risk": "受限客戶或產品可能減少需求。",
           "verify_next": "核對管制清單、生效日、公司產品與客戶曝險。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "4a7ea964f9c8d523bc524844",
-      "title": "川普：美中貿易休戰延長6個月　避免關稅局勢升級",
-      "url": "https://www.cna.com.tw/news/aopl/202612240021.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-24T08:13:46+08:00",
-      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "關稅／貿易",
-          "industry": "出口製造、電子、機械",
-          "possible_benefit": "若關稅下降或訂單轉移，部分出口商可能受益。",
-          "possible_risk": "若成本提高且無法轉嫁，利潤可能承壓。",
-          "verify_next": "核對原產地、稅率、生效日與企業產地；不能將降稅與加稅視為同方向。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "8ee905a40bb911ebe580e622",
-      "title": "耶誕休戰前俄羅斯空襲烏克蘭  教宗致電澤倫斯基聲援",
-      "url": "https://www.cna.com.tw/news/aopl/202612240019.aspx",
-      "source": "中央通訊社・國際",
-      "published_at": "2026-12-24T07:56:42+08:00",
-      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "衝突／航運",
-          "industry": "航運、物流、能源與出口產業",
-          "possible_benefit": "若供給受限推升運價，部分運輸商可能受益。",
-          "possible_risk": "繞航、保險、交期與燃料成本也可能增加。",
-          "verify_next": "核對事件是否已發生、航線曝險與實際成本，不把衝突直接當買進訊號。"
-        }
-      ],
-      "beneficiary_stocks": [],
-      "adversely_affected_stocks": [],
-      "company_evidence_status": "未取得可核對的公司營運關聯證據，不自動推定個股受益／受損"
-    },
-    {
-      "id": "5ea0f3dfecec54e5c6c1e435",
-      "title": "川普暗示短期不再打擊伊朗　國際油價下跌",
-      "url": "https://www.cna.com.tw/news/afe/202612240013.aspx",
-      "source": "中央通訊社・產經",
-      "published_at": "2026-12-24T05:24:25+08:00",
-      "first_seen_at": "2026-12-24T10:51:20.420647+08:00",
-      "certainty": "媒體標題報導；未獨立查證",
-      "channels": [
-        {
-          "category": "能源供應",
-          "industry": "能源、石化、航空與運輸",
-          "possible_benefit": "若能源售價上升且成本可控，部分上游企業可能受益。",
-          "possible_risk": "若燃料成本提高，未避險的用能企業可能承壓。",
-          "verify_next": "核對價格方向、持續性、庫存、避險與成本轉嫁，油價下跌時可能相反。"
         }
       ],
       "beneficiary_stocks": [],
