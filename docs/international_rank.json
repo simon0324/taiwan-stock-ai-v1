@@ -1,7 +1,7 @@
 {
   "rules_version": "international-1",
   "market_date": "2026-12-31",
-  "as_of": "2027-01-01T10:59:50.674444+08:00",
+  "as_of": "2027-01-01T23:27:13.569245+08:00",
   "source_status": "正常",
   "ranking": [
     {
@@ -1821,22 +1821,12 @@
       "events": []
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "original_score": 49.860383944153575,
-      "event_score": 50,
-      "event_adjustment": 0.0,
-      "weighted_score": 49.874345549738216,
-      "company_evidence": null,
-      "events": []
-    },
-    {
       "code": "2618",
       "name": "長榮航",
       "original_score": 51.09947643979058,
-      "event_score": 38.14679862003431,
-      "event_adjustment": -1.1853201379965692,
-      "weighted_score": 49.804208657814954,
+      "event_score": 39.48629057583878,
+      "event_adjustment": -1.0513709424161222,
+      "weighted_score": 49.9381578533954,
       "company_evidence": {
         "factor": "fuel",
         "name": "長榮航",
@@ -1850,7 +1840,7 @@
           "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
           "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
           "published_at": "2027-01-01T05:34:45+08:00",
-          "points": -23.729385179413626,
+          "points": -21.047804098901988,
           "inference": "成本提高／運價下降的條件式偏空推論"
         },
         {
@@ -1858,10 +1848,20 @@
           "title": "美元走強壓過地緣政治風險　國際油價下滑",
           "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
           "published_at": "2026-12-29T05:40:47+08:00",
-          "points": 11.876183799447935,
+          "points": 10.534094674740768,
           "inference": "成本降低／運價上升的條件式偏多推論"
         }
       ]
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "original_score": 49.860383944153575,
+      "event_score": 50,
+      "event_adjustment": 0.0,
+      "weighted_score": 49.874345549738216,
+      "company_evidence": null,
+      "events": []
     },
     {
       "code": "3532",
@@ -2307,9 +2307,9 @@
       "code": "2610",
       "name": "華航",
       "original_score": 46.02966841186736,
-      "event_score": 38.14679862003431,
-      "event_adjustment": -1.1853201379965692,
-      "weighted_score": 45.24138143268406,
+      "event_score": 39.48629057583878,
+      "event_adjustment": -1.0513709424161222,
+      "weighted_score": 45.37533062826451,
       "company_evidence": {
         "factor": "fuel",
         "name": "華航",
@@ -2323,7 +2323,7 @@
           "title": "美伊戰爭推升油價　全年漲幅逾40%創2021年以來最大",
           "url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
           "published_at": "2027-01-01T05:34:45+08:00",
-          "points": -23.729385179413626,
+          "points": -21.047804098901988,
           "inference": "成本提高／運價下降的條件式偏空推論"
         },
         {
@@ -2331,7 +2331,7 @@
           "title": "美元走強壓過地緣政治風險　國際油價下滑",
           "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
           "published_at": "2026-12-29T05:40:47+08:00",
-          "points": 11.876183799447935,
+          "points": 10.534094674740768,
           "inference": "成本降低／運價上升的條件式偏多推論"
         }
       ]

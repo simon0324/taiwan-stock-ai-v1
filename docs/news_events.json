@@ -1,5 +1,31 @@
 [
   {
+    "id": "3a450e05ea192ad931686b93",
+    "code": "2330",
+    "title": "台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇",
+    "published_at": "2027-01-01T12:51:24+08:00",
+    "first_seen_at": "2027-01-01T23:27:09.639965+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
+    "id": "f5fcf413ea7db5a3720e1b66",
+    "code": "2330",
+    "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+    "published_at": "2027-01-01T10:32:27+08:00",
+    "first_seen_at": "2027-01-01T23:27:09.639965+08:00",
+    "source": "中央通訊社・產經",
+    "url": "https://www.cna.com.tw/news/afe/202701010062.aspx",
+    "official": false,
+    "category": "待查證",
+    "direction": 0,
+    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
+  },
+  {
     "id": "0ac83ddb7d545bbefc8ec57a",
     "code": "3715",
     "title": "代子公司Dynamic Electronics Co., Ltd.(Seychelles)\r\n公告該董事會決議發放現金股利",
@@ -7148,44 +7174,5 @@
     "category": "待查證",
     "direction": 0,
     "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-  },
-  {
-    "id": "4df4528fffc12f94c9ba9d1a",
-    "code": "3231",
-    "title": "緯創砸逾百億擴建新竹廠　布局美墨越產能",
-    "published_at": "2026-12-18T18:55:23+08:00",
-    "first_seen_at": "2026-12-18T21:26:53.789599+08:00",
-    "source": "中央通訊社・產經",
-    "url": "https://www.cna.com.tw/news/afe/202612180291.aspx",
-    "official": false,
-    "category": "待查證",
-    "direction": 0,
-    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-  },
-  {
-    "id": "69189d06f3eb793d2d28bbab",
-    "code": "3030",
-    "title": "德律看好明年良好成長　新產品、半導體和AI基建驅動",
-    "published_at": "2026-12-18T18:29:12+08:00",
-    "first_seen_at": "2026-12-18T21:26:53.789599+08:00",
-    "source": "中央通訊社・產經",
-    "url": "https://www.cna.com.tw/news/afe/202612180286.aspx",
-    "official": false,
-    "category": "待查證",
-    "direction": 0,
-    "reason": "未達具體事件門檻；熱門話題、龍頭稱號及專利申請本身不加分"
-  },
-  {
-    "id": "807b7eceec054469760c68d2",
-    "code": "3376",
-    "title": "新日興擬買回庫藏股5000張　維護公司信用及股東權益",
-    "published_at": "2026-12-18T17:19:47+08:00",
-    "first_seen_at": "2026-12-18T21:26:53.789599+08:00",
-    "source": "中央通訊社・產經",
-    "url": "https://www.cna.com.tw/news/afe/202612180246.aspx",
-    "official": false,
-    "category": "待查證",
-    "direction": 0,
-    "reason": "含推測、否認或澄清語句，僅列入觀察"
   }
 ]

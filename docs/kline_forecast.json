@@ -1,7 +1,7 @@
 {
   "rules_version": "kline-probability-1",
   "market_date": "2026-12-31",
-  "as_of": "2027-01-01T11:00:31.111792+08:00",
+  "as_of": "2027-01-01T23:27:59.492704+08:00",
   "confidence": "中",
   "training": {
     "3d_samples": 814404,
