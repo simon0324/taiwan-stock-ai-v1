@@ -5340,27 +5340,82 @@
       {
         "code": "6672",
         "name": "騰輝電子-KY",
-        "predicted_up_probability": 62.0
+        "predicted_up_probability": 62.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2337",
         "name": "旺宏",
-        "predicted_up_probability": 56.0
+        "predicted_up_probability": 56.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2360",
         "name": "致茂",
-        "predicted_up_probability": 56.0
+        "predicted_up_probability": 56.0,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "2330",
         "name": "台積電",
-        "predicted_up_probability": 53.5
+        "predicted_up_probability": 53.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       },
       {
         "code": "7711",
         "name": "永擎",
-        "predicted_up_probability": 53.5
+        "predicted_up_probability": 53.5,
+        "outcomes": {
+          "3": {
+            "status": "waiting"
+          },
+          "4": {
+            "status": "waiting"
+          },
+          "5": {
+            "status": "waiting"
+          }
+        }
       }
     ]
   }

@@ -2150,7 +2150,7 @@
     "name": "創見",
     "entry_price": 309.0,
     "latest_price": 309.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-31"
@@ -2161,7 +2161,7 @@
     "name": "健策",
     "entry_price": 5460.0,
     "latest_price": 5460.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-31"
@@ -2172,7 +2172,7 @@
     "name": "豐祥-KY",
     "entry_price": 209.5,
     "latest_price": 209.5,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-31"
@@ -2183,7 +2183,7 @@
     "name": "長榮",
     "entry_price": 271.0,
     "latest_price": 271.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-31"
@@ -2194,7 +2194,7 @@
     "name": "技嘉",
     "entry_price": 255.0,
     "latest_price": 255.0,
-    "return_pct": 0,
+    "return_pct": 0.0,
     "age": 0,
     "status": "追蹤中",
     "last_update": "2026-12-31"
